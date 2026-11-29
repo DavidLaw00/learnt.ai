@@ -417,7 +417,9 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
 ## Still to do before live (updated 29 November 2026)
 
 **1. Build (agent, on `paddle-test`)**
-- Cost preview when assigning or making a content set live.
+- ~~Cost preview when assigning or making a content set live~~. Done 29 November 2026 (SP-019).
+  - It appears under the Assign button and in the go-live pop-up, for paying organisations.
+  - It's an estimate. Paddle's own pro-rata charge, made at the overnight sync, is the exact figure.
 - Admin emails when billed places change.
 - ~~Failed-payment banner~~ and ~~plan-end pause and restore~~. Built 29 November 2026 (SP-015). Not yet tested by clicking. How it works:
   - **Restore:** there's one **Restore people** button rather than restoring people one at a time. It brings everyone back on a paid plan, and up to 25 on the free plan, because the existing assignment gate decides.

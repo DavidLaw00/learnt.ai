@@ -21,6 +21,27 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-019 · Before: cost preview when assigning people or making a set live
+
+- **Bubble name:** "SP-019 · Before: cost preview when assigning people or making a set live · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 17:37 UTC · **Timestamp:** 1795973867584
+- **Changed after it:**
+  - **Content set page (`embed_admin_content_set`):** new HTML element (bVZJk) in Group_Snapshot, under the Assign / Unassign toolbar.
+    - **When it shows:** only when the organisation is paying, the set is live and some selected people aren't assigned yet.
+    - **What it works out:** billable people now (n0), and after adding the selected people (n1). Both are unique users on live, unarchived sets.
+    - **What it says:** "Assigning these people adds N billable places: about X when billing updates overnight, for the rest of this billing period, then Y more a month/year." This is followed by the brief's taxes line.
+  - **Go-live pop-up (`embed_go_live_popup`):** the same preview (bVZJm), above the "can't go live" notice. It shows for a paying organisation when the selected set isn't live yet. n1 adds the set's assignees to the current billable people. The wording starts "Going live adds…".
+  - **How the figures are worked out:**
+    - Prices come from the brief's local price table for the organisation's billing currency.
+    - Monthly is 25% higher and rounded to the minor unit.
+    - "Now" is pro rata to `billing_period_ends_at` (approximate).
+  - **Other messages:**
+    - When people are already counted: "your bill doesn't change".
+    - When everyone is within the free 25: "all within your 25 free places".
+    - Over 1,000: points to hello@learnt.ai.
+  - **Separate markers:** the two previews use different markers (`emb-cost-a` and `emb-cost-l`), so they don't read each other's figures.
+- **Restoring it undoes:** both previews. Also undoes everything in later entries.
+
 ## SP-018 · Before: clear message when checkout or a Paddle step fails on Billing
 
 - **Bubble name:** "SP-018 · Before: clear message when checkout or a Paddle step fails on Billing · paddle-test"
