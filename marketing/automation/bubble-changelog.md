@@ -21,6 +21,21 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-017 · Before: Billing as a tab within Settings
+
+- **Bubble name:** "SP-017 · Before: Billing as a tab within Settings · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 17:09 UTC · **Timestamp:** 1795972142885
+- **Changed after it:**
+  - **Settings page (`embed_admin_settings`):** a new tab bar (Group O, bVZJA) sits under the header.
+    - **General** (bVZJC) is active, filled in the primary colour.
+    - **Billing** (bVZJG) is an outline tab. Clicking it opens `embed_admin_billing` (workflow bVZJK).
+  - **Billing page (`embed_admin_billing`):**
+    - The header (Group F, bVYwA) moved to the top of Group_Main. Before this, the SP-015 notice cards sat above it.
+    - The header now reads "Settings" / "Manage how Embed works for your organization."
+    - A matching tab bar (Group EZ, bVZJN) has Billing active (bVZJT). General (bVZJP) goes back to Settings (workflow bVZJX).
+  - **Side menu:** unchanged. Settings is highlighted on both pages, and there is no separate Billing menu item.
+- **Restoring it undoes:** both tab bars, the header text and order on Billing. The notice cards would sit above the Billing title again. Also undoes everything in later entries.
+
 ## SP-016 · Before: local prices on the Embed pricing page
 
 - **Bubble name:** "SP-016 · Before: local prices on the Embed pricing page (Paddle location, brief's local price table) · paddle-test"
