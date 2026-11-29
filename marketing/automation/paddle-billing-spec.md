@@ -217,6 +217,26 @@ Paddle added UK VAT at 20% on top for a GB buyer with no VAT number. Tax for oth
 - [HUMAN: before going live, create a live API key with minimum permissions (Notifications read, Subscriptions read and write, Customers read and write, Transactions read and write), a live collection or a switch in Bubble, and a live notification destination pointing at the live app URL.]
 - [HUMAN: delete the test Organisation "Paddle Sandbox Test Organisation (delete after testing)" from the development database once testing is finished.]
 
+
+### Kept apart from Paddle Classic (checked 29 November 2026)
+
+The existing site's Paddle Classic subscriptions keep their own workflows. Embed billing doesn't read or change them.
+
+| | Paddle Classic (existing site) | Paddle Billing (Embed) |
+|---|---|---|
+| Endpoint | `paddle_signup`, plus the `downgrade_to_*` and `Reset_Tokens` scheduled workflows | `paddle_webhook`, `billing_sync_org`, `billing_daily_sync` |
+| How events are recognised | `alert_name` (for example `subscription_cancelled`) and `passthrough` (User ID) | `event_type` (`subscription.*`), then the event is re-fetched from the Paddle Billing API using its `notification_id` |
+| What it changes | User fields (`awaiting_cancellation`, `cancellationid`, `manage_url`, tokens) | Organisation `billing_*` and `paddle_*` fields, and `Embed_PaddleEvent` |
+| Paddle account | Classic vendor | Paddle Billing (sandbox now, live later) |
+
+Guards in `paddle_webhook`:
+
+- It stops unless `event_type` contains `subscription.`. Classic sends `alert_name` instead.
+- It only acts on events it can fetch from Paddle Billing.
+- It stops unless `custom_data.org_id` matches an Organisation.
+
+When live Paddle Billing is set up, register **only** the `paddle_webhook` URL as its notification destination. Leave the Classic webhook URL as it is.
+
 ## Self-serve checkout (built on Bubble branch `paddle-test`, 27 November 2026; not yet tested by clicking)
 
 **Decisions (David Law, 27 November 2026):**
