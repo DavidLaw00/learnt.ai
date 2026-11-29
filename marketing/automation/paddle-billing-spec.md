@@ -383,8 +383,14 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 **1. Build (agent, on `paddle-test`)**
 - Cost preview when assigning or making a content set live.
 - Admin emails when billed places change.
-- Failed-payment banner and **Update card** button while the subscription is past due.
-- Plan-end rule: a 14-day notice, then pause everyone beyond the first 25 assigned, with one-click restore.
+- ~~Failed-payment banner~~ and ~~plan-end pause and restore~~. Built 29 November 2026 (SP-015). Not yet tested by clicking. How it works:
+  - **Restore:** there's one **Restore people** button rather than restoring people one at a time. It brings everyone back on a paid plan, and up to 25 on the free plan, because the existing assignment gate decides.
+  - **Original assignment type:** people restored from an automatic audience come back as manual assignments. The daily audience sync also re-adds anyone still in an audience once there's room.
+  - **To test:**
+    1. In the sandbox, cancel a test subscription with **effective immediately**, so Paddle sends `subscription.canceled`.
+    2. Check that `billing_plan_ended_at` is set and the "plan has ended" card shows.
+    3. Run `billing_plan_end_pause` by hand from the editor, rather than waiting 14 days, and check the paused card.
+    4. Press Restore people.
 - Local prices on the Embed pricing page via Paddle.js `PricePreview`, which detects the visitor's country from their IP address.
 - "Billing" link in `Embed_SideMenu`.
 - Clear error message if checkout fails.

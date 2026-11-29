@@ -21,6 +21,32 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-015 · Before: payment-failed banner, plan-end pause after 14 days, restore paused people
+
+- **Bubble name:** "SP-015 · Before: payment-failed banner, plan-end pause after 14 days, restore paused people · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 16:05 UTC · **Timestamp:** 1795968344176
+- **Changed after it:**
+  - **New fields:**
+    - `Embed_ContentSetAssignment.billing_paused` (yes/no)
+    - `Embed_ContentSetAssignment.billing_paused_at` (date)
+    - `Organisation.billing_plan_ended_at` (date)
+  - **New backend workflow `billing_plan_end_pause` (org), bVZHu.** It runs only if the organisation is still `canceled` and `billing_plan_ended_at` is set. It then:
+    1. Keeps the 25 people assigned first. These are the active assignments on live, unarchived sets, sorted by `assigned_at`, taking each item's user, unique, items until #25.
+    2. Marks everyone else's active assignments `billing_paused` = yes, with `billing_paused_at` set.
+    3. Runs the existing `wf_unassign_content_set_from_user` on each of them, one second apart. Nothing is deleted.
+  - **New backend workflow `billing_restore_paused` (org, admin), bVZHw:**
+    1. Runs the existing `wf_assign_content_set_to_user` on every paused assignment, one second apart, with origin Manual and the original assignment mode. The usual gate applies: on a paid plan everyone comes back, on the free plan people come back up to 25.
+    2. Five minutes later, it runs `billing_clear_pause`.
+  - **New backend workflow `billing_clear_pause` (assignment), bVZHs:** clears `billing_paused` on a paused assignment once that person has an active assignment to the same set again.
+  - **`paddle_webhook`, three new steps** after the scheduling step:
+    - On `subscription.canceled`: sets `billing_plan_ended_at` (once), and schedules `billing_plan_end_pause` for 14 days after the event.
+    - On `subscription.created` or `subscription.activated`: clears `billing_plan_ended_at`, so a pending pause does nothing.
+  - **Billing page (`embed_admin_billing`), three new cards** at the top of Group_Main, in the admin card style:
+    - **"Your last payment didn't go through"** (Group CZ): shown when the status is `past_due`. Its **Update payment card** button runs the same Paddle update-card overlay as the existing button.
+    - **"Your plan has ended"** (Group BZ): shown when the plan is cancelled, the end date is set, nobody is paused yet and more than 25 people are billable. It gives the pause date, which is the end date plus 14 days.
+    - **"N people are paused"** (Group Z): shown when any paused assignments exist. Its **Restore people** button schedules `billing_restore_paused` and shows "Restoring people. Refresh this page in a few minutes to see the result."
+- **Restoring it undoes:** the banner, the cards, the 14-day pause and the restore, and the three new fields. Any assignments already paused would stay inactive, with no way to restore them from the page. Also undoes everything in later entries.
+
 ## SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit
 
 - **Bubble name:** "SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit · paddle-test"
