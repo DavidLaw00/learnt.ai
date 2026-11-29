@@ -135,6 +135,12 @@ This is separate from the marketing team's drafting work (Rule 3 still applies t
   - **One exception (allowed by David Law, 29 November 2026):** using a separate live API key that David creates and later revokes, the agent may create the live product catalogue (the Embed products and their prices, including country prices) and check it with price previews.
   - Nothing else in the live account: no verification, payout, webhook, payment link, payment recovery, customer, subscription or transaction changes.
 - The billing design and its decisions are in `marketing/automation/paddle-billing-spec.md`.
+- **Postmark MCP (`postmark` in `.mcp.json`): templates only** (allowed by David Law, 29 November 2026).
+  - The agent may use `listTemplates`, `getTemplate`, `createTemplate`, `editTemplate` and `validateTemplate`.
+  - It never sends email (`sendEmail`, `sendEmailWithTemplate`, `sendBatch`, `sendBatchWithTemplate`), and never uses `deleteTemplate`, suppression, bounce or webhook tools.
+  - Show David the template text before creating or changing it.
+  - The server token is a network secret for `api.postmarkapp.com` (header `X-Postmark-Server-Token`). It is never written in the repository or the chat.
+  - Postmark tools stay off the auto-approve list, so every call asks first.
 - **Name savepoints and keep the change log.** Name each savepoint `SP-NNN · Before: <what is about to change> · <branch>`, numbering on from the last entry in `marketing/automation/bubble-changelog.md`. After the change, add an entry at the top of that log with: the name, branch, time (UTC), timestamp, what changed (pages, elements, workflows, fields), and what restoring it would undo. Commit the log with the work.
 
 ## House style, in short

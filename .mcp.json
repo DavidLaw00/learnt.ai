@@ -6,6 +6,17 @@
       "headers": {
         "Authorization": "Bearer ${PADDLE_SANDBOX_API_KEY:-injected-by-network-proxy}"
       }
+    },
+    "postmark": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@activecampaign/postmark-mcp@2.1.1"],
+      "env": {
+        "POSTMARK_SERVER_TOKEN": "${POSTMARK_SERVER_TOKEN:-injected-by-network-proxy}",
+        "DEFAULT_SENDER_EMAIL": "noreply@learnt.ai",
+        "DEFAULT_MESSAGE_STREAM": "embed_transactional",
+        "AGENT_LABEL": "claude-code-learnt"
+      }
     }
   }
 }

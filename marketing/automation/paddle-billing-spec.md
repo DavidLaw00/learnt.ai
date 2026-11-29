@@ -444,6 +444,12 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
     3. ~~**Live band product IDs:** replace `LIVE_PRODUCT_NEEDED` in `BP_LIVE` in the `billing_sync_org` server script.~~ Done 29 November 2026 (SP-015).
   - Also set the **default payment link** in the live Paddle dashboard to the live `/pay` page. The checkout opens as an overlay and passes no return link of its own.
 
+- **Admin emails** (decided by David Law, 29 November 2026): two only, both from noreply@learnt.ai via Postmark, sent to every admin.
+  - **Place limit reached:** people from live audiences were held back. At most one a day.
+  - **Plan ended:** people beyond the first 25 will be paused on the date given.
+  - Paddle already sends receipts and "Subscription updated" emails to the paying contact, so there's no "places changed" email from us.
+  - Hand-off: `marketing/automation/postmark-admin-emails-handoff.md`. It runs in a new session once the Postmark network secret is saved.
+
 **2. Decisions:** all answered on 29 November 2026 (see Open points under In-app billing).
 
 **3. Live Paddle Billing account [HUMAN]**
