@@ -359,11 +359,35 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 - **Known gap:** a refused go-live still shows no message. The cost preview and admin emails aren't built yet.
 - Savepoints: `1795793642810` (before wording and limit).
 
-## Still to do
+## Still to do before live (updated 29 November 2026)
 
-- [HUMAN: webhook endpoint URL in the Bubble app, then create the notification setting in sandbox and test with Paddle simulations]
-- [HUMAN: client-side token for Paddle.js checkout in Bubble (sandbox token starts `test_`)]
-- [HUMAN: approve copying the catalogue to live; a person switches it on]
-- Bubble set-up and end-to-end testing: parked until Paddle is set up (David Law, 27 November 2026).
+**1. Build (agent, on `paddle-test`)**
+- Cost preview when assigning or making a content set live.
+- Admin emails when billed places change.
+- Failed-payment handling: show a past-due notice and a link to update the card, once the policy is decided.
+- "Billing" link in `Embed_SideMenu`.
+- Clear error message if checkout fails.
+- Refusal pop-up on the go-live path.
+- Gate the daily live audience sync so it can't add people over the limit.
+- Make the API connector, Paddle.js and the catalogue IDs switch between sandbox (test version) and live (live version), so testing stays in sandbox after deploy.
+
+**2. Decisions [HUMAN]**
+- What happens to people above 25 when a paid plan ends.
+- Failed-payment policy: how long before access is limited.
+- Leave out ARS and TRY: confirm.
+- Brief updates for public copy: VAT wording, whether the first 25 are free on monthly, local prices.
+
+**3. Live Paddle Billing account [HUMAN]**
+- Account verified, website domain approved for checkout, payout currency set.
+- Catalogue copied to live: the Embed annual product, the three band prices, the monthly band products and local currency prices. Send the new IDs.
+- Live API key, entered in Bubble's API Connector live key field (never in chat).
+- Live client-side token (`live_…`).
+- Notification destination pointing at the live `paddle_webhook` URL only. The Classic webhook stays as it is.
+
+**4. Test and release**
+- Full sandbox run-through: checkout, add people (pro-rata charge), drop to 25 (scheduled cancel), cancel and keep, cancel in Paddle's dashboard, invoices, update card, place limit, upgrade pop-up.
+- Clean up the test organisation, the 25 test users and the test Embed_PaddleEvent rows.
+- Savepoint, merge `paddle-test` into Main, deploy to live [HUMAN].
+- First live purchase with a real card, then refund it [HUMAN].
 
 ready for human: no (draft)
