@@ -23,6 +23,7 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ## SP-015 · Before: payment-failed banner, plan-end pause after 14 days, restore paused people
 
+- **Numbering clash:** a parallel session (the live catalogue hand-off) also named its savepoint SP-015, four minutes earlier (16:01 UTC). Both savepoints exist in Bubble under these names. This one is the later. Tell them apart by timestamp. The next savepoint is SP-016.
 - **Bubble name:** "SP-015 · Before: payment-failed banner, plan-end pause after 14 days, restore paused people · paddle-test"
 - **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 16:05 UTC · **Timestamp:** 1795968344176
 - **Changed after it:**
@@ -46,6 +47,14 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
     - **"Your plan has ended"** (Group BZ): shown when the plan is cancelled, the end date is set, nobody is paused yet and more than 25 people are billable. It gives the pause date, which is the end date plus 14 days.
     - **"N people are paused"** (Group Z): shown when any paused assignments exist. Its **Restore people** button schedules `billing_restore_paused` and shows "Restoring people. Refresh this page in a few minutes to see the result."
 - **Restoring it undoes:** the banner, the cards, the 14-day pause and the restore, and the three new fields. Any assignments already paused would stay inactive, with no way to restore them from the page. Also undoes everything in later entries.
+## SP-015 · Before: live band product IDs in the sync script
+
+- **Bubble name:** "SP-015 · Before: live band product IDs in the sync script · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 16:01 UTC · **Timestamp:** 1795968119702
+- **Changed after it (backend workflow `billing_sync_org`, action "Server script" `bVZEY`):**
+  - In `BP_LIVE`, the three `LIVE_PRODUCT_NEEDED` values became the live Paddle band product IDs, in order: `pro_01m8m0m7baxz2qxt05xh3d0bj7` (places 26 to 250), `pro_01m8m0m7nh6y2qn62x189cmbdw` (251 to 500), `pro_01m8m0m7wmas24xcm79m4q0r9e` (501 to 1,000).
+  - Nothing else in the script changed.
+- **Restoring it undoes:** the live IDs. In live mode the sync would again stop with `ERROR:live_products_missing` whenever it needs a new band price. Also undoes everything in later entries.
 
 ## SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit
 
