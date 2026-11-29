@@ -371,7 +371,11 @@ Paddle's name still appears on invoices, receipts and card statements, because P
   The refusal pop-up follows the go-live pop-up's pattern: a close icon, an icon and heading, 40px margins, an info box showing the limit (or the free 25) and the count after assignment, and Close / Go to Billing buttons built as groups styled like the admin buttons.
 - **Limit can't go below current use:** saving a place limit lower than the number of people on live content sets is refused. The organisation isn't changed, there's no "saved" message, and a pop-up ("The limit can't go that low") shows the limit entered and the current count. It tells the admin to unassign people first, with Close and Go to Content sets buttons. An empty limit (no limit) can always be saved.
 - **Paid places tile:** shows billed places minus the free 25 (never below 0), with "N in total, first 25 free" underneath. Paddle already charges only places 26 and up, so this is display only.
-- **Known gap:** a refused go-live still shows no message. The cost preview and admin emails aren't built yet.
+- **Go-live refusal (29 November 2026, SP-014):** the go-live pop-up shows a notice before anyone clicks.
+  - It says the set can't go live yet, gives the count after going live and why (no plan, or over the limit), and has a Go to Billing link.
+  - The Go live button is faded until the set fits.
+- **Daily audience sync:** already gated. Each person is added through `9A`, one second apart, and anyone over the limit is held back and retried the next day.
+- The cost preview and admin emails aren't built yet.
 - Savepoints: `1795793642810` (before wording and limit).
 
 ## Still to do before live (updated 29 November 2026)
@@ -384,8 +388,7 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 - Local prices on the Embed pricing page via Paddle.js `PricePreview`, which detects the visitor's country from their IP address.
 - "Billing" link in `Embed_SideMenu`.
 - Clear error message if checkout fails.
-- Refusal pop-up on the go-live path.
-- Gate the daily live audience sync so it can't add people over the limit.
+- ~~Refusal on the go-live path~~ (SP-014). ~~Gate the daily live audience sync~~ (it was already gated through `9A`).
 - ~~Make the API connector, Paddle.js and the catalogue IDs switch between sandbox and live~~. Done 29 November 2026 (SP-013).
   - Test and branch versions use the sandbox. The live version uses live Paddle.
   - Three places to fill in at go-live:

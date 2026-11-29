@@ -21,6 +21,20 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit
+
+- **Bubble name:** "SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 09:36 UTC · **Timestamp:** 1795944971424
+- **Changed after it (reusable `embed_go_live_popup`):**
+  - **New notice box "Group F" (bVZHW)**, placed above the Cancel / Go live buttons: a white box with a grey border and 8px corners.
+    - It's shown only when the selected set isn't live yet **and** going live would put the organisation over its allowance. That means more than 25 billable people, **and** either no paid plan (or a cancelled one) or more than the place limit. This is the same rule as the backend gate on `1. wf_go_live_content_set`.
+    - It holds three texts:
+      - "This set can't go live yet"
+      - The count after going live. Without a plan, it says the first 25 are free and a plan is needed. With a plan, it gives the place limit and says to raise it or unassign people.
+      - A "Go to Billing" link, which opens `embed_admin_billing` (new workflow bVZHe).
+  - **`Button_GoLive`:** new last conditional. When the notice shows, the button is faded and can't be clicked.
+- **Restoring it undoes:** the notice and the faded button. A refused go-live would again do nothing with no message. Also undoes everything in later entries.
+
 ## SP-013 · Before: Paddle calls, Paddle.js and sync switch between sandbox (test) and live
 
 - **Bubble name:** "SP-013 · Before: Paddle calls, Paddle.js and sync switch between sandbox (test) and live · paddle-test"
