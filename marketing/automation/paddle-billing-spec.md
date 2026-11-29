@@ -386,7 +386,13 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 - Clear error message if checkout fails.
 - Refusal pop-up on the go-live path.
 - Gate the daily live audience sync so it can't add people over the limit.
-- Make the API connector, Paddle.js and the catalogue IDs switch between sandbox (test version) and live (live version), so testing stays in sandbox after deploy.
+- ~~Make the API connector, Paddle.js and the catalogue IDs switch between sandbox and live~~. Done 29 November 2026 (SP-013).
+  - Test and branch versions use the sandbox. The live version uses live Paddle.
+  - Three places to fill in at go-live:
+    1. **Live API key:** in the editor's API Connector "Paddle Billing (sandbox)" key field for live. Keep the sandbox key as the development key.
+    2. **Live client-side token:** replace `LIVE_TOKEN_NEEDED` in the HTML header of `embed_admin_billing` and `pay`.
+    3. **Live band product IDs:** replace `LIVE_PRODUCT_NEEDED` in `BP_LIVE` in the `billing_sync_org` server script.
+  - Also set the **default payment link** in the live Paddle dashboard to the live `/pay` page. The checkout opens as an overlay and passes no return link of its own.
 
 **2. Decisions:** all answered on 29 November 2026 (see Open points under In-app billing).
 

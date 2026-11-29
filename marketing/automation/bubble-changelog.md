@@ -21,6 +21,28 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-013 · Before: Paddle calls, Paddle.js and sync switch between sandbox (test) and live
+
+- **Bubble name:** "SP-013 · Before: Paddle calls, Paddle.js and sync switch between sandbox (test) and live · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 09:07 UTC · **Timestamp:** 1795943249851
+- **Changed after it:**
+  - **New global expression `paddle_api_host` (bVZHM):** "Isn't live version" formatted as text. It gives `sandbox-api.paddle.com` on test and branch versions, and `api.paddle.com` on live.
+  - **All nine Paddle API Connector calls** now start `https://[paddle_host]/…`. Each has a public `paddle_host` parameter whose sample value is the sandbox host.
+    - Re-initialised against the sandbox, with response fields unchanged: `get_notification`, `get_subscription_raw`, `list_transactions`, `get_invoice_pdf`, `get_update_card_transaction`, `create_portal_session`, `create_transaction`.
+    - Not re-initialised: `update_subscription` and `cancel_subscription_at_period_end`. Re-initialising would change or cancel a real sandbox subscription. Their stored response fields still apply.
+  - **All 12 steps that call Paddle** pass `paddle_api_host` as `paddle_host`:
+    - webhook: `get_notification`
+    - `billing_sync_org`: get, update and cancel
+    - Billing page: two checkout buttons, portal, invoice PDF, invoice list, update card, keep my plan, cancel.
+  - **Paddle.js** in the HTML headers of `embed_admin_billing` and `pay`:
+    - On `/version-…` it uses the sandbox and the `test_` token.
+    - On live it uses the live token. The `LIVE_TOKEN_NEEDED` placeholder means live checkout won't initialise until the real token is pasted in.
+  - **`billing_sync_org` server script:**
+    - New key `host` (from `paddle_api_host`).
+    - It uses sandbox band products on test and `BP_LIVE` on live.
+    - While the live IDs are still `LIVE_PRODUCT_NEEDED`, a live sync that needs a new price returns `ERROR:live_products_missing` and sends nothing to Paddle.
+- **Restoring it undoes:** the sandbox/live switch. Everything goes back to hard-coded sandbox addresses and token. Also undoes everything in later entries.
+
 ## SP-012 · Before: webhook reads cancellations made in Paddle
 
 - **Bubble name:** "SP-012 · Before: webhook reads cancellations made in Paddle (re-initialise get_notification) · paddle-test"
