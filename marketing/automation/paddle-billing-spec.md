@@ -432,7 +432,7 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
   - Monthly per-place rates that aren't in the brief are worked out by the brief's rule (+25%) and shown to up to 3 decimals, for example $5.469.
   - Not yet tested in a browser from another country. In the sandbox, a VPN or Paddle's country detection decides the currency.
 - ~~"Billing" link in `Embed_SideMenu`~~. Done instead as a **Billing tab within Settings** (General | Billing), 29 November 2026 (SP-017).
-- Clear error message if checkout fails.
+- ~~Clear error message if checkout fails~~. Done 29 November 2026 (SP-018). This also covers any other Paddle step on Billing.
 - ~~Refusal on the go-live path~~ (SP-014). ~~Gate the daily live audience sync~~ (it was already gated through `9A`).
 - ~~Make the API connector, Paddle.js and the catalogue IDs switch between sandbox and live~~. Done 29 November 2026 (SP-013).
   - Test and branch versions use the sandbox. The live version uses live Paddle.

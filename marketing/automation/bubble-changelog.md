@@ -21,6 +21,20 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-018 · Before: clear message when checkout or a Paddle step fails on Billing
+
+- **Bubble name:** "SP-018 · Before: clear message when checkout or a Paddle step fails on Billing · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 17:32 UTC · **Timestamp:** 1795973522479
+- **Changed after it (page `embed_admin_billing`):**
+  - **New event "An unhandled error occurs" (bVZJc)**, catching any workflow error. This covers the pay buttons, the invoice list and PDF, update card, cancel, keep my plan, and the portal. It replaces Bubble's default technical error pop-up. It:
+    - sets `checkout_error` to "Something went wrong reaching our payment provider. Please try again in a moment. If it keeps happening, email hello@learnt.ai."
+    - shows the same message in the page's alert.
+  - **Paddle.js header:** on `checkout.error` (the overlay can't open), it calls `bubble_fn_checkouterr`.
+    - That triggers the new "JavascripttoBubble A" (bVZJa).
+    - Its event (bVZJg) shows "Checkout couldn't open. Please try again in a moment. If it keeps happening, email hello@learnt.ai." in the same two places.
+  - **The existing `checkout_error` text (bVYyh)** under the pay buttons is now 12px, semibold, amber (the colour of the cancellation notice). Each pay button still clears it when pressed.
+- **Restoring it undoes:** the friendly messages. Errors would go back to Bubble's default pop-up, and a failed overlay would show nothing. Also undoes everything in later entries.
+
 ## SP-017 · Before: Billing as a tab within Settings
 
 - **Bubble name:** "SP-017 · Before: Billing as a tab within Settings · paddle-test"
