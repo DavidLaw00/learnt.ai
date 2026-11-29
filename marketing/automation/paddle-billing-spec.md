@@ -299,7 +299,7 @@ The price name carries the count, for example "Monthly (5 places)". Amounts are 
 
 **Testing:** Embed owners see "Owner only: sync this organisation with Paddle now" on the Billing page. It runs the same workflow straight away.
 
-**Live:** [HUMAN: before going live, create the three band products in the live Paddle account. Then put their IDs, and the live API base URL, into the server script and the API calls.]
+**Live:** band products created 29 November 2026 (see "Live catalogue"); their IDs are in `BP_LIVE` in the server script (SP-015). The live API base URL switch was done in SP-013.
 
 **Not covered yet:** a failed immediate charge on an increase. Paddle's default `on_payment_failure: prevent_change` leaves the subscription unchanged, the workflow stops on the error, and the next day's run tries again. A message to the admin is part of the failed-payment work.
 
@@ -378,6 +378,42 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 - The cost preview and admin emails aren't built yet.
 - Savepoints: `1795793642810` (before wording and limit).
 
+## Live catalogue (created 29 November 2026)
+
+Created in the live Paddle account with a single-use API key, under the CLAUDE.md exception of 29 November 2026. Each item was copied from the sandbox (name, description, tax category, type, `custom_data`, billing cycle, trial period, tax mode, quantity range, unit price and all 29 country overrides). It was then read back from live and compared field by field with the sandbox: all seven match. Before anything was created, live had no Embed products or prices (only the old "Learnt.ai | Essentials" and "Learnt.ai | Professional" products, which were left alone).
+
+| # | Item | Sandbox ID | Live ID |
+|---|---|---|---|
+| 1 | Product **Embed** (tax category `saas`) | `pro_01m8eewgcv6etnh0t1gcezq44p` | `pro_01m8m0m74eddnjvedwm4fdndqg` |
+| 2 | Price: places 26 to 250, annual (£48.00, qty 1–225) | `pri_01m8eewge0946hf2kef2evgkx8` | `pri_01m8m0mfyz2cvx6zfbqqctxne5` |
+| 3 | Price: places 251 to 500, annual (£42.00, qty 1–250) | `pri_01m8eewgez4wqyk5rs2s9vese6` | `pri_01m8m0mg455059jrybmcdb2fk3` |
+| 4 | Price: places 501 to 1,000, annual (£36.00, qty 1–500) | `pri_01m8eewgg0mtpsmae3hsd259hx` | `pri_01m8m0mg8vzn4esc3tp064thz7` |
+| 5 | Band product: places 26 to 250 (`band: 1`) | `pro_01m8gpgqy6z188ck3ppvjj4ajy` | `pro_01m8m0m7baxz2qxt05xh3d0bj7` |
+| 6 | Band product: places 251 to 500 (`band: 2`) | `pro_01m8gpgr11k18b98asy8pd2ey3` | `pro_01m8m0m7nh6y2qn62x189cmbdw` |
+| 7 | Band product: places 501 to 1,000 (`band: 3`) | `pro_01m8gpgr46g9nqwaprx0avcyrq` | `pro_01m8m0m7wmas24xcm79m4q0r9e` |
+
+**Country prices checked against the brief.** Before copying, the sandbox overrides on all three annual prices were checked against "Local prices" in `docs/embed-brief.md`. All 29 currencies match in every band, each country appears once, and no override exists for RU, AR or TR (ARS and TRY stay on automatic conversion).
+
+**Price previews (live `pricing-preview`, quantity 1 of each annual price, subtotals excluding tax):**
+
+| Country | Expected | Live result |
+|---|---|---|
+| GB | £48.00 / £42.00 / £36.00 | £48.00 / £42.00 / £36.00 |
+| US | $60.00 / $52.50 / $45.00 | $60.00 / $52.50 / $45.00 |
+| DE | €60.00 / €52.50 / €45.00 | €60.00 / €52.50 / €45.00 |
+| JP | ¥9,600 / ¥8,400 / ¥7,200 | ¥9,600 / ¥8,400 / ¥7,200 |
+| AU | A$96.00 / A$84.00 / A$72.00 | A$96.00 / A$84.00 / A$72.00 |
+| IN | ₹6,000 / ₹5,250 / ₹4,500 | ₹6,000.00 / ₹5,250.00 / ₹4,500.00 |
+| CA | C$90.00 / C$78.75 / C$67.50 | $90.00 / $78.75 / $67.50 (CAD; Paddle formats it as "$" for Canada) |
+
+Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,125,000, CL CLP 64,800 / 56,700 / 48,600, KR ₩84,000 / ₩73,500 / ₩63,000. All as the brief.
+
+**Mismatches:** none.
+
+**Wired into Bubble:** `BP_LIVE` in the `billing_sync_org` server script now holds the live IDs of items 5, 6 and 7 (paddle-test, SP-015). The live API key and live client-side token for Bubble are still to be added by a person.
+
+**[HUMAN]:** revoke the single-use live API key in the Paddle dashboard and remove the `api.paddle.com` network secret from the cloud environment.
+
 ## Still to do before live (updated 29 November 2026)
 
 **1. Build (agent, on `paddle-test`)**
@@ -394,14 +430,14 @@ Paddle's name still appears on invoices, receipts and card statements, because P
   - Three places to fill in at go-live:
     1. **Live API key:** in the editor's API Connector "Paddle Billing (sandbox)" key field for live. Keep the sandbox key as the development key.
     2. **Live client-side token:** replace `LIVE_TOKEN_NEEDED` in the HTML header of `embed_admin_billing` and `pay`.
-    3. **Live band product IDs:** replace `LIVE_PRODUCT_NEEDED` in `BP_LIVE` in the `billing_sync_org` server script.
+    3. ~~**Live band product IDs:** replace `LIVE_PRODUCT_NEEDED` in `BP_LIVE` in the `billing_sync_org` server script.~~ Done 29 November 2026 (SP-015).
   - Also set the **default payment link** in the live Paddle dashboard to the live `/pay` page. The checkout opens as an overlay and passes no return link of its own.
 
 **2. Decisions:** all answered on 29 November 2026 (see Open points under In-app billing).
 
 **3. Live Paddle Billing account [HUMAN]**
 - Account verified, website domain approved for checkout, payout currency set.
-- Catalogue copied to live: the Embed annual product, the three band prices, the monthly band products and local currency prices. Send the new IDs.
+- ~~Catalogue copied to live: the Embed annual product, the three band prices, the monthly band products and local currency prices. Send the new IDs.~~ Done 29 November 2026; see "Live catalogue" below.
 - Live API key, entered in Bubble's API Connector live key field (never in chat).
 - Live client-side token (`live_…`).
 - Notification destination pointing at the live `paddle_webhook` URL only. The Classic webhook stays as it is.

@@ -21,6 +21,15 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-015 · Before: live band product IDs in the sync script
+
+- **Bubble name:** "SP-015 · Before: live band product IDs in the sync script · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 16:01 UTC · **Timestamp:** 1795968119702
+- **Changed after it (backend workflow `billing_sync_org`, action "Server script" `bVZEY`):**
+  - In `BP_LIVE`, the three `LIVE_PRODUCT_NEEDED` values became the live Paddle band product IDs, in order: `pro_01m8m0m7baxz2qxt05xh3d0bj7` (places 26 to 250), `pro_01m8m0m7nh6y2qn62x189cmbdw` (251 to 500), `pro_01m8m0m7wmas24xcm79m4q0r9e` (501 to 1,000).
+  - Nothing else in the script changed.
+- **Restoring it undoes:** the live IDs. In live mode the sync would again stop with `ERROR:live_products_missing` whenever it needs a new band price. Also undoes everything in later entries.
+
 ## SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit
 
 - **Bubble name:** "SP-014 · Before: go-live pop-up explains when a set would go over the free 25 or place limit · paddle-test"
