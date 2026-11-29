@@ -137,6 +137,17 @@ Automatic checks (no AI): one correct answer, no duplicate or near-duplicate que
 - **Customer pack.** One page for customers' data protection impact assessments (DPIAs): data flow, what each setting exposes, controls, logging, and a recommendation to use business AI plans that don't train on their data. `[HUMAN: decide whether to produce this, and legal review]`
 - **The MCP server itself** stores no customer data. It logs metadata only (who, which tool, when, result) to Embed's audit records, with no question content or personal data in its own logs.
 
+### What other platforms do (provisional, all `[VERIFY]`)
+
+From `marketing/research/mcp-data-protection-patterns.md` (five platforms with MCP servers, checked 29 Nov 2026 from search results only, so not yet confirmed against the pages themselves):
+
+- **Who is responsible for data in the customer's AI tool:** two of five say outright that the customer is. None was found calling the customer's AI provider its own subprocessor. This supports the approach in "Roles" above.
+- **Sign-in:** all five offer OAuth. Three say the assistant inherits the person's permissions. This matches principle 1.
+- **Off by default:** none of the five was confirmed as off by default, and one reportedly can't be switched off or revoked once enabled. Embed's defaults in section 4 are stricter than the norm. That's deliberate and could be a selling point for an assurance product.
+- **Audit logging:** three of five log MCP activity, but some only log the first connection. Embed logs every call.
+- **DPIA pack:** none of the five offers one specific to MCP. This is a chance to stand out.
+- **ICO:** guidance on when a DPIA is needed and on monitoring workers is relevant. Whether capability scores count as "monitoring" is for Learnt.ai's adviser. `[HUMAN: get advice]`
+
 ## 9. Security
 
 - **Hidden instructions in content.** Uploaded documents and question text are data. The server treats tool inputs as untrusted, never follows instructions found in content, and relies on confirmation tokens and scopes so that injected text can't trigger going live or deletion.
