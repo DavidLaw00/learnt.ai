@@ -21,6 +21,26 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-016 · Before: local prices on the Embed pricing page
+
+- **Bubble name:** "SP-016 · Before: local prices on the Embed pricing page (Paddle location, brief's local price table) · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 16:39 UTC · **Timestamp:** 1795970342938
+- **Changed after it (page `embed-pricing`):**
+  - **HTML header:** a script `embPricing` holding the brief's local price table (29 currencies, symbols as in the brief). It builds every price text on the page for the chosen number of places and billing cycle.
+    - Paddle.js asks Paddle for a price preview with no address, so Paddle uses the visitor's IP address and returns their currency.
+    - The page then shows that currency's figures from the brief's table. Paddle's own amounts aren't used, so only approved figures appear.
+    - ARS, TRY, anything not in the table, and any failure all show GBP.
+    - Sandbox (test `pri_01m8eewge0946hf2kef2evgkx8`) on `/version-…`. Live (`pri_01m8m0mfyz2cvx6zfbqqctxne5`) once the `LIVE_TOKEN_NEEDED` placeholder is replaced with the live client token. Until then, live shows GBP.
+  - **New element "JavascripttoBubble B" (bVZIq):** suffix `embprice`, text value. The script sends 21 texts joined by `|`.
+  - **21 texts now show item #1–21 of that value**, split by `|`:
+    - hero line, Free £0, Capable headline and sentence, band explanation
+    - calculator total, three band lines, saving line
+    - the nine price-table cells, the examples line and the rounding note
+  - **Monthly text conditionals:** they point at the same items, because the script already allows for the billing cycle. The visibility conditionals, and the "Custom price" override over 1,000, are unchanged.
+  - **Run javascript** `embPricing.render(places, billing)` was added to page load, the places input, the slider event and the three billing toggles.
+  - **GBP output** was checked against the old texts at 100, 251 and 300 places, both cycles. It's identical, except the 501–1,000 monthly-equivalent cell now reads "£3.00" as the table showed before.
+- **Restoring it undoes:** local prices. The page goes back to GBP-only Bubble expressions. Also undoes everything in later entries.
+
 ## SP-015 · Before: payment-failed banner, plan-end pause after 14 days, restore paused people
 
 - **Numbering clash:** a parallel session (the live catalogue hand-off) also named its savepoint SP-015, four minutes earlier (16:01 UTC). Both savepoints exist in Bubble under these names. This one is the later. Tell them apart by timestamp. The next savepoint is SP-016.

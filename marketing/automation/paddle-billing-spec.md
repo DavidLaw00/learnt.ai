@@ -427,7 +427,10 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
     2. Check that `billing_plan_ended_at` is set and the "plan has ended" card shows.
     3. Run `billing_plan_end_pause` by hand from the editor, rather than waiting 14 days, and check the paused card.
     4. Press Restore people.
-- Local prices on the Embed pricing page via Paddle.js `PricePreview`, which detects the visitor's country from their IP address.
+- ~~Local prices on the Embed pricing page~~. Built 29 November 2026 (SP-016).
+  - Paddle detects the currency, and the figures come from the brief's table.
+  - Monthly per-place rates that aren't in the brief are worked out by the brief's rule (+25%) and shown to up to 3 decimals, for example $5.469.
+  - Not yet tested in a browser from another country. In the sandbox, a VPN or Paddle's country detection decides the currency.
 - "Billing" link in `Embed_SideMenu`.
 - Clear error message if checkout fails.
 - ~~Refusal on the go-live path~~ (SP-014). ~~Gate the daily live audience sync~~ (it was already gated through `9A`).
