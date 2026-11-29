@@ -132,6 +132,8 @@ This is separate from the marketing team's drafting work (Rule 3 still applies t
 - **Savepoint first.** Before each major change to the Bubble app (a new page, workflow, data type, API connection, or a batch of edits), create a Bubble savepoint on the branch being changed, with a message that says what is about to change. Tell the user its timestamp so it can be restored.
 - **Branches, not live.** Work on a development branch (currently `paddle-test`), never on Main or live, unless the user names one.
 - **Sandbox, not live.** Paddle work happens in the sandbox. Anything in the live Paddle account, and any deploy to live, is switched on by a human.
+  - **One exception (allowed by David Law, 29 November 2026):** using a separate live API key that David creates and later revokes, the agent may create the live product catalogue (the Embed products and their prices, including country prices) and check it with price previews.
+  - Nothing else in the live account: no verification, payout, webhook, payment link, payment recovery, customer, subscription or transaction changes.
 - The billing design and its decisions are in `marketing/automation/paddle-billing-spec.md`.
 - **Name savepoints and keep the change log.** Name each savepoint `SP-NNN · Before: <what is about to change> · <branch>`, numbering on from the last entry in `marketing/automation/bubble-changelog.md`. After the change, add an entry at the top of that log with: the name, branch, time (UTC), timestamp, what changed (pages, elements, workflows, fields), and what restoring it would undo. Commit the log with the work.
 
