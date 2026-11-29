@@ -321,7 +321,22 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 **Cancellations and the daily sync:** the sync only removes a cancellation it made itself, when the count dropped to 25 or fewer (`billing_auto_cancelled`). A cancellation the admin made, in the app or in Paddle's portal, is left alone (`SKIP:cancel_requested`), and no increases are charged while it's pending.
 
 **Open points:**
-- [HUMAN: decide what happens to people above 25 after a paid plan ends. The gates stop new assignments above 25, but people already assigned stay active.]
+- **When a paid plan ends** (decided by David Law, 29 November 2026). This covers the end of a cancelled period, and Paddle cancelling after failed payments.
+  - **Trigger:** only `subscription.canceled`. While a subscription is `past_due`, everyone stays active.
+  - **Days 0–14:** a notice on Billing and the admin pages: "Your plan has ended. From <date>, only 25 people will keep getting nudges."
+  - **Day 14, if still more than 25 billable people:**
+    - The 25 people who were assigned first stay active.
+    - Everyone else is paused, not unassigned. Their assignments are marked `billing_paused` = yes, with `billing_paused_at` set, and their history is kept.
+  - **Restoring:**
+    - When the organisation pays again, Billing offers **Restore N people** with one click.
+    - If they stay on the free plan, the admin can restore people one by one up to 25.
+    - Restoring clears `billing_paused`, and the normal gates and charges apply.
+- **Failed payments** (agreed 29 November 2026):
+  - Paddle's default dunning: up to seven retries over about 30 days, then cancel (`dunning_exhausted_action` = cancel).
+  - While `past_due`, admins see a "Payment failed" banner with an **Update card** button. Access isn't limited.
+  - When Paddle cancels, the plan-end rule above applies.
+- **ARS and TRY:** confirmed left on automatic conversion (David Law, 29 November 2026).
+- **The brief was updated at David Law's request on 29 November 2026** with the taxes wording, the free 25 on monthly, and the local price table.
 - Cancellations made outside the app (Paddle's customer portal, or Paddle's dashboard) are picked up by the webhook from 29 November 2026. Paddle sends `subscription.updated` with `scheduled_change.action = cancel`. The webhook sets `billing_cancel_requested`, unless the daily sync made that cancellation (`billing_auto_cancelled`). Removing the cancellation anywhere clears it. When the period ends, Paddle sends `subscription.canceled` and `billing_status` becomes canceled.
 
 ## Approving increases: user experience (decided by David Law, 27 November 2026)
@@ -364,18 +379,16 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 **1. Build (agent, on `paddle-test`)**
 - Cost preview when assigning or making a content set live.
 - Admin emails when billed places change.
-- Failed-payment handling: show a past-due notice and a link to update the card, once the policy is decided.
+- Failed-payment banner and **Update card** button while the subscription is past due.
+- Plan-end rule: a 14-day notice, then pause everyone beyond the first 25 assigned, with one-click restore.
+- Local prices on the Embed pricing page via Paddle.js `PricePreview`, which detects the visitor's country from their IP address.
 - "Billing" link in `Embed_SideMenu`.
 - Clear error message if checkout fails.
 - Refusal pop-up on the go-live path.
 - Gate the daily live audience sync so it can't add people over the limit.
 - Make the API connector, Paddle.js and the catalogue IDs switch between sandbox (test version) and live (live version), so testing stays in sandbox after deploy.
 
-**2. Decisions [HUMAN]**
-- What happens to people above 25 when a paid plan ends.
-- Failed-payment policy: how long before access is limited.
-- Leave out ARS and TRY: confirm.
-- Brief updates for public copy: VAT wording, whether the first 25 are free on monthly, local prices.
+**2. Decisions:** all answered on 29 November 2026 (see Open points under In-app billing).
 
 **3. Live Paddle Billing account [HUMAN]**
 - Account verified, website domain approved for checkout, payout currency set.

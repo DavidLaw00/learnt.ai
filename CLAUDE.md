@@ -60,8 +60,8 @@ Search for both before anything goes live.
 
 **The brief's "Open questions" section is off limits.** Nothing listed there may be used, implied or worked around until a human answers it and moves the answer into the brief. The ones most likely to catch you out:
 
-- **VAT.** Never say whether prices include VAT.
-- **Monthly payment and the free 25.** Don't say whether the first 25 places are free when paying monthly. Say "First 25 users free" only in the brief's own wording.
+- **Taxes.** Use only the brief's wording: "Prices exclude local taxes, which are added at checkout where they apply." (Answered 29 November 2026.)
+- **Local prices.** Quote a non-GBP price only from the brief's local price table, and only to an audience in that currency.
 - **Integrations, and how people receive nudges.** Don't name email, Slack, Teams, an app or any LMS or HR system as a delivery route or integration.
 - **Customer proof.** None exists.
 - **Target size and sectors.** Not set. Plans may propose a focus, marked `[HUMAN: confirm]`, but copy must not name one.
