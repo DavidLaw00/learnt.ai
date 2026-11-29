@@ -212,7 +212,7 @@ Paddle added UK VAT at 20% on top for a GB buyer with no VAT number. Tax for oth
 **Tested end to end (27 November 2026):** changing the sandbox subscription's `org_id` to a test Organisation produced a `subscription.updated` event. The workflow filled in all the billing fields: active, month, GBP, 320, next bill 27 December 2026.
 
 **Known gaps:**
-- `billing_scheduled_change` was typed as text when the call was set up, because the sample had no scheduled change. Re-initialise `get_notification` with an event that has one (for example a cancellation scheduled for the end of the period) so Bubble learns its fields.
+- Fixed 29 November 2026: `get_notification` re-initialised with a real cancellation event, so the scheduled change's action and date are read.
 - The checkout flow must put the Organisation's unique ID in `custom_data.org_id` and the billable count in `custom_data.billable_people` on every subscription it creates or updates.
 - [HUMAN: before going live, create a live API key with minimum permissions (Notifications read, Subscriptions read and write, Customers read and write, Transactions read and write), a live collection or a switch in Bubble, and a live notification destination pointing at the live app URL.]
 - [HUMAN: delete the test Organisation "Paddle Sandbox Test Organisation (delete after testing)" from the development database once testing is finished.]
@@ -302,7 +302,7 @@ Paddle's name still appears on invoices, receipts and card statements, because P
 
 **Open points:**
 - [HUMAN: decide what happens to people above 25 after a paid plan ends. The gates stop new assignments above 25, but people already assigned stay active.]
-- A cancellation made in Paddle's portal doesn't set `billing_cancel_requested`, so the page won't show the "ends on" notice. Using the in-app button avoids this.
+- Cancellations made outside the app (Paddle's customer portal, or Paddle's dashboard) are picked up by the webhook from 29 November 2026. Paddle sends `subscription.updated` with `scheduled_change.action = cancel`. The webhook sets `billing_cancel_requested`, unless the daily sync made that cancellation (`billing_auto_cancelled`). Removing the cancellation anywhere clears it. When the period ends, Paddle sends `subscription.canceled` and `billing_status` becomes canceled.
 
 ## Approving increases: user experience (decided by David Law, 27 November 2026)
 

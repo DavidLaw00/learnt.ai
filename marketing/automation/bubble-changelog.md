@@ -21,6 +21,19 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-012 · Before: webhook reads cancellations made in Paddle
+
+- **Bubble name:** "SP-012 · Before: webhook reads cancellations made in Paddle (re-initialise get_notification) · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 29 Nov 2026 06:55 UTC · **Timestamp:** 1795935308692
+- **Changed after it:**
+  - **`get_notification`** was re-initialised with a real cancellation event (`ntf_01m8gpm5wmqfn3dbtf78daeb24`), so Bubble now knows `scheduled_change.action` and `scheduled_change.effective_at`.
+  - **`paddle_webhook` "Make changes to Organisation":**
+    - `billing_scheduled_change` now stores the action (for example "cancel").
+    - New: `billing_cancel_requested` is set to yes when Paddle reports a scheduled cancellation that the daily sync didn't make. It's set to no when the cancellation is removed.
+    - This covers cancellations made in the app, in the customer portal, or by Learnt.ai staff in Paddle's dashboard.
+  - **`billing_sync_org`:** the step that sets `billing_auto_cancelled` to yes now runs *before* the cancel call, so the webhook never mistakes the sync's own cancellation for the customer's.
+- **Restoring it undoes:** the webhook's handling of cancellations. Also everything in later entries.
+
 ## SP-011 · Before: restyling the Payments and invoices card
 
 - **Bubble name:** "SP-011 · Before: restyling Payments and invoices card to match the Billing page · paddle-test"
