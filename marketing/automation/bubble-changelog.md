@@ -21,6 +21,44 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-031 · Before: checkout on the content set page, and assign the selected people after payment · Main
+
+- **Branch:** Main (`test`), at David's request
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796056614834
+- **Why:** when an admin assigned people beyond the free 25, the pop-up sent them to Billing to pay, and the people they had selected were forgotten. David asked for checkout to open where they are, and for those people to be assigned once payment goes through.
+- **What changed:**
+  - **New data type `Embed_PendingAssignment`:**
+    - Fields: organisation, content_set, users (list), assigned_by, places, cycle, status (pending / done / cancelled), applied_at.
+    - Privacy rule "Creator only": only the admin who created it can see or find it. The backend reads it with privacy rules ignored.
+  - **New backend workflow `billing-apply-pending-assignments`** (bVZLb), with parameter `org`. It takes the organisation's most recent pending selection from the last 24 hours and:
+    1. schedules `wf_assign_content_set_to_user` for each saved person (snapshot, manual, assigned by the original admin) (bVZLe)
+    2. schedules `wf_refresh_content_set_counts` (bVZLf)
+    3. marks the selection done (bVZLg).
+
+    The normal assignment gate still applies.
+  - **Webhook `paddle_webhook`:** new step `New plan active: assign the people saved before checkout` (bVZLh). On `subscription.created` with status active, it runs the workflow above 5 seconds later, after the organisation has been marked active.
+  - **Content set page (`embed_admin_content_set`):**
+    - **HTML header:** loads Paddle.js, using the same sandbox/live check as elsewhere. It reports `checkout.completed` and `checkout.closed` (without payment) back to the page.
+    - **New custom state `checkout_status`** (text).
+    - **Four new JavascripttoBubble elements,** placed at the bottom of the page:
+      - `JStoB Plan chooser annual picked` (bVZLi)
+      - `JStoB Plan chooser monthly picked` (bVZLk)
+      - `JStoB Checkout paid` (bVZLm)
+      - `JStoB Checkout closed without paying` (bVZLo)
+    - **Workflows:**
+      - `Annual picked in pop-up: save selection and open checkout` (bVZLq) and `Monthly picked in pop-up: save selection and open checkout` (bVZLw). Each saves the selection as an `Embed_PendingAssignment`, builds the transaction with the same server script as Billing, creates it in Paddle, and opens checkout with the email filled in and quantities locked.
+      - `Checkout paid: show confirmation and refresh the list` (bVZMC): sets `checkout_status` to paid and refreshes the assignment list after 12 and 30 seconds.
+      - `Checkout closed without paying: cancel the saved selection` (bVZMH).
+      - `Group_assign_selected is clicked` now resets `checkout_status` (bVZMK).
+    - **Popup Assignment refused:**
+      - New `Text Payment received` (bVZML), shown after payment.
+      - The message (bVZCR) and the plan chooser (bVZLX) are hidden after payment.
+      - The chooser's "Continue to payment" button now opens checkout on this page. Pages without the new connectors still go to Billing, as before.
+- **Restoring undoes:** all of the above. The pop-up goes back to sending admins to Billing, and their selection isn't remembered. The data type stays in the database until it's removed by hand.
+
+---
+
 ## SP-030 · Before: prefill the admin's email in Paddle checkout · Main
 
 - **Branch:** Main (`test`)
