@@ -4,6 +4,7 @@
   },
   "permissions": {
     "allow": [
+      "mcp__Bubble",
       "mcp__Bubble__*"
     ]
   }
