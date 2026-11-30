@@ -21,6 +21,20 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-022 · Before: restyle the cost preview boxes · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796034226870
+- **What changed:**
+  - Cost preview HTML on the content set page (bVZJk, class `emb-cost-a`) and in the go-live pop-up (bVZJm, class `emb-cost-l`) restyled as a card. It has a light tinted background, a primary-colour left edge and a round badge (`+k` or a tick). Below the badge sit a bold headline ("Assigning these people adds 1 billable place"), a body line with the amounts in bold, and a faint tax note.
+  - Tax note shortened to "Prices exclude local taxes." at David's request. This is shorter than the brief's full wording.
+  - bVZJk margins: 20 left and right, 4 top, 14 bottom.
+  - The calculation is unchanged.
+- **Restoring undoes:** the new styling and the shortened tax note. The plain-text preview from SP-019 comes back.
+
+---
+
 ## SP-021 · Before: fix Paddle host (settings record instead of yes/no text) and Billing page top gap
 
 - **Bubble name:** "SP-021 · Before: fix Paddle host (settings record instead of yes/no text) and Billing page top gap · paddle-test"
