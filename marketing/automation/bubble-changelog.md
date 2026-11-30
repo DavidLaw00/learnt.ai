@@ -21,6 +21,31 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-027 · Before: buy a plan straight from the upgrade pop-up, and buy buttons always shown on Billing · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796052283834
+- **Why:** David found that with 22 people assigned, trying to assign 5 more showed the upgrade pop-up, but Billing had no way to buy. The Pay monthly and Pay annually buttons only appeared once 25 or more people were assigned.
+- **What changed:**
+  - **Content set page, upgrade pop-up (Popup H, bVZCN):**
+    - The "Choose a plan" button is now **"Pay annually (save 20%)"** (bVZDE).
+    - A new **"Pay monthly"** button (bVZLB) shows only when there's no plan.
+    - Each button goes to Billing with `?checkout=year` or `?checkout=month` and `&places=<count after this assignment>`.
+    - The message is reworded.
+    - When the organisation is paying (the place-limit case), the button still says "Go to Billing" and opens Billing with no parameters.
+  - **Billing page (bVYut):**
+    - The Pay monthly and Pay annually buttons (Group C, bVYyZ) now show whenever there's no plan and 1,000 or fewer people, not only from 25 people.
+    - New text (bVZLL): "Your plan will cover N people", where N is the largest of people in use, the `places` parameter and 26.
+    - Under 25 people, the free-places text now points to the buttons.
+    - Both checkout scripts (bVYym, bVYys) size the plan as max(people in use, `places`).
+    - Two new page-load workflows (bVZLN for annual, bVZLS for monthly) open Paddle checkout straight away when the URL has `checkout=year` or `checkout=month` and there's no plan.
+    - After payment, the page reloads without the parameters, so checkout doesn't reopen.
+  - **Go-live pop-up (bVIAy):** the "Go to Billing" link (bVZHg) now passes `places=<count after going live>`.
+- **Restoring undoes:** all of the above. The pop-up goes back to "Choose a plan", and the Billing buttons show only from 25 people.
+
+---
+
 ## SP-027 · Before: manager reporting · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`), created from Main (`test`), which matched live at the time
