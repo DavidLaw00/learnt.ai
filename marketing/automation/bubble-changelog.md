@@ -21,6 +21,27 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-023 · Before: paid places kept until renewal, failed increases go past due, spare places on Billing · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796041872328
+- **What changed:**
+  - `billing_sync_org` server script (bVZEY):
+    - Paid places are a ceiling until renewal. Decreases are only sent in the last 3 days before `next_billed_at`.
+    - Increases are charged above the paid places, with `on_payment_failure: apply_change`.
+    - `billable_people` now holds the paid places.
+  - Billing overview HTML (bVZDP):
+    - A "Paid for" band on the meter.
+    - A "N paid places ready to use" card when paid places exceed people in use, with the renewal date.
+    - "How billing works" text updated.
+  - Cost previews (bVZJk, bVZJm):
+    - New `data-paid` and `data-st` attributes.
+    - Spare paid places are used first. The preview says the bill doesn't change when the new people fit within paid places.
+- **Restoring undoes:** all of the above. The sync goes back to lowering the bill straight away, and failed increases go back to `prevent_change`.
+
+---
+
 ## SP-022 · Before: restyle the cost preview boxes · paddle-test
 
 - **Branch:** `paddle-test` (`13psj`)

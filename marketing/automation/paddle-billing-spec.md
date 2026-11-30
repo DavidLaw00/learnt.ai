@@ -279,7 +279,8 @@ When live Paddle Billing is set up, register **only** the `paddle_webhook` URL a
    | 25 or fewer, cancellation already scheduled | `NONE` | Nothing |
    | Same count as billed, nothing scheduled | `NONE` | Nothing |
    | More than billed | update body | New items, `prorated_immediately`: the difference is charged now |
-   | Fewer than billed (still over 25) | update body | New items, `do_not_bill`: the lower amount applies from renewal |
+   | Fewer than billed (still over 25), more than 3 days before renewal | `NONE` | Nothing. Paid places are kept until renewal (SP-023) |
+   | Fewer than billed (still over 25), in the last 3 days before renewal | update body | New items, `do_not_bill`: the lower amount applies from renewal |
    | Back above 25 with a cancellation scheduled | update body | `scheduled_change: null` (plus new items if the count changed) |
 
    Every update also sets `custom_data.billable_people` to the new count, so the webhook updates `billed_places`.
@@ -301,7 +302,9 @@ The price name carries the count, for example "Monthly (5 places)". Amounts are 
 
 **Live:** band products created 29 November 2026 (see "Live catalogue"); their IDs are in `BP_LIVE` in the server script (SP-015). The live API base URL switch was done in SP-013.
 
-**Not covered yet:** a failed immediate charge on an increase. Paddle's default `on_payment_failure: prevent_change` leaves the subscription unchanged, the workflow stops on the error, and the next day's run tries again. A message to the admin is part of the failed-payment work.
+**Paid places last until renewal (SP-023, 30 November 2026, decided by David Law).** Once paid for, a place stays paid until the next bill, so an admin can unassign one person and assign another without paying twice. Increases are charged when the count goes above the paid places. Decreases are applied only in the last 3 days before `next_billed_at`, which gives the daily sync three chances before the renewal. Dropping to 25 or fewer still schedules a cancellation at the end of the period straight away. `custom_data.billable_people` (and so `billed_places`) holds the paid places, not the count in use.
+
+**Failed charge on an increase (SP-023).** Increases are sent with `on_payment_failure: apply_change`. If the card fails, Paddle applies the new places and the subscription becomes `past_due`. The past-due banner shows, the sync makes no further changes while it's past due, and Paddle's dunning retries. If dunning fails, Paddle cancels, and the plan-end pause applies 14 days later. Extra people therefore can't stay active indefinitely without payment. Assignments aren't blocked while past due (open point).
 
 ## Manage billing and the upgrade prompt (built on `paddle-test`, 28 November 2026)
 
