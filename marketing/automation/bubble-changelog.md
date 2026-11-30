@@ -21,6 +21,16 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-027 · Before: manager reporting · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`), created from Main (`test`), which matched live at the time
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796051074629
+- **What changed:** nothing yet. New branch for building manager reporting, kept apart from Main and live. Taken at David's request.
+- **Restoring undoes:** all manager-reporting work on this branch.
+
+---
+
 ## SP-026 · Before: deploy Main (with paddle-test merged) to live · Main
 
 - **Branch:** Main (`test`)
