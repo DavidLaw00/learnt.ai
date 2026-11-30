@@ -59,6 +59,7 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 - **Follow-up fixes after the first live test (same day, no new savepoint):**
   - `JStoB Plan chooser annual picked` and `JStoB Plan chooser monthly picked` now have "Publish value" switched on. Without it, the number of places reached Bubble empty and the plan fell back to 26.
   - Paddle checkout showed "Something went wrong" when opened from the pop-up. The only change since the last successful live purchase was the email prefill from SP-030 (`customer.email` passed with `transactionId`), so it has been removed from all six "open checkout" steps (bVZBv, bVZBw, bVZLR, bVZLW, bVZLv, bVZMB). The quantity lock (`allowQuantity: false`) stays. To prefill the email later, create the Paddle customer first and put its id on the transaction.
+  - The checkout still failed on live with only `allowQuantity: false` left. All six steps are now back to the exact script that worked on live earlier today: `Paddle.Checkout.open({ transactionId, settings: { displayMode: "overlay", theme: "light" } })`. The checkout quantity controls show again. Changing them in Paddle doesn't change Embed: the overnight sync resets the subscription to the places in use.
 
 ---
 
