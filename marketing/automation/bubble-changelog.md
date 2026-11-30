@@ -21,6 +21,16 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-026 · Before: deploy Main (with paddle-test merged) to live · Main
+
+- **Branch:** Main (`test`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796050261040
+- **What changed:** taken after David merged `paddle-test` into Main (114 non-conflicting changes) and before he deploys Main to live. Taken at David's request.
+- **Restoring undoes:** nothing yet. This is the point to return Main to if the deploy needs rolling back.
+
+---
+
 ## SP-025 · Before: merge paddle-test into Main · paddle-test
 
 - **Branch:** `paddle-test` (`13psj`)
