@@ -21,6 +21,16 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-025 · Before: merge paddle-test into Main · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796049154107
+- **What changed:** nothing yet. This is the restore point before David merges `paddle-test` into Main and deploys.
+- **Restoring undoes:** nothing on `paddle-test` beyond this point.
+
+---
+
 ## SP-024 · Before: live Paddle client-side token in Billing, pay and pricing page headers · paddle-test
 
 - **Branch:** `paddle-test` (`13psj`)
