@@ -21,6 +21,25 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-021 · Before: fix Paddle host (settings record instead of yes/no text) and Billing page top gap
+
+- **Bubble name:** "SP-021 · Before: fix Paddle host (settings record instead of yes/no text) and Billing page top gap · paddle-test"
+- **Numbering:** SP-020 is reserved for the Postmark admin-email session (see `postmark-admin-emails-handoff.md`), so this one is SP-021.
+- **Branch:** paddle-test (`13psj`) · **Time:** 30 Nov 2026 10:06 UTC · **Timestamp:** 1796033203003
+- **Bug found:** since SP-013, the global expression `paddle_api_host` returned the text "yes" instead of a host.
+  - Bubble ignored the yes/no formatting properties, so every Paddle call failed ("Unable to resolve DNS for yes"). This covered the webhook's `get_notification`, the daily sync, and all calls on the Billing page.
+  - On Billing it showed as the SP-018 message "Something went wrong reaching our payment provider…".
+- **Changed after it:**
+  - **New data type `Embed_AppConfig`** with field `paddle_host` (text).
+    - Privacy: logged-in users can find it and see `paddle_host` only. Backend workflows ignore privacy.
+    - **Test database:** one record, `paddle_host` = `sandbox-api.paddle.com`.
+  - **`paddle_api_host` (bVZHM)** is now "Search for Embed_AppConfigs:first item's paddle_host, defaulting to api.paddle.com".
+    - Test and live have separate databases, so test reads the sandbox host. Live has no record and gets `api.paddle.com`.
+    - The sync script still detects live by the host being `api.paddle.com`.
+  - **Billing page:** "JavascripttoBubble A" (bVZJa, checkout error) moved from the top of the page to the bottom. At the top it added a 30px gap above the side menu and main panel.
+  - **Embed pricing page:** "JavascripttoBubble B" (bVZIq, local prices) also moved to the bottom, for the same reason.
+- **Restoring it undoes:** the fix. Paddle calls would fail again, and the gaps would come back. Also undoes everything in later entries.
+
 ## SP-019 · Before: cost preview when assigning people or making a set live
 
 - **Bubble name:** "SP-019 · Before: cost preview when assigning people or making a set live · paddle-test"

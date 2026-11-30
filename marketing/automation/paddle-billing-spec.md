@@ -442,6 +442,7 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
     1. **Live API key:** in the editor's API Connector "Paddle Billing (sandbox)" key field for live. Keep the sandbox key as the development key.
     2. **Live client-side token:** replace `LIVE_TOKEN_NEEDED` in the HTML header of `embed_admin_billing` and `pay`.
     3. ~~**Live band product IDs:** replace `LIVE_PRODUCT_NEEDED` in `BP_LIVE` in the `billing_sync_org` server script.~~ Done 29 November 2026 (SP-015).
+  - **Paddle host (fixed 30 November 2026, SP-021):** it comes from the `Embed_AppConfig` record. The test database holds `sandbox-api.paddle.com`. **Don't create an `Embed_AppConfig` record in the live database.** With no record, live falls back to `api.paddle.com`.
   - Also set the **default payment link** in the live Paddle dashboard to the live `/pay` page. The checkout opens as an overlay and passes no return link of its own.
 
 - **Admin emails** (decided by David Law, 29 November 2026): two only, both from noreply@learnt.ai via Postmark, sent to every admin.
