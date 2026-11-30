@@ -21,6 +21,16 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-024 · Before: live Paddle client-side token in Billing, pay and pricing page headers · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796048923237
+- **What changed:** in the HTML headers of `embed_admin_billing` (bVYut), `pay` (bVYuS) and `embed-pricing` (bVYlt), the `LIVE_TOKEN_NEEDED` placeholder is replaced with the live client-side token "Embed web checkout". Nothing else changed, and test and branch versions still use the sandbox token.
+- **Restoring undoes:** the live token. Live checkout and live local prices would stop initialising.
+
+---
+
 ## SP-023 · Before: paid places kept until renewal, failed increases go past due, spare places on Billing · paddle-test
 
 - **Branch:** `paddle-test` (`13psj`)
