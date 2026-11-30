@@ -21,6 +21,25 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-030 · Before: prefill the admin's email in Paddle checkout · Main
+
+- **Branch:** Main (`test`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796056142240
+- **What changed:** in the four "Run javascript" steps that open checkout on Billing, the script now passes the email and turns off quantity and line editing. The four steps are:
+  - Button Pay monthly (bVZBv)
+  - Button Pay annually (bVZBw)
+  - `Page loaded with checkout=year: open annual checkout` (bVZLR)
+  - `Page loaded with checkout=month: open monthly checkout` (bVZLW)
+
+  The details:
+  - `param2` is the current user's email, passed as `customer.email`. If the user has no email stored (for example some SSO accounts), the field is left blank.
+  - `settings.allowQuantity: false`, so the buyer can't change quantities or remove lines in checkout. Changing them would put the subscription out of step with the places chosen in Embed.
+  - `settings.allowDiscountRemoval: false`.
+- **Restoring undoes:** the email prefill and the quantity lock.
+
+---
+
 ## SP-029 · Before: treat /version-live as live (not sandbox) in Paddle.js headers and plan choosers · Main
 
 - **Branch:** Main (`test`)
