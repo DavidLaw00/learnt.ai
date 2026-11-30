@@ -21,6 +21,19 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-029 · Before: treat /version-live as live (not sandbox) in Paddle.js headers and plan choosers · Main
+
+- **Branch:** Main (`test`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796055688618
+- **Why:** On `learnt.ai/version-live/...`, the page treated itself as the sandbox, because the check was "the path starts with `/version-`". Bubble created the transaction in live Paddle, but checkout opened with the sandbox Paddle.js, so Paddle's overlay showed "Page Not Found".
+- **What changed:** the sandbox check is now `/^\/version-(?!live(\/|$))/`. That means sandbox on `/version-test` and branch versions, and live with no prefix or on `/version-live`. It's updated in:
+  - the HTML headers of `embed_admin_billing` (bVYut), `pay` (bVYuS) and `embed-pricing` (bVYlt)
+  - `HTML Plan chooser (upgrade pop-up)` (bVZLX) and `HTML Plan chooser (Billing)` (bVZLZ).
+- **Restoring undoes:** the fix. `/version-live` would use the sandbox in the browser again.
+
+---
+
 ## SP-028 · Before: plan chooser (places, monthly/annual, price) in the upgrade pop-up and on Billing · Main
 
 - **Branch:** Main (`test`). David asked for these billing fixes to be made directly in Main.
