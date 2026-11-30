@@ -21,6 +21,39 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-028 · Before: plan chooser (places, monthly/annual, price) in the upgrade pop-up and on Billing · Main
+
+- **Branch:** Main (`test`). David asked for these billing fixes to be made directly in Main.
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796053880560
+- **Why:** David found the SP-027 pop-up buttons hard to read. The plan size ("Your plan will cover N people") wasn't something he could change. He asked for a chooser like the pricing page.
+- **What changed:**
+  - **New `HTML Plan chooser (upgrade pop-up)` (bVZLX) in `Popup Assignment refused` (bVZCN, was Popup H):**
+    - An Annual (save 20%) / Monthly toggle.
+    - A Places stepper that starts at the number needed. It allows at least 26 and at most 1,000.
+    - A price breakdown by band, using the brief's local price table, with the total and the saving.
+    - A "Continue to payment" button.
+    - The note "Prices exclude local taxes, which are added at checkout where they apply."
+    - The visitor's currency comes from Paddle's location check, as on the pricing page.
+    - The button goes to Billing with `?checkout=year|month&places=N`. The existing page-load workflows then open Paddle checkout for that number.
+    - Shown only when there's no plan.
+  - **Pop-up, when there's no plan:**
+    - The message now reads "Assigning these people would take you to N people… you need a paid plan".
+    - `Group Place limit summary` (bVZCs, was Group KZZZZ), `Button Go to Billing` (bVZDE, was Group NZZZZ) and `Button Pay monthly (replaced by plan chooser)` (bVZLB) are hidden.
+    - The place-limit case for paying organisations is unchanged.
+  - **New `HTML Plan chooser (Billing)` (bVZLZ) on Billing, in Group A:** the same chooser. It starts at max(people in use, the `places` parameter), and is shown when there's no plan and 1,000 or fewer people.
+  - **Billing page:**
+    - `Group Pay buttons (replaced by plan chooser)` (bVYyZ, was Group C) and `Text Plan size (replaced by plan chooser)` (bVZLL) are now always hidden.
+    - The free-places text (bVYyV) is shortened.
+  - **Renamed:**
+    - `Page loaded with checkout=year: open annual checkout` (bVZLN)
+    - `Page loaded with checkout=month: open monthly checkout` (bVZLS)
+    - `Button Pay monthly clicked: go to Billing (unused)` (bVZLF)
+    - `Text Pay monthly` (bVZLD)
+- **Restoring undoes:** both choosers. The SP-027 pop-up buttons and the Billing Pay monthly/Pay annually buttons come back.
+
+---
+
 ## SP-027 · Before: buy a plan straight from the upgrade pop-up, and buy buttons always shown on Billing · paddle-test
 
 - **Branch:** `paddle-test` (`13psj`)
