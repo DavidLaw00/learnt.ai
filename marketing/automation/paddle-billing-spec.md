@@ -420,7 +420,16 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
 - ~~Cost preview when assigning or making a content set live~~. Done 29 November 2026 (SP-019).
   - It appears under the Assign button and in the go-live pop-up, for paying organisations.
   - It's an estimate. Paddle's own pro-rata charge, made at the overnight sync, is the exact figure.
-- Admin emails when billed places change.
+- ~~Admin emails when billed places change~~. Built 30 November 2026 (SP-020). Not yet tested end to end.
+  - **Postmark templates** on the `learnt.ai_embed` layout:
+    - `embed-place-limit-reached`: "Some people couldn't be added to Embed".
+    - `embed-plan-ended`: "Your Embed plan has ended".
+  - **Who gets them:** every admin in the organisation, each with their own first name.
+  - **When the place-limit email is sent:** when the daily live audience sync can't add someone because the paying organisation is at its place limit. It's sent at most once every 24 hours (`billing_limit_email_sent_at`). Manual assignments already show the refusal pop-up, so they don't trigger it.
+  - **When the plan-ended email is sent:** on `subscription.canceled`, if more than 25 people are billable. The pause date is the plan-end date + 14 days.
+  - **To test:**
+    - **Place limit:** on a paying sandbox organisation with a live audience, set a place limit lower than the audience size, then let the daily sync run, or run `1. trigger_live_audience_sync` from the editor.
+    - **Plan ended:** use the plan-end test above, on an organisation with more than 25 billable people.
 - ~~Failed-payment banner~~ and ~~plan-end pause and restore~~. Built 29 November 2026 (SP-015). Not yet tested by clicking. How it works:
   - **Restore:** there's one **Restore people** button rather than restoring people one at a time. It brings everyone back on a paid plan, and up to 25 on the free plan, because the existing assignment gate decides.
   - **Original assignment type:** people restored from an automatic audience come back as manual assignments. The daily audience sync also re-adds anyone still in an audience once there's room.

@@ -1,6 +1,8 @@
 # Hand-off: two admin emails for Embed billing (Postmark templates and Bubble wiring)
 
-Written 29 November 2026 for a new Claude Code session. Status: ready once the Postmark network secret is saved.
+Written 29 November 2026 for a new Claude Code session.
+
+**Status: done on 30 November 2026 (SP-020).** See `bubble-changelog.md`. One change from step 4A: the place-limit trigger is a separate workflow, `billing_place_limit_check`, scheduled alongside `9A`. Putting it inside `9A` wouldn't work, because `9A` refuses in its event condition and then runs no actions at all.
 
 ## Before you start (the person running the session)
 
