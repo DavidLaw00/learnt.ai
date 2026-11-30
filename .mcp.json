@@ -15,7 +15,8 @@
         "POSTMARK_SERVER_TOKEN": "${POSTMARK_SERVER_TOKEN:-injected-by-network-proxy}",
         "DEFAULT_SENDER_EMAIL": "noreply@learnt.ai",
         "DEFAULT_MESSAGE_STREAM": "embed_transactional",
-        "AGENT_LABEL": "claude-code-learnt"
+        "AGENT_LABEL": "claude-code-learnt",
+        "NODE_USE_ENV_PROXY": "1"
       }
     }
   }
