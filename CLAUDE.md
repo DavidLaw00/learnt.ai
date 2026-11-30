@@ -130,7 +130,13 @@ Shared files:
 This is separate from the marketing team's drafting work (Rule 3 still applies to marketing). For the Bubble app `learntai` and Paddle billing:
 
 - **Savepoint first.** Before each major change to the Bubble app (a new page, workflow, data type, API connection, or a batch of edits), create a Bubble savepoint on the branch being changed, with a message that says what is about to change. Tell the user its timestamp so it can be restored.
-- **Branches, not live.** Work on a development branch (currently `paddle-test`), never on Main or live, unless the user names one.
+- **Branches, not live.** Work on a development branch (currently `manager-reporting`), never on Main or live, unless the user names one.
+- **Give everything a clear name.** Every element, workflow, custom event, backend workflow, custom state, reusable and option set the agent creates gets a name that says what it is and what it does, so a person reading the editor can follow it without opening it. Never leave Bubble's defaults ("Group A", "Button B", "Text C", "Repeating Group D", "custom event 1").
+  - **Elements:** element type, then purpose, in plain words, for example `Group Team summary`, `RG Team members`, `Text Member name`, `Button Export report`, `Input Date from`, `Popup Confirm cancel`. Use the same short type prefixes the page already uses.
+  - **Workflows:** the trigger and what it does, for example `Button Export report clicked: build CSV`, `Page loaded: redirect if logged out`.
+  - **Custom events and backend workflows:** verb and object, lower case with hyphens, for example `build-team-report`, `send-weekly-manager-summary`.
+  - **Custom states:** what they hold, for example `selected_member`, `date_range_start`.
+  - Rename any element or workflow the agent edits if it still has a default name, but don't rename things it isn't otherwise touching. List the new names in the change log entry.
 - **Sandbox, not live.** Paddle work happens in the sandbox. Anything in the live Paddle account, and any deploy to live, is switched on by a human.
   - **One exception (allowed by David Law, 29 November 2026):** using a separate live API key that David creates and later revokes, the agent may create the live product catalogue (the Embed products and their prices, including country prices) and check it with price previews.
   - Nothing else in the live account: no verification, payout, webhook, payment link, payment recovery, customer, subscription or transaction changes.
