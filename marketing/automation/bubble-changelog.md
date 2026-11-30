@@ -21,6 +21,30 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-020 · Before: admin billing emails (place limit reached, plan ended)
+
+- **Bubble name:** "SP-020 · Before: admin billing emails (place limit reached, plan ended) · paddle-test"
+- **Branch:** paddle-test (`13psj`) · **Time:** 30 Nov 2026 (UTC) · **Timestamp:** 1796030660842
+- **Changed after it:**
+  - **New field:** `Organisation.billing_limit_email_sent_at` (date). It limits the place-limit email to one every 24 hours per organisation.
+  - **Two new API Connector calls** in the "Postmark" collection (`bTJjY0`). Both POST to `/email/withTemplate` on stream `embed_transactional` from noreply@learnt.ai. David pasted the server token and initialised them, which sent one test email of each to his test inbox.
+    - `Embed_Admin_Place_Limit_Reached` (`bVZJw`): template `embed-place-limit-reached`, model `name`, `limit`, `billing_url`.
+    - `Embed_Admin_Plan_Ended` (`bVZKF`): template `embed-plan-ended`, model `name`, `pause_date`, `billing_url`.
+  - **New backend workflow `billing_send_admin_email` (`bVZKM`)**, with parameters `user`, `kind` ("limit" or "ended") and `org`.
+    - Runs only when the user is in the org and has an email.
+    - Sends the place-limit email when `kind` is "limit", with `limit` = the org's `billing_place_limit`.
+    - Sends the plan-ended email when `kind` is "ended" and `billing_plan_ended_at` is set, with `pause_date` = `billing_plan_ended_at` + 14 days, formatted like "14 December 2026".
+    - `billing_url` = Website home URL + `embed_admin_billing`. It includes `/version-…` on test branches.
+  - **New backend workflow `billing_place_limit_check` (`bVZKd`)**, with parameters `content_set` and `user`.
+    - **Its condition copies the case where `9A` refuses someone:** the set is live, the person is active in the org and not already billable, and the org is paying with a place limit. Billable people must be at or over both the limit and 25. It also needs `billing_limit_email_sent_at` to be empty or more than 24 hours old.
+    - **Actions:** set `billing_limit_email_sent_at` to now (`bVZKf`), then schedule `billing_send_admin_email` with kind "limit" for every admin in the org (`bVZKg`).
+  - **`9. ce_apply_live_content_set_sync` (`bVOui0`):** new action `bVZKi`, straight after the `9A` scheduling (`bVOxR`). It schedules `billing_place_limit_check` on the same list of people. `9A` itself is unchanged.
+    - **Why not inside `9A`, as the hand-off said:** `9A` refuses in its event condition, so none of its actions run when someone is refused.
+  - **`paddle_webhook` (`bVYuk`):** new action `bVZKh`, just before `bVZID`. On `subscription.canceled`, it schedules `billing_send_admin_email` with kind "ended" for every admin in the org.
+    - It runs only when the org has more than 25 billable people and `billing_plan_ended_at` is still empty, so a repeated cancel event doesn't send it twice.
+- **Postmark (not part of the savepoint):** templates `embed-place-limit-reached` (ID 48833319) and `embed-plan-ended` (ID 48833287) were created on the `learnt.ai_embed` layout. Restoring the savepoint doesn't remove them.
+- **Restoring it undoes:** the new field, both API calls, both new backend workflows, the new step in `9. ce_apply_live_content_set_sync` and the new step in `paddle_webhook`.
+
 ## SP-019 · Before: cost preview when assigning people or making a set live
 
 - **Bubble name:** "SP-019 · Before: cost preview when assigning people or making a set live · paddle-test"
