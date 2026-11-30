@@ -21,6 +21,138 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-031 · Before: checkout on the content set page, and assign the selected people after payment · Main
+
+- **Branch:** Main (`test`), at David's request
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796056614834
+- **Why:** when an admin assigned people beyond the free 25, the pop-up sent them to Billing to pay, and the people they had selected were forgotten. David asked for checkout to open where they are, and for those people to be assigned once payment goes through.
+- **What changed:**
+  - **New data type `Embed_PendingAssignment`:**
+    - Fields: organisation, content_set, users (list), assigned_by, places, cycle, status (pending / done / cancelled), applied_at.
+    - Privacy rule "Creator only": only the admin who created it can see or find it. The backend reads it with privacy rules ignored.
+  - **New backend workflow `billing-apply-pending-assignments`** (bVZLb), with parameter `org`. It takes the organisation's most recent pending selection from the last 24 hours and:
+    1. schedules `wf_assign_content_set_to_user` for each saved person (snapshot, manual, assigned by the original admin) (bVZLe)
+    2. schedules `wf_refresh_content_set_counts` (bVZLf)
+    3. marks the selection done (bVZLg).
+
+    The normal assignment gate still applies.
+  - **Webhook `paddle_webhook`:** new step `New plan active: assign the people saved before checkout` (bVZLh). On `subscription.created` with status active, it runs the workflow above 5 seconds later, after the organisation has been marked active.
+  - **Content set page (`embed_admin_content_set`):**
+    - **HTML header:** loads Paddle.js, using the same sandbox/live check as elsewhere. It reports `checkout.completed` and `checkout.closed` (without payment) back to the page.
+    - **New custom state `checkout_status`** (text).
+    - **Four new JavascripttoBubble elements,** placed at the bottom of the page:
+      - `JStoB Plan chooser annual picked` (bVZLi)
+      - `JStoB Plan chooser monthly picked` (bVZLk)
+      - `JStoB Checkout paid` (bVZLm)
+      - `JStoB Checkout closed without paying` (bVZLo)
+    - **Workflows:**
+      - `Annual picked in pop-up: save selection and open checkout` (bVZLq) and `Monthly picked in pop-up: save selection and open checkout` (bVZLw). Each saves the selection as an `Embed_PendingAssignment`, builds the transaction with the same server script as Billing, creates it in Paddle, and opens checkout with the email filled in and quantities locked.
+      - `Checkout paid: show confirmation and refresh the list` (bVZMC): sets `checkout_status` to paid and refreshes the assignment list after 12 and 30 seconds.
+      - `Checkout closed without paying: cancel the saved selection` (bVZMH).
+      - `Group_assign_selected is clicked` now resets `checkout_status` (bVZMK).
+    - **Popup Assignment refused:**
+      - New `Text Payment received` (bVZML), shown after payment.
+      - The message (bVZCR) and the plan chooser (bVZLX) are hidden after payment.
+      - The chooser's "Continue to payment" button now opens checkout on this page. Pages without the new connectors still go to Billing, as before.
+- **Restoring undoes:** all of the above. The pop-up goes back to sending admins to Billing, and their selection isn't remembered. The data type stays in the database until it's removed by hand.
+- **Follow-up fixes after the first live test (same day, no new savepoint):**
+  - `JStoB Plan chooser annual picked` and `JStoB Plan chooser monthly picked` now have "Publish value" switched on. Without it, the number of places reached Bubble empty and the plan fell back to 26.
+  - Paddle checkout showed "Something went wrong" when opened from the pop-up. The only change since the last successful live purchase was the email prefill from SP-030 (`customer.email` passed with `transactionId`), so it has been removed from all six "open checkout" steps (bVZBv, bVZBw, bVZLR, bVZLW, bVZLv, bVZMB). The quantity lock (`allowQuantity: false`) stays. To prefill the email later, create the Paddle customer first and put its id on the transaction.
+  - The checkout still failed on live with only `allowQuantity: false` left. All six steps are now back to the exact script that worked on live earlier today: `Paddle.Checkout.open({ transactionId, settings: { displayMode: "overlay", theme: "light" } })`. The checkout quantity controls show again. Changing them in Paddle doesn't change Embed: the overnight sync resets the subscription to the places in use.
+
+---
+
+## SP-030 · Before: prefill the admin's email in Paddle checkout · Main
+
+- **Branch:** Main (`test`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796056142240
+- **What changed:** in the four "Run javascript" steps that open checkout on Billing, the script now passes the email and turns off quantity and line editing. The four steps are:
+  - Button Pay monthly (bVZBv)
+  - Button Pay annually (bVZBw)
+  - `Page loaded with checkout=year: open annual checkout` (bVZLR)
+  - `Page loaded with checkout=month: open monthly checkout` (bVZLW)
+
+  The details:
+  - `param2` is the current user's email, passed as `customer.email`. If the user has no email stored (for example some SSO accounts), the field is left blank.
+  - `settings.allowQuantity: false`, so the buyer can't change quantities or remove lines in checkout. Changing them would put the subscription out of step with the places chosen in Embed.
+  - `settings.allowDiscountRemoval: false`.
+- **Restoring undoes:** the email prefill and the quantity lock.
+
+---
+
+## SP-029 · Before: treat /version-live as live (not sandbox) in Paddle.js headers and plan choosers · Main
+
+- **Branch:** Main (`test`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796055688618
+- **Why:** On `learnt.ai/version-live/...`, the page treated itself as the sandbox, because the check was "the path starts with `/version-`". Bubble created the transaction in live Paddle, but checkout opened with the sandbox Paddle.js, so Paddle's overlay showed "Page Not Found".
+- **What changed:** the sandbox check is now `/^\/version-(?!live(\/|$))/`. That means sandbox on `/version-test` and branch versions, and live with no prefix or on `/version-live`. It's updated in:
+  - the HTML headers of `embed_admin_billing` (bVYut), `pay` (bVYuS) and `embed-pricing` (bVYlt)
+  - `HTML Plan chooser (upgrade pop-up)` (bVZLX) and `HTML Plan chooser (Billing)` (bVZLZ).
+- **Restoring undoes:** the fix. `/version-live` would use the sandbox in the browser again.
+
+---
+
+## SP-028 · Before: plan chooser (places, monthly/annual, price) in the upgrade pop-up and on Billing · Main
+
+- **Branch:** Main (`test`). David asked for these billing fixes to be made directly in Main.
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796053880560
+- **Why:** David found the SP-027 pop-up buttons hard to read. The plan size ("Your plan will cover N people") wasn't something he could change. He asked for a chooser like the pricing page.
+- **What changed:**
+  - **New `HTML Plan chooser (upgrade pop-up)` (bVZLX) in `Popup Assignment refused` (bVZCN, was Popup H):**
+    - An Annual (save 20%) / Monthly toggle.
+    - A Places stepper that starts at the number needed. It allows at least 26 and at most 1,000.
+    - A price breakdown by band, using the brief's local price table, with the total and the saving.
+    - A "Continue to payment" button.
+    - The note "Prices exclude local taxes, which are added at checkout where they apply."
+    - The visitor's currency comes from Paddle's location check, as on the pricing page.
+    - The button goes to Billing with `?checkout=year|month&places=N`. The existing page-load workflows then open Paddle checkout for that number.
+    - Shown only when there's no plan.
+  - **Pop-up, when there's no plan:**
+    - The message now reads "Assigning these people would take you to N people… you need a paid plan".
+    - `Group Place limit summary` (bVZCs, was Group KZZZZ), `Button Go to Billing` (bVZDE, was Group NZZZZ) and `Button Pay monthly (replaced by plan chooser)` (bVZLB) are hidden.
+    - The place-limit case for paying organisations is unchanged.
+  - **New `HTML Plan chooser (Billing)` (bVZLZ) on Billing, in Group A:** the same chooser. It starts at max(people in use, the `places` parameter), and is shown when there's no plan and 1,000 or fewer people.
+  - **Billing page:**
+    - `Group Pay buttons (replaced by plan chooser)` (bVYyZ, was Group C) and `Text Plan size (replaced by plan chooser)` (bVZLL) are now always hidden.
+    - The free-places text (bVYyV) is shortened.
+  - **Renamed:**
+    - `Page loaded with checkout=year: open annual checkout` (bVZLN)
+    - `Page loaded with checkout=month: open monthly checkout` (bVZLS)
+    - `Button Pay monthly clicked: go to Billing (unused)` (bVZLF)
+    - `Text Pay monthly` (bVZLD)
+- **Restoring undoes:** both choosers. The SP-027 pop-up buttons and the Billing Pay monthly/Pay annually buttons come back.
+
+---
+
+## SP-027 · Before: buy a plan straight from the upgrade pop-up, and buy buttons always shown on Billing · paddle-test
+
+- **Branch:** `paddle-test` (`13psj`)
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796052283834
+- **Why:** David found that with 22 people assigned, trying to assign 5 more showed the upgrade pop-up, but Billing had no way to buy. The Pay monthly and Pay annually buttons only appeared once 25 or more people were assigned.
+- **What changed:**
+  - **Content set page, upgrade pop-up (Popup H, bVZCN):**
+    - The "Choose a plan" button is now **"Pay annually (save 20%)"** (bVZDE).
+    - A new **"Pay monthly"** button (bVZLB) shows only when there's no plan.
+    - Each button goes to Billing with `?checkout=year` or `?checkout=month` and `&places=<count after this assignment>`.
+    - The message is reworded.
+    - When the organisation is paying (the place-limit case), the button still says "Go to Billing" and opens Billing with no parameters.
+  - **Billing page (bVYut):**
+    - The Pay monthly and Pay annually buttons (Group C, bVYyZ) now show whenever there's no plan and 1,000 or fewer people, not only from 25 people.
+    - New text (bVZLL): "Your plan will cover N people", where N is the largest of people in use, the `places` parameter and 26.
+    - Under 25 people, the free-places text now points to the buttons.
+    - Both checkout scripts (bVYym, bVYys) size the plan as max(people in use, `places`).
+    - Two new page-load workflows (bVZLN for annual, bVZLS for monthly) open Paddle checkout straight away when the URL has `checkout=year` or `checkout=month` and there's no plan.
+    - After payment, the page reloads without the parameters, so checkout doesn't reopen.
+  - **Go-live pop-up (bVIAy):** the "Go to Billing" link (bVZHg) now passes `places=<count after going live>`.
+- **Restoring undoes:** all of the above. The pop-up goes back to "Choose a plan", and the Billing buttons show only from 25 people.
+
+---
+
 ## SP-027 · Before: manager reporting · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`), created from Main (`test`), which matched live at the time

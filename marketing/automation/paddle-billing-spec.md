@@ -480,3 +480,12 @@ Extra checks for whole-unit currencies: VN ₫1,500,000 / ₫1,312,500 / ₫1,12
 - First live purchase with a real card, then refund it [HUMAN].
 
 ready for human: no (draft)
+
+## Buying from the assignment pop-up (30 November 2026, SP-031)
+
+When assigning would take an organisation with no plan over 25:
+1. The pop-up shows the plan chooser.
+2. "Continue to payment" saves the admin's selection as an `Embed_PendingAssignment` and opens Paddle checkout on the same page.
+3. When Paddle's `subscription.created` (active) webhook arrives, `billing-apply-pending-assignments` assigns the saved people.
+4. If checkout is closed without paying, the selection is cancelled.
+5. Only selections from the last 24 hours are used.
