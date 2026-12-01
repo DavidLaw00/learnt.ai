@@ -23,6 +23,31 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-033 · Before: manager navigation, learner dashboard card and manager-mode layout on reports · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 1 December 2026 (UTC)
+- **Timestamp:** 1796122080982
+- **Why:** Phase 3 of manager reporting. Managers reach team reports from their learner dashboard without the admin environment.
+- **What changed:**
+  - **`embed_learner-dash`, new:**
+    - `Group My team reports card` (bVZNd), in Group_Main below the organisation label, with `Icon My team reports`, `Group My team reports text`, `Text My team reports title`, `Text My team reports description` and `Button View team reports` (bVZNn). Visible only when Current User's `mgr_reporting_teams` count > 0 and they are Active. No team statistics on the dashboard.
+    - `Group Nav My team` (bVZNp), with `Icon Nav My team` and `Text Nav My team`, in the header row before the admin button. Same visibility rule.
+    - Workflows `Button View team reports clicked: open team reports (manager mode)` (bVZOQ) and `Group Nav My team clicked: open team reports (manager mode)` (bVZOT), both going to `embed_reporting_overview` with `mode=manager`.
+  - **`embed_reporting_overview`, new:**
+    - `Group Manager header` (bVZPJ), with `Text Manager header title` ("My team reports") and `Group Back to my learning` (bVZPN) plus its icon and text. Visible only in manager mode (URL `mode=manager`, a non-empty scope, Active).
+    - Workflow `Group Back to my learning clicked: go to learner dashboard` (bVZPT).
+    - Workflow `Page loaded (manager mode): load team report data` (bVZPE): resets the loaded flag, sets the Organisation state and runs `ce_load_report_data`, only in manager mode.
+  - **`embed_reporting_overview`, changed:**
+    - `Group_Sidebar` (bVHEm): new conditional hides it (and collapses its 290px) when `mode=manager`.
+    - `Page loaded: redirect if not admin and not in manager mode` (bVSOU, renamed): previously sent every non-admin to the learner dashboard. Now it does so unless they are in manager mode with a non-empty scope and Active.
+    - "Page is loaded_Admin" (bVHGG): now also requires `mode` is not `manager`, so the admin load never runs in manager mode.
+    - The page's child order was renumbered by Bubble when the header was inserted (Group YZZ order 18 to 2); the visual order is unchanged.
+- **Security note:** the `mode` parameter only chooses the layout. Data access still depends on the privacy rules from SP-028 (manager-reporting), so a manager who removes the parameter is simply redirected, and an admin who adds it sees only their manager scope once Phase 4 is in.
+- **Restoring undoes:** all of the above. The learner dashboard loses the card and link, and the overview goes back to admin-only.
+
+---
+
 ## SP-028 (manager-reporting) · Before: manager scope fields, recalculation workflows and manager privacy rules · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)

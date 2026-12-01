@@ -122,3 +122,11 @@ The three organisation-wide "manager role" rules are removed. Admin and learner 
 - **Spec item 20, admin write workflows:** the admin pages already redirect anyone whose role is not admin on page load. A full check of every admin write action's own "Only when" is outstanding and will be part of Phase 7 security testing.
 - **Existing gap, not changed:** the User type's "everyone" rule lets anyone, even logged out, search users and see `email_confirmed_code`. It is probably used by the email confirmation flow, so it was left alone. It should be reviewed separately.
 - **Workload:** a user import fires one recalculation per affected manager per imported user. That is fine for current sizes; for large imports, a debounce field on Organisation would cut repeated runs.
+
+## 7. Phase 3 build notes (1 December 2026)
+
+- **Built (SP-033):** "My team reports" card and "My team" header link on the learner dashboard; manager mode on `embed_reporting_overview` (`?mode=manager`) with the admin sidebar hidden, a "My team reports" header and "Back to my learning". Page guards updated so a manager can open the overview only in manager mode, and the admin data load never runs in manager mode.
+- **Not yet done, belongs to Phase 4:** in manager mode the overview still runs the existing organisation-wide searches. Privacy rules restrict a manager-only user to their scope, but a user who is both admin and manager would see organisation-wide figures until Phase 4 switches the data source to `mgr_reporting_learners`. The page heading, team dropdown and admin-only actions are also Phase 4.
+- **Not yet done, belongs to Phase 5:** detail pages (team, capability, learner, intervention) and Actions Needed do not yet carry `mode=manager`, hide their sidebar or check scope.
+- **Logo and account controls:** the learner dashboard has no desktop header (only the mobile header below 900px), so manager mode uses the same gradient background with a simple text header. A logo can be added once brand assets are confirmed.
+- **Screenshots:** the agent could not capture pages because run mode is password-protected. Visual check is for David.
