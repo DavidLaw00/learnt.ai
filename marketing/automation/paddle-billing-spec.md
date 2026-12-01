@@ -489,3 +489,28 @@ When assigning would take an organisation with no plan over 25:
 3. When Paddle's `subscription.created` (active) webhook arrives, `billing-apply-pending-assignments` assigns the saved people.
 4. If checkout is closed without paying, the selection is cancelled.
 5. Only selections from the last 24 hours are used.
+
+**Email prefill (30 November 2026, SP-032):**
+- Each checkout attaches a Paddle customer to the transaction. It uses the organisation's saved customer, or finds or creates one from the admin's email.
+- Paddle then fills in the email.
+- Tested on live by David Law on 30 November 2026: it works.
+
+## Billing roadmap (later improvements)
+
+Not started. Each item is picked up only when David Law asks.
+
+1. **Stop buyers changing quantities in checkout** (added 1 December 2026 at David's request)
+   - **Problem:** Paddle checkout shows quantity controls on each line. A buyer could change the number of places, and the plan would then no longer match the places Embed calculated.
+   - **Tried and dropped:**
+     - `allowQuantity: false` in `Paddle.Checkout.open` caused "Something went wrong" on live (SP-030), so it was removed.
+     - Passing `customer: {email}` there failed the same way. The email prefill now goes on the transaction instead (SP-032).
+   - **Proposed approach:**
+     - In the six transaction server scripts, set each line's `quantity` range to its own fixed number, `{minimum: q, maximum: q}`, instead of `{minimum: 1, maximum: 1000}`. Paddle then has nothing to change.
+     - Monthly lines and the free line are always quantity 1.
+     - Annual band lines use the band's place count.
+   - **Also check:** do the sync and add-or-remove updates (`billing_sync_org`) still work with a fixed range? If not, give those updates their own range.
+   - **Test:** first in the sandbox (test version), then on live with a refund.
+   - **Savepoint first, on Main.**
+2. **Optionally block new assignments while a payment is past due**
+   - Today, extra places stay in use while Paddle retries the card (`on_payment_failure: apply_change`).
+   - Decide whether admins should be stopped from adding more people until the payment goes through. **[HUMAN: decide]**
