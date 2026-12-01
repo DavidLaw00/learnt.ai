@@ -19,7 +19,7 @@ For example: `SP-008 · Before: daily Paddle sync workflow · paddle-test`
 
 Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble shows them by their original messages, listed below.
 
-**Numbering clash (1 December 2026):** two sessions worked at once. The Paddle work on Main used SP-027 to SP-031, and the manager-reporting work on `manager-reporting` also used SP-027 and SP-028. Bubble cannot rename savepoints, so both pairs keep their names; tell them apart by branch and timestamp. New savepoints continue from SP-032.
+**Numbering clash (1 December 2026):** two sessions worked at once. The Paddle work on Main used SP-027 to SP-031, and the manager-reporting work on `manager-reporting` also used SP-027 and SP-028. Bubble cannot rename savepoints, so both pairs keep their names; tell them apart by branch and timestamp. New savepoints take the next number after the highest one in this log, whichever branch they are on.
 
 ---
 
