@@ -497,7 +497,7 @@ When assigning would take an organisation with no plan over 25:
 
 ## Billing roadmap (later improvements)
 
-Not started. Each item is picked up only when David Law asks.
+Not started. Each item is picked up only when David Law asks. Both items are tracked in `docs/embed-roadmap-tracker.xlsx`, as R-071 and R-072.
 
 1. **Stop buyers changing quantities in checkout** (added 1 December 2026 at David's request)
    - **Problem:** Paddle checkout shows quantity controls on each line. A buyer could change the number of places, and the plan would then no longer match the places Embed calculated.
