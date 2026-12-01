@@ -52,6 +52,30 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-032 · Before: prefill admin email in Paddle checkout (find/create Paddle customer, customer_id on transaction) · Main
+
+- **Branch:** Main (`test`), at David's request
+- **Time:** 30 November 2026 (UTC)
+- **Timestamp:** 1796062444363
+- **Why:** David asked for the admin's email to be filled in for them in the Paddle checkout. Passing the email to `Paddle.Checkout.open` had broken checkout on live (SP-031 follow-up), so this attaches a Paddle customer to the transaction on the server instead and leaves the browser script unchanged.
+- **What changed:**
+  - **Two new API Connector calls** in the Paddle Billing collection (bVYuY):
+    - `find_customer_by_email` (bVZMV): GET `/customers?email=`.
+    - `create_customer` (bVZMY): POST `/customers` with `{"email": ...}`.
+    - Both are actions and use the `paddle_api_host` global expression for the host. Initialising `create_customer` made one sandbox customer, `embed-init-test@example.com`.
+  - **Two new steps in each of the six checkout workflows**, placed before the server script:
+    - Billing page: monthly button (bVYyj), annual button (bVYyp), and page-load monthly (bVZLS) and annual (bVZLN).
+    - Content set page: pop-up monthly (bVZLw) and pop-up annual (bVZLq).
+    - The steps:
+      - `Find Paddle customer by admin email` runs only when the organisation has no `paddle_customer_id` and the user has an email. Its IDs are bVZMb, bVZMd, bVZMf, bVZMh, bVZMj and bVZMZ.
+      - `Create Paddle customer if none found` runs under the same condition and only when the find step returned nothing. Its IDs are bVZMc, bVZMe, bVZMg, bVZMi, bVZMk and bVZMa.
+  - **Six server scripts** (bVYym, bVYys, bVZLP, bVZLU, bVZLt, bVZLz):
+    - A new key, `customer`, is joined from three sources: the organisation's `paddle_customer_id`, the customer found by email, or the newly created customer. Only one of these is ever filled.
+    - Each script now adds `customer_id` to the transaction body when that key has a value. Paddle then prefills and locks the email in checkout.
+  - **Unchanged:** the browser "Run javascript" steps still use the plain `Paddle.Checkout.open({transactionId, settings})` that is known to work.
+- **Restoring SP-032 undoes:** the twelve find/create steps and the `customer_id` line and key in the six server scripts. The two API calls were created just before the savepoint, so they stay. Delete them by hand if they are no longer wanted.
+- **If checkout breaks:** restore SP-032, or remove the `customer` key from the six server scripts. Checkout then goes back to asking for the email.
+
 ## SP-031 · Before: checkout on the content set page, and assign the selected people after payment · Main
 
 - **Branch:** Main (`test`), at David's request
