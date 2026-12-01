@@ -19,6 +19,37 @@ For example: `SP-008 · Before: daily Paddle sync workflow · paddle-test`
 
 Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble shows them by their original messages, listed below.
 
+**Numbering clash (1 December 2026):** two sessions worked at once. The Paddle work on Main used SP-027 to SP-031, and the manager-reporting work on `manager-reporting` also used SP-027 and SP-028. Bubble cannot rename savepoints, so both pairs keep their names; tell them apart by branch and timestamp. New savepoints continue from SP-032.
+
+---
+
+## SP-028 (manager-reporting) · Before: manager scope fields, recalculation workflows and manager privacy rules · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 30 November to 1 December 2026 (UTC)
+- **Timestamp:** 1796051587991
+- **Why:** Phase 2 of manager reporting (design in `marketing/automation/manager-reporting-design.md`). Gives managers secure, relationship-based read access to their own teams' records, and closes the old rules that let any user with the "manager" role read their whole organisation.
+- **What changed:**
+  - **User, new fields:** `mgr_reporting_teams` (list of Teams), `mgr_reporting_learners` (list of User). Written only by the backend workflows below.
+  - **Backend workflows, new (none exposed as public API, all ignore privacy):**
+    - `recalculate-org-manager-scopes` (bVZKy, parameter `org`): runs `recalculate-manager-scope` for every team manager in the organisation and anyone who still holds a scope list there.
+    - `recalculate-manager-scope` (bVZKo, parameter `manager`): clears both lists, then (only if the manager is Active and their organisation is active) sets the teams they manage, adds active descendant teams level by level up to 5 levels (same organisation only), and runs the next workflow for each team.
+    - `add-team-members-to-manager-scope` (bVZKk, parameters `manager`, `team`): adds that team's members (same organisation) to the manager's learner list, only while the team is still in their list and active.
+  - **Database triggers, new:**
+    - `user-team-or-status-changed: recalculate-manager-scopes` (bVZMl): when a user's Teams, status or organisation changes, recalculates the managers of the old and new teams and up to five parent levels, plus the user themselves.
+    - `team-structure-changed: recalculate-org-manager-scopes` (bVZMn): when a team's manager, parent, active flag or organisation changes (including create and delete), recalculates the old and new organisation.
+  - **Privacy rules.** Each manager rule checks: Current User's scope list contains the record's learner (or team), the record is in Current User's organisation, Current User's organisation is not empty, and Current User is Active.
+    - Embed_LearnerCapabilityState: "Manager" (org-wide, role-based) replaced by "Manager — learners in reporting scope", all fields.
+    - Embed_CapabilityScorePoint: "Embed_Manager" (org-wide) replaced, fields limited (no `source_signal`).
+    - User: "Manager — users in managed teams" (org-wide, included email-confirmation codes) replaced, fields limited to name, profile picture, job role, Teams, tags, status, last activity, organisation.
+    - Teams: "Embed Manager" (direct teams only, all fields) replaced with scope-based rule, no members, admins or subscriptions.
+    - Embed_Intervention, Embed_InterventionDelivery, Embed_CompetenceSignal: new "Manager — learners in reporting scope" rules with limited fields (no audit reasons, raw JSON responses, internal notes or processing dates).
+  - **Intervention runner hardened:**
+    - `embed_intervention`, "Set Current_Intervention State" (bUcxA): the URL search now also requires `learner = Current User`.
+    - Mobile view `intervention`, "Set Current_Intervention State" (bVTFW0): only sets the intervention when its learner is Current User. Either way, someone else's intervention resolves to nothing and the existing "no intervention found" guard redirects.
+  - **Removed:** a draft action that would have filled each learner's `reporting_managers`. Bubble's checker rejected it, and the field is not needed.
+- **Restoring undoes:** all of the above. The old role-based manager privacy rules come back, including the organisation-wide gap.
+
 ---
 
 ## SP-031 · Before: checkout on the content set page, and assign the selected people after payment · Main
@@ -153,7 +184,7 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
-## SP-027 · Before: manager reporting · manager-reporting
+## SP-027 (manager-reporting) · Before: manager reporting · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`), created from Main (`test`), which matched live at the time
 - **Time:** 30 November 2026 (UTC)

@@ -1,7 +1,7 @@
 # Manager reporting: Phase 1 findings and permission design
 
 Bubble app `learntai`, branch `manager-reporting` (`53pxu`). Savepoint SP-027 taken before any change.
-Status: design for approval. Nothing has been changed in the app yet.
+Status: Phase 2 (secure access) built on 1 December 2026; see SP-028 (manager-reporting) in `bubble-changelog.md`. Phases 3 to 7 not started.
 
 ## 1. What already exists
 
@@ -60,13 +60,13 @@ Why they are needed: Bubble privacy rules can only check one step from the recor
 Rules for these fields:
 - Written **only** by backend workflows. No page action, input or API call may change them. The User privacy rules give no auto-binding, and the Data API stays off for User modifications by managers.
 - Derived from `Teams.manager_user`, `Teams.parent_team`, `Teams.active` and `User.Teams`. Those stay the source of truth.
-- `reporting_managers` on each learner (existing, empty) is filled by the same recalculation so the "Email manager" action can find the learner's managers.
+- `reporting_managers` on each learner is **not** used. Bubble's checker rejected the list update, and Phase 6 can find a learner's managers from their teams' `manager_user` instead.
 
 ### Recalculation
 
 - Backend workflow `recalculate-org-manager-scopes` (parameter: organisation). It recalculates every manager in the organisation and clears the lists of anyone who no longer manages a team. Running it again produces the same result, with no duplicates.
 - Descendants are resolved level by level, up to **5 levels** below a managed team. Lists are deduplicated, so a circular parent chain cannot loop or grant extra access.
-- It is triggered **at the end of each change**, not nightly, from: team create, edit, deactivate, parent change, manager change; user team change, status change, organisation change; user import; bulk user update.
+- It is triggered by **database triggers**, not nightly and not by editing each admin workflow. A trigger on Teams fires on a manager, parent, active or organisation change, including create and delete. A trigger on User fires on a Teams, status or organisation change. That covers manual admin, imports, bulk updates and backend workflows alike.
 - **Fail closed**: when a manager's own status is not Active, or the team is inactive, the lists are emptied. Every privacy rule also checks the user is Active and in the same organisation, so a stale list cannot widen access.
 - New validation on team edit: a team's parent must be in the same organisation and cannot be the team itself or one of its descendants. The manager must belong to the same organisation.
 
@@ -111,3 +111,14 @@ The three organisation-wide "manager role" rules are removed. Admin and learner 
 - The team, user, import and bulk-update workflows that must trigger recalculation.
 - Learner-facing searches on `embed_learner-dash`, `embed_intervention` and the mobile views, which need explicit `learner = Current User` constraints.
 - The detail pages, Actions Needed and the mailto actions.
+
+## 6. Phase 2 build notes (1 December 2026)
+
+- **Built:** fields, three backend workflows, two database triggers, seven privacy rules, and an owner check in both intervention runners. Bubble's issue check is clean on all of them.
+- **Learner pages audited:** `embed_learner-dash`, `embed_capability`, `embed_intervention`, and the mobile views `learner-dash`, `my_capabilities` and `intervention`. Every search of capability states, interventions, deliveries and score points already constrains `learner = Current User`.
+- **Manual step 1, email visibility:** the agent tool cannot add the built-in `email` field to a privacy rule. In the editor, Data, Privacy, User, rule "Manager — learners in reporting scope", tick `email` under fields visible, so managers can email their people in Phase 6.
+- **Manual step 2, backfill existing managers:** the triggers only fire on changes. Once, in the editor, go to Data, App data, Organisation, select all organisations, and choose "Run a workflow" with `recalculate-org-manager-scopes`. Until then, existing managers have empty scope lists, which means no access (it fails closed).
+- **Spec item 7, team validation (circular parent, cross-organisation parent or manager):** not added to the team admin page yet. The recalculation is already safe against both: lists are deduplicated, so a cycle cannot loop or widen access, and every step is restricted to the manager's own organisation. Validation on the team edit form is planned for Phase 6.
+- **Spec item 20, admin write workflows:** the admin pages already redirect anyone whose role is not admin on page load. A full check of every admin write action's own "Only when" is outstanding and will be part of Phase 7 security testing.
+- **Existing gap, not changed:** the User type's "everyone" rule lets anyone, even logged out, search users and see `email_confirmed_code`. It is probably used by the email confirmation flow, so it was left alone. It should be reviewed separately.
+- **Workload:** a user import fires one recalculation per affected manager per imported user. That is fine for current sizes; for large imports, a debounce field on Organisation would cut repeated runs.
