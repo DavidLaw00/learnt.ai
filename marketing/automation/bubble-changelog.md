@@ -23,6 +23,29 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-035 · Before: manager-scoped data, headings, team filter and My teams table on the overview · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796188712668
+- **Why:** Phase 4 of manager reporting. In manager mode every figure must come from the manager's own scope, including for someone who is both admin and manager.
+- **What changed (all on `embed_reporting_overview`):**
+  - **Workflow `ce_load_report_data`:**
+    - The existing action is renamed `Set report states for whole organisation (admin mode)` (bVJHa) and now runs only when `mode` is not `manager`. Its searches are unchanged.
+    - New action `Set report states from manager scope (manager mode)` (bVZQG), only when `mode=manager`. It sets the same three states from the manager's scope: people = Current User's `mgr_reporting_learners` filtered to their organisation and the Status filter; capability states and open interventions = searches limited to those people (organisation, active capabilities, and pending or delivered not completed, as in admin mode). Empty constraints are not ignored, so an empty scope returns nothing.
+    - Every KPI, table and chart already reads these states, so the calculations are the same in both modes.
+  - **Text_Title** (bVHEO) reads "My team overview" in manager mode.
+  - **Text Monitor organisation** (bVHEK) reads "Understand capability across your teams, identify where support is needed and follow up outstanding activities." in manager mode.
+  - **Text Team performance** (bVJEk) reads "My teams" in manager mode.
+  - **DropdownReportTeam** (bVGxS): in manager mode, choices are Current User's `mgr_reporting_teams` and the placeholder is "All my teams". Clearing it returns all of the manager's people, never the organisation.
+  - **RepeatingGroup Teams** (bVJEC): in manager mode, lists only teams that are both in the report and in the manager's scope.
+  - **Group_Filter_Team** (bVGxN) and **Group_ContentList copy 3** ("My teams" table, bVJDi): hidden when the manager has exactly one team.
+  - **New `Text Manager scope label`** (bVZQH) under the subtitle, manager mode only: "Showing results for: <selected team, or All my teams>", or the single team's name.
+- **Not changed:** the Job Role and Tag dropdowns still list every role and tag in the organisation. Choosing one narrows the manager's people, so it cannot widen access. The admin view is unchanged.
+- **Restoring undoes:** all of the above. Manager mode goes back to the organisation-wide searches, limited only by privacy rules.
+
+---
+
 ## SP-034 · Before: align learner dashboard header and manager-mode report layout · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
