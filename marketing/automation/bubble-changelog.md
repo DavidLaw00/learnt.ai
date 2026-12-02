@@ -23,6 +23,24 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-041 · Before: admin-only server checks on write workflows across embed_admin pages · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796197200503
+- **Why:** the admin pages relied only on a page-load redirect, which runs in the browser and can be bypassed. Bubble checks workflow conditions on the server, so each workflow that writes data or calls Paddle now also requires `Current User's Embed_Role is admin`. That matches the page guard. Existing conditions are kept: the admin check is added in front with "and".
+- **What changed (IN PROGRESS: pages done so far):**
+  - `embed_admin_user_mgmt`: `bUoWI` bulk update, `bUolw` and `bUpDT` create tag, `bUouH` create user, `bUpQK` and `bUrAd0` edit user, `bUplQ` import upload.
+  - `embed_admin_billing`: `bVYyj` and `bVYyp` checkout, `bVZCJ`, `bVZEm` sync, `bVZFD` portal, `bVZFn` invoice, `bVZFr` page-load invoice list, `bVZGH` and `bVZIg` card update, `bVZGL` change plan, `bVZGv` cancel, `bVZIk` restore.
+  - `embed_admin_permissions`: `bVLlw` add admin, `bVLmq` remove admin.
+  - `embed_admin_settings`: `bVLIC` repair sweep, `bVLIY` save settings.
+  - `embed_admin_tag_mgmt`: `bUrIh`, `bUrKC`, `bUrJK`, `bUrKO`.
+  - `embed_admin_job_roles`: `bUspe`, `bUsrC`, `bUsqH`, `bUsrO`.
+  - `embed_admin_capability_mgmt`: `bUviE`, `bUvjc`, `bUvyX`, `bUvyp`, `bUvih`, `bUvjo`.
+  - (`embed_admin_team_mgmt` was done in SP-040; `embed_admin_interventions` has no write workflows.)
+  - Still to check: the content set pages and content generation pages, get started, and the reusables those pages use.
+- **Restoring undoes:** the admin checks listed above.
+
 ## SP-040 · Before: admin-only conditions on team create and edit workflows · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
