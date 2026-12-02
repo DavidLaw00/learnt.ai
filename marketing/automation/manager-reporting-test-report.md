@@ -82,7 +82,15 @@ Key: **Pass** = verified by the agent. **Browser check (David)** = needs a perso
 | 40 | Cannot change own reporting permissions | Pass. The scope fields are written only by backend workflows. Team create and edit now require admin (SP-040). |
 | 41 | API endpoints enforce authorisation | Pass. None of the manager-scope or Embed engine backend workflows are public. |
 
-**Wider finding (existed before this work, not fixed):** `embed_admin_user_mgmt` has seven workflows that write data and no admin check on the server. They create users, edit users including role and status, bulk-update teams and tags, create tags, and import users. The same is probably true across the other admin pages. A non-admin who bypassed the page redirect could, for example, make themselves admin. Recommended: a hardening pass adding `Current User's Embed_Role is admin` (and same organisation) to every write workflow on the `embed_admin_*` pages.
+**Wider finding (existed before this work, now mostly fixed in SP-041):** the admin pages' write workflows had no admin check on the server, only the page redirect. A non-admin who bypassed it could, for example, make themselves admin. SP-041 added `Current User's Embed_Role is admin` to 78 workflows on 13 admin pages:
+- users, teams, tags, job roles, capabilities
+- permissions, settings, billing
+- content sets, content generation, get started
+- the old broken content set page, which had no guard at all.
+
+Still to do:
+- the reusable popups those pages use
+- the three automatic onboarding steps on the content generation page, left unchanged so onboarding is not broken.
 
 ### H. Email
 | # | Test | Result |

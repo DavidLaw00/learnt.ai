@@ -41,7 +41,10 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
   - `embed_admin_content_set` (18): `bUzZe`, `bVIUe`, `bVIVQ` add items; `bUzcw`, `bVCaA`, `bVCaf` save events; `bUzaq` assign, `bUzay` unassign; `bVIQv` deactivate; `bVIbD` edit title; `bVNyo0`, `bVOAg0` audience; `bVPzv`, `bVQCp` pause or resume; `bVQBV` delete audience; `bVPxe` approve all; `cs_rl_wf_arch_ok` archive and `cs_rl_wf_restore` restore resource.
   - `embed_admin_content-generation` (11): `bVAyh`, `bVDfB`, `bVDqi` save events; `bVCMP`, `bVDZw`, `bVDmE` approve; `bVCce`, `bVDaE`, `bVDmP` reject; `bVEBo` approve all; `bVEEt` finish review. Left unchanged on purpose: the three "condition is true" onboarding steps (`bVCJh`, `cg_wf_ob_review`, `cg_wf_ob_appr`), to avoid breaking onboarding; the page itself still requires admin.
   - (`embed_admin_team_mgmt` was done in SP-040; `embed_admin_interventions` has no write workflows.)
-  - Still to check: get started, the old `embed_admin_content_set_broken` page, and the reusables those pages use.
+  - `embed_admin_get_started`: `bUwPJ` user import upload.
+  - `embed_admin_content_set_broken` (an old page with **no admin guard on load**): `bUkKj` activate, `bUkMV` deactivate, `bUlga` assign, `bUlik` unassign, `bUkoQ` add item, `bUlHq0` save. Recommended: delete this page if it is no longer used.
+  - **Total: 78 workflows on 13 pages** (plus 4 team workflows in SP-040). Bubble's issue check: no issues on any batch.
+  - **Not yet checked:** the reusable elements used by these pages (`embed_generate_content`, `Generate_content`, `embed_go_live_popup`, `embed_add_live_audience`, `embed_select_content_set__for_assignment`, `embed_contentsets_line_settings_menu`, `embed_supporting_resources`, `embed_add_resource`, `embed_onboarding_generate_content`). Some may also be used on learner or onboarding pages, so each needs checking before an admin-only condition is added.
 - **Restoring undoes:** the admin checks listed above.
 
 ## SP-040 · Before: admin-only conditions on team create and edit workflows · manager-reporting
