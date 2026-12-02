@@ -23,6 +23,43 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-036 · Before: manager mode on team, capability and learner detail pages · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796193928370
+- **Why:** Phase 5 of manager reporting: the detail pages behind the overview's View links.
+- **How manager mode is decided on these pages:** `mode=manager` in the URL, or the user is not an admin. Admins get manager mode only through the URL, so the admin experience is unchanged; for everyone else these pages are always in manager mode.
+- **What changed:**
+  - **Access guards:** `td_wf_noaccess`, `cd_bVSOU`, `ld_bVSOU`. Previously anyone with the admin or manager role got in. Now someone in manager mode is redirected (team detail to the no-access page, the other two to the learner dashboard) unless they have a non-empty scope and are Active. Admins in admin mode are unaffected.
+  - **New scope checks:**
+    - `Page loaded (manager mode): redirect if team not in scope` (bVZQJ) on team detail.
+    - `Page loaded (manager mode): redirect if learner not in scope` (bVZQM) on learner detail.
+    - Each sends the user to `embed_reporting_overview?mode=manager` if the team or learner in the URL is not in their `mgr_reporting_teams` or `mgr_reporting_learners`. A changed URL cannot open someone else's team or person.
+  - **Capability detail data, workflow `ce_load_report_data`:** the three existing loads (`cd_load_a0` to `a2`) now run only for admins in admin mode. New twins in manager mode:
+    - `Set all_report_users from manager scope (manager mode)` (bVZQP)
+    - `Set all_report_state from manager scope (manager mode)` (bVZQQ)
+    - `Set open_report_interventions from manager scope (manager mode)` (bVZQR)
+    - All three are limited to the manager's people, with empty constraints not ignored.
+  - **Team and learner detail data:** unchanged. They only show a team or person that passed the scope check, and privacy rules cover the rest.
+  - **Admin-only actions hidden and blocked in manager mode.** Each button has a new hide conditional, and its workflow now requires admin mode:
+    - Capability detail: Schedule initial assessment (`cd_iam_primary`), Schedule evidence refresh (`cd_erm_primary`), Create support (`cd_sn_primary`), Manage (`cd_manage`), View capability in admin (`cd_viewcap`).
+    - Learner detail: Schedule initial assessment (`ld_iam_primary`), Schedule evidence refresh (`ld_erm_primary`), Create support (`ld_sn_primary`).
+    - New intervention button (`ld_newintervention`): hidden only. Its workflow already required the admin role.
+  - **Layout:** on all three pages `Group_Sidebar` is hidden and `Group YZZ` centres its content in manager mode.
+  - **Navigation carries manager mode:**
+    - The overview's team and capability View links pass `mode` through.
+    - The capability and learner detail Back buttons, and the team and learner "invalid record" redirects, send `mode=manager` when in manager mode.
+    - Team detail's Back already passes its current URL settings along.
+- **Known limits:**
+  - **Header:** the detail pages have no "My team reports" header; they use their existing Back buttons.
+  - **Admins who also manage a team:** links between detail pages (team to learner, capability to team) don't add `mode`, so these users fall back to the admin view after that step. Everyone else stays in manager mode by role.
+  - **Capability detail filters:** the Team, Job Role and Tag dropdowns still list organisation values. Choosing one only narrows the manager's data.
+  - **Actions Needed:** links to the Actions Needed page (`embed_admin_attention-centre`) still go to the admin-only page. That is Phase 6.
+- **Restoring undoes:** all of the above.
+
+---
+
 ## SP-035 · Before: manager-scoped data, headings, team filter and My teams table on the overview · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
