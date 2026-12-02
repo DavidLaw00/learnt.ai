@@ -23,6 +23,31 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-037 · Before: manager mode on Actions Needed (attention centre) and email actions · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796194945377
+- **Why:** Phase 6 of manager reporting: the Actions Needed page (`embed_admin_attention-centre`) and its mailto actions for managers. Manager mode is decided as in SP-036: URL `mode=manager`, or the user is not an admin.
+- **What changed (all on `embed_admin_attention-centre`):**
+  - **Access guard `ac_bVSOU`:** previously every non-admin was sent to the learner dashboard. Now that happens only to someone in manager mode without a non-empty scope or an Active account.
+  - **Workflow `Load results`:** the three existing loads (`ac_wf_load_results_set_fu_results`, `_perf_results`, `_evidence_results`) now run only for admins in admin mode. New manager-mode twins:
+    - `Set fu_results from manager scope (manager mode)` (bVZQS)
+    - `Set perf_results from manager scope (manager mode)` (bVZQT)
+    - `Set evidence_results from manager scope (manager mode)` (bVZQU)
+    - Each has the same conditions, sorting and filters as the admin version, but starts from Current User's `mgr_reporting_learners`. Empty constraints are not ignored at the outer search, so an empty scope returns nothing.
+  - **Group email, workflow `Email affected learners`:** the admin recipient search (`ac_wf_bulk_email_a1`) is admin mode only. The new `Set bulk_emails from manager scope (manager mode)` (bVZQV) builds the list only from the manager's people with overdue activities who match the filters and have an email, deduplicated, at the moment the button is clicked. These are unchanged: learners go in BCC, the email is addressed to the Current User, the 25-recipient limit, the confirmation pop-up and the template. Nothing is sent automatically.
+  - **Email manager (overdue and support):** the admin option lists (`ac_wf_f_email_mgr_a0`, `ac_wf_s_email_mgr_a0`) are admin mode only. The new versions `Set manager_options excluding me (manager mode, overdue)` (bVZQW) and `(manager mode, support)` (bVZQX) offer the learner's active team managers with an email, minus the Current User. They don't require the "manager" role, because managers are now defined by team relationships. Teams outside the manager's scope are hidden by privacy, so only managers of in-scope teams appear.
+  - **Create support actions:** "Schedule initial assessment" (`ac_ds_iam_primary`), "Schedule evidence refresh" (`ac_ds_erm_primary`) and "Create support" (`ac_ds_sn_primary`) are hidden in manager mode, and their workflows now require admin mode.
+  - **Back** (bVUUz0) sends `mode=manager` when in manager mode.
+  - **Layout:** `Group_Sidebar` (`ac_bVHEm`) hidden and `Group YZZ` (`ac_bVHEo`) centred in manager mode.
+- **Known limits:**
+  - **Email manager button:** if the learner has no other manager, it still shows and opens an empty chooser. It should be hidden in that case; this is left for the test pass.
+  - **Filters:** the Team, Job Role and Tag filters list organisation values, but can only narrow the results.
+- **Restoring undoes:** all of the above.
+
+---
+
 ## SP-036 · Before: manager mode on team, capability and learner detail pages · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
