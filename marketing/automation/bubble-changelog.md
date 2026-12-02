@@ -23,6 +23,21 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-034 · Before: align learner dashboard header and manager-mode report layout · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796188520021
+- **Why:** David's test screenshots: on the learner dashboard the header links sat far to the left of the main card, and in manager mode the report content stayed left-aligned after the sidebar was hidden.
+- **What changed:**
+  - **`embed_learner-dash`, `Page Wrapper` (bUdEU, the header row):** min width 90% to 0px, max width 1160px to 850px (the same as `Group_Main`), alignment centre to right, side margins 20 to 0, top and bottom margins 5 to 10. The header links now sit above the right-hand edge of the main card.
+  - **`Group Nav My team` (bVZNp):** new conditional hides it when Current User's Embed_Role is admin. Admins keep the "Admin Dashboard" link and still reach team reports from the "My team reports" card.
+  - **`embed_reporting_overview`, `Group YZZ` (bVHEo):** new conditional centres its contents when `mode=manager`, so the report lines up under the manager header. The admin layout is unchanged.
+  - **`Group Back to my learning` (bVZPN):** styled as a pill (1px light border, rounded 18, padding 14).
+- **Restoring undoes:** these layout changes only.
+
+---
+
 ## SP-033 · Before: manager navigation, learner dashboard card and manager-mode layout on reports · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
