@@ -23,6 +23,22 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-043 · Before: Attention Centre tables visible to managers (RG data source conditions) · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796214949964
+- **Why:** David tested as person 01 (Customer Service manager). Actions Needed showed the "Learners in Red" heading with no rows and no empty message. The data did load (SP-042 follow-up), but the tables only took their rows from it for admins.
+- **What changed:** the data source conditionals on three repeating groups on `embed_admin_attention-centre` changed from "Current User's Embed_Role is admin" to "Current User's Embed_Role is admin or Current User's mgr_reporting_teams:count > 0", which is the same rule as `ac_wf_load_results`:
+  - `ac_support_rg` (RG_Support) conditional 0: Performance concern, from `perf_results`
+  - `ac_support_rg` conditional 1: Evidence out of date, from `evidence_results`
+  - `ac_follow_rg` (RG_FollowUp) conditional 0: Overdue activities, from `fu_results`
+  - The tables still show only what "Load results" put in the page states. In manager mode that is the manager's scope, and privacy rules still apply.
+- **Not changed (decision for David):** the overview's "Evidence needs refreshing" card counts records with no evidence yet (gap of 999 days). Actions Needed leaves those out of "Evidence out of date" by design. For Customer Service all 15 records are "no evidence yet", so the card shows 5 people and the tab shows none. This is the same for admins.
+- **Restoring undoes:** the three conditional changes above.
+
+---
+
 ## SP-042 · Before: manager fixes on capability detail, team detail, attention centre and overview redirect · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
