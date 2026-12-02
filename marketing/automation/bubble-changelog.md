@@ -23,6 +23,22 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-038 · Before: manager filter options and hide Email manager when no other manager · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796195566166
+- **What changed:**
+  - **Filter options limited to the manager's scope** (new conditionals; admin view unchanged):
+    - Overview (`embed_reporting_overview`, when `mode=manager`): Job Role dropdown `bVGxY` and Tag dropdown `bVGxe`. The Team dropdown `bVGxS` was already limited.
+    - Capability detail: `cd_filter_team`, `cd_filter_jobrole`, `cd_filter_tag`.
+    - Actions Needed: `ac_filter_selected_team`, `ac_filter_selected_job_role`, `ac_filter_selected_tag`.
+    - Teams come from `Current User's mgr_reporting_teams`. Job roles and tags come from `Current User's mgr_reporting_learners`, each one's job role or tags, made unique.
+  - **"Email manager" hidden when there is no other manager** (`ac_f_email_mgr` and `ac_s_email_mgr`): a new conditional hides the button in manager mode when the learner's active team managers with an email address, other than the Current User, number zero. This is the same list the chooser shows.
+  - No elements, workflows or fields created, so nothing to rename.
+- **Not done:** a privacy rule letting team managers with the learner role read tag names. Bubble rejects every condition that checks "manages at least one team" or "tag belongs to a learner in my scope", because privacy rules only accept one-step checks. The only rule Bubble accepts would show every tag name in the organisation to every active user, so it was left for David to decide. Job roles are unaffected: learner-role users can already read job roles in their organisation.
+- **Restoring undoes:** the filter conditionals and the Email manager hide conditionals above.
+
 ## SP-037 · Before: manager mode on Actions Needed (attention centre) and email actions · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
