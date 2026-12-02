@@ -35,6 +35,11 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
   - **Alignment:** `cd_dashboard_pane`, `ac_dashboard_pane` and `td_dashboard_pane` now have a 1,160px max width, so they centre in manager mode as the overview does. The admin view is unchanged.
   - **Sidebar flash:** `cd_bVHEm`, `ac_bVHEm` and `td_bVHEm` are now hidden by default and shown only for admins outside manager mode, with the narrow-screen hide applied after. Before, they were visible by default and hidden only once the user's role had loaded.
 - **Restoring undoes:** all of the above.
+- **Follow-up batch (same savepoint), after David's re-test:**
+  - `td_wf_load_snapshot` (team detail) and `ld_wf_learner` (learner detail) only loaded for the "admin" or "manager" **role**, so a learner-role manager got a blank page. Both now load for admins or anyone with a manager scope.
+  - `ac_wf_load_results` (the Actions Needed "Load results" event) was still admin-only, so it now uses the same rule.
+  - The overview sidebar `bVHEm` and the learner detail sidebar `ld_bVHEm` are now hidden by default and shown only for admins outside manager mode. That is the same fix as the other pages, which stops the flash.
+  - `ld_dashboard_pane` now has a 1,160px max width so it centres.
 
 ## SP-041 · Before: admin-only server checks on write workflows across embed_admin pages · manager-reporting
 
