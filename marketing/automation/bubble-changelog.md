@@ -23,6 +23,19 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-042 · Before: manager fixes on capability detail, team detail, attention centre and overview redirect · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796211523491
+- **Why:** David tested as a learner-role manager (person 03 after removing their own admin role) and found 4 problems: no data on capability detail or Actions Needed, content left-aligned, Back going to the learner dashboard, and the admin sidebar flashing on load.
+- **What changed:**
+  - **Data:** the page-load conditions on `cd_wf_load` (capability detail) and `ac_wf_init` (Actions Needed) were admin-only. They now run for admins or anyone with a manager scope. The existing manager-mode data steps then load the scoped data.
+  - **Back to overview:** overview guard `bVSOU` now sends a non-admin to the learner dashboard only if they have no manager scope or are inactive. New workflow `bVZQq` ("Page loaded (manager without mode): reload in manager mode") reloads the overview with `mode=manager` when a manager arrives without it. Any back link that drops the mode now lands correctly.
+  - **Alignment:** `cd_dashboard_pane`, `ac_dashboard_pane` and `td_dashboard_pane` now have a 1,160px max width, so they centre in manager mode as the overview does. The admin view is unchanged.
+  - **Sidebar flash:** `cd_bVHEm`, `ac_bVHEm` and `td_bVHEm` are now hidden by default and shown only for admins outside manager mode, with the narrow-screen hide applied after. Before, they were visible by default and hidden only once the user's role had loaded.
+- **Restoring undoes:** all of the above.
+
 ## SP-041 · Before: admin-only server checks on write workflows across embed_admin pages · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
