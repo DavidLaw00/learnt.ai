@@ -37,8 +37,11 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
   - `embed_admin_tag_mgmt`: `bUrIh`, `bUrKC`, `bUrJK`, `bUrKO`.
   - `embed_admin_job_roles`: `bUspe`, `bUsrC`, `bUsqH`, `bUsrO`.
   - `embed_admin_capability_mgmt`: `bUviE`, `bUvjc`, `bUvyX`, `bUvyp`, `bUvih`, `bUvjo`.
+  - `embed_admin_content_sets`: `bUjjA` new content set.
+  - `embed_admin_content_set` (18): `bUzZe`, `bVIUe`, `bVIVQ` add items; `bUzcw`, `bVCaA`, `bVCaf` save events; `bUzaq` assign, `bUzay` unassign; `bVIQv` deactivate; `bVIbD` edit title; `bVNyo0`, `bVOAg0` audience; `bVPzv`, `bVQCp` pause or resume; `bVQBV` delete audience; `bVPxe` approve all; `cs_rl_wf_arch_ok` archive and `cs_rl_wf_restore` restore resource.
+  - `embed_admin_content-generation` (11): `bVAyh`, `bVDfB`, `bVDqi` save events; `bVCMP`, `bVDZw`, `bVDmE` approve; `bVCce`, `bVDaE`, `bVDmP` reject; `bVEBo` approve all; `bVEEt` finish review. Left unchanged on purpose: the three "condition is true" onboarding steps (`bVCJh`, `cg_wf_ob_review`, `cg_wf_ob_appr`), to avoid breaking onboarding; the page itself still requires admin.
   - (`embed_admin_team_mgmt` was done in SP-040; `embed_admin_interventions` has no write workflows.)
-  - Still to check: the content set pages and content generation pages, get started, and the reusables those pages use.
+  - Still to check: get started, the old `embed_admin_content_set_broken` page, and the reusables those pages use.
 - **Restoring undoes:** the admin checks listed above.
 
 ## SP-040 · Before: admin-only conditions on team create and edit workflows · manager-reporting
