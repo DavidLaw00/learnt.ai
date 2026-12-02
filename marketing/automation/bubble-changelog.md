@@ -23,6 +23,21 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-044 · Before: evidence-needs-refreshing counts exclude no-evidence-yet records · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796231128760
+- **Why:** David decided (2 December 2026) that the report cards are a to-do list and should only count real work, the same way for admins and managers. A record with no evidence yet (`evidence_gap_days` = 999) is not refresh work. Its to-do is the first activity, which appears under Overdue activities once it is late. The "Evidence out of date" tab in Actions Needed already left these out.
+- **What changed:** each "Evidence needs refreshing" count now also requires `evidence_gap_days ≠ 999`:
+  - `bVInh` on `embed_reporting_overview` (people with stale evidence)
+  - `td_metrics_cd_metricvalue_gaps` on `embed_reporting_team_detail` (people)
+  - `cd_metricvalue_gaps` on `embed_reporting_capability_detail` (records)
+- **Not checked:** per-row evidence labels in the people tables and on learner detail. Only the three counts were changed.
+- **Restoring undoes:** the three count changes above. The SP-043 changes are kept.
+
+---
+
 ## SP-043 · Before: Attention Centre tables visible to managers (RG data source conditions) · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
