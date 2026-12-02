@@ -23,6 +23,36 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-040 · Before: admin-only conditions on team create and edit workflows · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796196988258
+- **What changed:** on `embed_admin_team_mgmt`, the four team-saving workflows now also require `Current User's Embed_Role is admin`:
+  - `bUqaf0` New Team (Active)
+  - `bUrBC0` New Team (Inactive)
+  - `bUqbW0` Existing Team (Active)
+  - `bUrBU0` Existing Team (Inactive)
+
+  Before, only the page-load redirect protected them, so a non-admin who bypassed it could set themselves as a team's manager and gain reporting access. Existing names kept; nothing created.
+- **Restoring undoes:** the admin checks on those four workflows.
+
+## SP-039 · Before: rebuild recalculate-manager-scope as single atomic writes (race fix found in Phase 7) · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 2 December 2026 (UTC)
+- **Timestamp:** 1796196481280
+- **Why:** Phase 7 found incomplete scope lists in Spice Ltd. Overlapping recalculations cleared and refilled the lists over several steps and parallel jobs, wiping each other's results.
+- **What changed in backend workflow `recalculate-manager-scope` (`bVZKo`):**
+  - Step `bVZKq`: now clears both lists only when the manager is not eligible (not Active, no organisation, or organisation inactive).
+  - Step `bVZKr`: sets `mgr_reporting_teams` in one write, from a nested search of the manager's active teams plus 5 levels of active descendants in the same organisation, made unique.
+  - Step `bVZKs`: sets `mgr_reporting_learners` in one write, merging a search of users in each of the first 20 scope teams, made unique and filtered to the manager's organisation.
+  - Steps `bVZKt` to `bVZKw` (the old level-by-level additions): deleted.
+  - Step `bVZKx`: now schedules `add-team-members-to-manager-scope` only for teams 21 onwards, and only when the scope has more than 20 teams.
+  - Issue check clean.
+- **Tested in the development database (Spice Ltd):** moving a team, removing and re-adding a manager, transferring a learner and deactivating a manager all updated the lists correctly. All test data was restored. Learnt.ai's organisation was recalculated by clearing and restoring Founding Team's manager.
+- **Restoring undoes:** the rebuilt steps (the old race-prone version comes back).
+
 ## SP-038 · Before: manager filter options and hide Email manager when no other manager · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)

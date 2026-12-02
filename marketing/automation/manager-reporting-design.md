@@ -1,7 +1,9 @@
 # Manager reporting: Phase 1 findings and permission design
 
 Bubble app `learntai`, branch `manager-reporting` (`53pxu`). Savepoint SP-027 taken before any change.
-Status: Phase 2 (secure access) built on 1 December 2026; see SP-028 (manager-reporting) in `bubble-changelog.md`. Phases 3 to 7 not started.
+Status: Phases 1 to 6 built on 1–2 December 2026. Phase 7 agent testing done on 2 December 2026: see `manager-reporting-test-report.md` for results, the two fixes (SP-039, SP-040), the browser tests David still needs to run, and the outstanding items. Not deployed to live.
+
+**Change from section 2 (SP-039):** the recalculation no longer clears the lists and refills them level by level. It writes each list once, completely: teams from one nested search (5 levels), and learners from one merged search over up to 20 teams. This stopped overlapping runs from wiping each other's results.
 
 ## 1. What already exists
 
@@ -117,7 +119,7 @@ The three organisation-wide "manager role" rules are removed. Admin and learner 
 - **Built:** fields, three backend workflows, two database triggers, seven privacy rules, and an owner check in both intervention runners. Bubble's issue check is clean on all of them.
 - **Learner pages audited:** `embed_learner-dash`, `embed_capability`, `embed_intervention`, and the mobile views `learner-dash`, `my_capabilities` and `intervention`. Every search of capability states, interventions, deliveries and score points already constrains `learner = Current User`.
 - **Manual step 1, email visibility:** done by David on 1 December 2026 (`email` ticked on User, "Manager — learners in reporting scope").
-- **OUTSTANDING, check at the end: manual step 2, backfill existing managers.** David could not find the "Run a workflow" option on 1 December 2026; to be revisited before testing (in the Data tab it may appear as the **Bulk** button after selecting records; otherwise the agent will add a one-off admin-only button or another route). the triggers only fire on changes. Once, in the editor, go to Data, App data, Organisation, select all organisations, and choose "Run a workflow" with `recalculate-org-manager-scopes`. Until then, existing managers have empty scope lists, which means no access (it fails closed).
+- **OUTSTANDING for live: manual step 2, backfill existing managers.** In development this is now done for Spice Ltd and Learnt.ai (Phase 7 tests). For live, after deployment: Data, App data, Organisation, tick all, then the **Bulk** button, and choose `recalculate-org-manager-scopes`. (David could not find "Run a workflow" on 1 December 2026; in current Bubble it is the Bulk button.) The triggers only fire on changes. Once, in the editor, go to Data, App data, Organisation, select all organisations, and choose "Run a workflow" with `recalculate-org-manager-scopes`. Until then, existing managers have empty scope lists, which means no access (it fails closed).
 - **Spec item 7, team validation (circular parent, cross-organisation parent or manager):** not added to the team admin page yet. The recalculation is already safe against both: lists are deduplicated, so a cycle cannot loop or widen access, and every step is restricted to the manager's own organisation. Validation on the team edit form is planned for Phase 6.
 - **Spec item 20, admin write workflows:** the admin pages already redirect anyone whose role is not admin on page load. A full check of every admin write action's own "Only when" is outstanding and will be part of Phase 7 security testing.
 - **Existing gap, not changed:** the User type's "everyone" rule lets anyone, even logged out, search users and see `email_confirmed_code`. It is probably used by the email confirmation flow, so it was left alone. It should be reviewed separately.
