@@ -23,6 +23,37 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-047 · Before: initial assessment popup wording (scheduled, overdue, needed) on capability detail, learner detail and Attention Centre · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 3 December 2026 (UTC)
+- **Timestamp:** 1796307651001
+- **Why:** David asked that the initial assessment popups tell the manager or admin to remind the person to get started and answer their first question. He also asked for the reporting popups to be checked, the back link to read "Back to Manager Overview" in manager mode, and "Back to my learning" to match the back link.
+- **What changed (status popups, same change on three pages):**
+  - Pages and popups: `embed_reporting_capability_detail` (`cd_action_popup`), `embed_reporting_learner_detail` (`ld_action_popup`) and `embed_admin_attention-centre` (drawer `ac_drawer_status`). Team detail and the overview have no status popup.
+  - Initial assessment scheduled, "What is already happening" (`cd_ias_happen_t`, `ld_ias_happen_t`, `ac_ds_ias_happen_t`):
+    - Was: "Embed has already scheduled the next assessed activity."
+    - Now: "Embed has automatically scheduled the first assessed question for this capability."
+  - Initial assessment scheduled, "Recommended next step" (`cd_ias_next_t`, `ld_ias_next_t`, `ac_ds_ias_next_t`):
+    - Was: "No manual action is needed yet."
+    - Now: "Remind <first name, or 'this person'> to get started in Embed and answer their first question. This status will update once they have answered. There is no need to schedule anything else."
+  - Initial assessment overdue, "Recommended next step" (`cd_iao_next_t`, `ld_iao_next_t`, `ac_ds_iao_next_t`):
+    - Was: "Follow up the overdue activity with the learner. Do not create another intervention."
+    - Now: "Remind <first name> to get started in Embed and answer their first question, which is now overdue. There is no need to schedule another activity."
+  - Initial assessment needed, "Recommended next step" (`cd_iam_next_t`, `ld_iam_next_t`, `ac_ds_iam_next_t`): new conditional. In manager mode (mode = manager, or role is not admin), it reads "Ask an Embed admin to schedule an initial assessment for this capability." The "Schedule initial assessment" button is already hidden in manager mode. Admins see the existing text.
+- **What changed (back links):**
+  - Text "Back to Organisation Overview" has a new conditional: in manager mode it reads "Back to Manager Overview". Elements: `bVTwY0` (team detail), `bVTsC0` (capability detail), `bVUQm0` (learner detail), `bVUUV0` (Attention Centre).
+  - Overview manager header, `bVZPN` "Group Back to my learning", restyled to match the back link:
+    - border removed; the hover background conditional deleted
+    - height no longer fixed (min height 40px); gap 0
+    - `bVZPP` icon changed to `bootstrap arrow-left-square-fill`
+    - `bVZPR` text 12px bold white
+  - No elements renamed; none touched had default names.
+- **Found, not changed (engine):** for one test person, the three first assessments created on 27 November were cancelled on 2 December, when a content set was deactivated. When the set was reactivated a minute later, no new first assessment was created, and the states still show an active intervention count of 1. That is why their popup correctly says nothing is scheduled. A fix to the reactivation path needs approval.
+- **Restoring SP-047 undoes:** the popup wording and manager-mode conditionals above, the "Back to Manager Overview" conditionals, and the "Back to my learning" restyle (border, hover colour, icon and size come back).
+
+---
+
 ## SP-046 · Before: health donut counts each person once by worst colour · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
