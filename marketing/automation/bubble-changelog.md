@@ -23,6 +23,20 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-045 · Before: overview health card says Team health and fills the row in single-team manager mode · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 3 December 2026 (UTC)
+- **Timestamp:** 1796290239582
+- **Why:** David saw "Organisation health" on the manager overview, in a narrow card with empty space beside it. For a single-team manager the "Team performance" table next to it is hidden (Phase 4), which left the 300px card on its own.
+- **What changed (`embed_reporting_overview`):**
+  - `bVIts` (renamed from "Text Organisation health" to **Text Health card title**): new conditional, so in manager mode the title reads "Team health".
+  - `bVIsk` (renamed from "Group_ContentList copy" to **Group Health card**): fixed width replaced by min and max width of 300px, so admins see the same size. A new conditional, manager mode with exactly one team, lifts the max width to 100% and removes the right margin, so the card fills the row.
+  - `bVJJW` (renamed from "Pie&DonutChart🍩 A" to **Chart Health donut**): centred, max width 420px.
+- **Restoring undoes:** the title conditional, the card width change and conditional, the chart centring and the three names.
+
+---
+
 ## SP-044 · Before: evidence-needs-refreshing counts exclude no-evidence-yet records · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
