@@ -23,6 +23,21 @@ Savepoints SP-001 to SP-007 were made before this naming rule existed, so Bubble
 
 ---
 
+## SP-046 · Before: health donut counts each person once by worst colour · manager-reporting
+
+- **Branch:** `manager-reporting` (`53pxu`)
+- **Time:** 3 December 2026 (UTC)
+- **Timestamp:** 1796291592919
+- **Why:** the donut counted people per colour, so a person red on one capability and amber on another appeared in both slices. Only the Red slice applied the Status dropdown again. David asked for it to be logical for everyone, admins and managers alike.
+- **What changed:** the Values of `bVJJW` (Chart Health donut) on `embed_reporting_overview`. Each person is now counted once, by their worst colour:
+  - **Red:** people with any red capability.
+  - **Amber:** people with any amber capability, minus those in Red.
+  - **Green:** people with any green capability, minus those in Red or Amber.
+  - All three start from `report_users`, which already applies the Team, Job role, Tag and Status filters. The repeated Status filter on Red was removed. The slices now add up to the number of filtered people who have at least one capability result.
+- **Restoring undoes:** the new Values expression only.
+
+---
+
 ## SP-045 · Before: overview health card says Team health and fills the row in single-team manager mode · manager-reporting
 
 - **Branch:** `manager-reporting` (`53pxu`)
