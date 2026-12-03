@@ -52,3 +52,7 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] Should one publication get an exclusive or embargoed early look? (raised by: set-up)
 - [ ] Who covers replies on Product Hunt, in communities and on social on launch day? (raised by: set-up)
 - [ ] What are the KPI targets for sign-ups, teams going live and cost per sign-up? (raised by: set-up)
+
+## Product ideas that affect messaging
+
+- [ ] An Embed MCP server (admins working in Embed from Claude, ChatGPT and similar) is being scoped in docs/product/embed-mcp-spec.md. It's an integration, so it stays out of all copy until the brief's integrations open question is answered. If it goes ahead, the brief's "What the AI sees" wording needs adding to (spec section 8). Is it a launch or post-launch announcement? (raised by: main session, docs/product/embed-mcp-spec.md)
