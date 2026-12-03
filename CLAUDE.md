@@ -60,8 +60,8 @@ Search for both before anything goes live.
 
 **The brief's "Open questions" section is off limits.** Nothing listed there may be used, implied or worked around until a human answers it and moves the answer into the brief. The ones most likely to catch you out:
 
-- **VAT.** Never say whether prices include VAT.
-- **Monthly payment and the free 25.** Don't say whether the first 25 places are free when paying monthly. Say "First 25 users free" only in the brief's own wording.
+- **Taxes.** Use only the brief's wording: "Prices exclude local taxes, which are added at checkout where they apply." (Answered 29 November 2026.)
+- **Local prices.** Quote a non-GBP price only from the brief's local price table, and only to an audience in that currency.
 - **Integrations, and how people receive nudges.** Don't name email, Slack, Teams, an app or any LMS or HR system as a delivery route or integration.
 - **Customer proof.** None exists.
 - **Target size and sectors.** Not set. Plans may propose a focus, marked `[HUMAN: confirm]`, but copy must not name one.
@@ -124,6 +124,30 @@ Shared files:
 5. Status values: `draft`, `in review`, `changes needed`, `ready for human`.
 
 `docs/team-playbook.md` sets out the launch phases and which teammates run in each.
+
+## Bubble app and Paddle billing work
+
+This is separate from the marketing team's drafting work (Rule 3 still applies to marketing). For the Bubble app `learntai` and Paddle billing:
+
+- **Savepoint first.** Before each major change to the Bubble app (a new page, workflow, data type, API connection, or a batch of edits), create a Bubble savepoint on the branch being changed, with a message that says what is about to change. Tell the user its timestamp so it can be restored.
+- **Branches, not live.** Work on a development branch (currently `manager-reporting`), never on Main or live, unless the user names one.
+- **Give everything a clear name.** Every element, workflow, custom event, backend workflow, custom state, reusable and option set the agent creates gets a name that says what it is and what it does, so a person reading the editor can follow it without opening it. Never leave Bubble's defaults ("Group A", "Button B", "Text C", "Repeating Group D", "custom event 1").
+  - **Elements:** element type, then purpose, in plain words, for example `Group Team summary`, `RG Team members`, `Text Member name`, `Button Export report`, `Input Date from`, `Popup Confirm cancel`. Use the same short type prefixes the page already uses.
+  - **Workflows:** the trigger and what it does, for example `Button Export report clicked: build CSV`, `Page loaded: redirect if logged out`.
+  - **Custom events and backend workflows:** verb and object, lower case with hyphens, for example `build-team-report`, `send-weekly-manager-summary`.
+  - **Custom states:** what they hold, for example `selected_member`, `date_range_start`.
+  - Rename any element or workflow the agent edits if it still has a default name, but don't rename things it isn't otherwise touching. List the new names in the change log entry.
+- **Sandbox, not live.** Paddle work happens in the sandbox. Anything in the live Paddle account, and any deploy to live, is switched on by a human.
+  - **One exception (allowed by David Law, 29 November 2026):** using a separate live API key that David creates and later revokes, the agent may create the live product catalogue (the Embed products and their prices, including country prices) and check it with price previews.
+  - Nothing else in the live account: no verification, payout, webhook, payment link, payment recovery, customer, subscription or transaction changes.
+- The billing design and its decisions are in `marketing/automation/paddle-billing-spec.md`.
+- **Postmark MCP (`postmark` in `.mcp.json`): templates only** (allowed by David Law, 29 November 2026).
+  - The agent may use `listTemplates`, `getTemplate`, `createTemplate`, `editTemplate` and `validateTemplate`.
+  - It never sends email (`sendEmail`, `sendEmailWithTemplate`, `sendBatch`, `sendBatchWithTemplate`), and never uses `deleteTemplate`, suppression, bounce or webhook tools.
+  - Show David the template text before creating or changing it.
+  - The server token is a network secret for `api.postmarkapp.com` (header `X-Postmark-Server-Token`). It is never written in the repository or the chat.
+  - Postmark tools stay off the auto-approve list, so every call asks first.
+- **Name savepoints and keep the change log.** Name each savepoint `SP-NNN · Before: <what is about to change> · <branch>`, numbering on from the last entry in `marketing/automation/bubble-changelog.md`. After the change, add an entry at the top of that log with: the name, branch, time (UTC), timestamp, what changed (pages, elements, workflows, fields), and what restoring it would undo. Commit the log with the work.
 
 ## House style, in short
 

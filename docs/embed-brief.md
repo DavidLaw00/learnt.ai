@@ -132,6 +132,56 @@ The first 25 places are free; after that, each place costs £48 a year or less, 
 - Monthly payment costs 25% more than the annual monthly equivalent, so paying annually saves 20%. Monthly totals are rounded to the nearest penny.
 - Worked examples (annual): 100 learners = 75 paid places × £48 = £3,600 a year. 300 learners = (225 × £48) + (50 × £42) = £12,900 a year. 1,000 learners = £39,300 a year.
 - Same examples, paid monthly: £375.00, £1,343.75 and £4,093.75 a month.
+- **The first 25 places are free whether you pay annually or monthly.** (Confirmed by David Law, 29 November 2026.)
+- **Taxes:** "Prices exclude local taxes, which are added at checkout where they apply." Use this wording. (Confirmed by David Law, 29 November 2026.)
+
+### Local prices (approved by David Law, 29 November 2026)
+
+Visitors see prices in their own currency, based on where they are. Each currency has its own rounded prices, set on the same rules as the UK prices above:
+
+- the first 25 places are free
+- band 2 is 87.5% of band 1, and band 3 is 75% of band 1
+- monthly payment is 25% above the annual monthly equivalent
+- over 1,000 places is a custom price.
+
+The GBP prices above are the reference. Prices are reviewed every six months, or sooner if an exchange rate moves more than 15%.
+
+| Currency | From, per place a month, paid annually | 26–250, per place a year | 251–500 | 501–1,000 |
+|---|---|---|---|---|
+| GBP | £4 | £48 | £42 | £36 |
+| USD | $5 | $60 | $52.50 | $45 |
+| EUR | €5 | €60 | €52.50 | €45 |
+| AUD | A$8 | A$96 | A$84 | A$72 |
+| CAD | C$7.50 | C$90 | C$78.75 | C$67.50 |
+| NZD | NZ$10 | NZ$120 | NZ$105 | NZ$90 |
+| CHF | CHF 4.50 | CHF 54 | CHF 47.25 | CHF 40.50 |
+| SEK | 50 kr | 600 kr | 525 kr | 450 kr |
+| NOK | 50 kr | 600 kr | 525 kr | 450 kr |
+| DKK | 35 kr | 420 kr | 367.50 kr | 315 kr |
+| PLN | 20 zł | 240 zł | 210 zł | 180 zł |
+| CZK | 120 Kč | 1,440 Kč | 1,260 Kč | 1,080 Kč |
+| HUF | 1,800 Ft | 21,600 Ft | 18,900 Ft | 16,200 Ft |
+| UAH | ₴250 | ₴3,000 | ₴2,625 | ₴2,250 |
+| ILS | ₪17 | ₪204 | ₪178.50 | ₪153 |
+| ZAR | R90 | R1,080 | R945 | R810 |
+| INR | ₹500 | ₹6,000 | ₹5,250 | ₹4,500 |
+| SGD | S$7 | S$84 | S$73.50 | S$63 |
+| HKD | HK$40 | HK$480 | HK$420 | HK$360 |
+| CNY | CN¥35 | CN¥420 | CN¥367.50 | CN¥315 |
+| TWD | NT$170 | NT$2,040 | NT$1,785 | NT$1,530 |
+| THB | ฿180 | ฿2,160 | ฿1,890 | ฿1,620 |
+| JPY | ¥800 | ¥9,600 | ¥8,400 | ¥7,200 |
+| KRW | ₩7,000 | ₩84,000 | ₩73,500 | ₩63,000 |
+| VND | ₫125,000 | ₫1,500,000 | ₫1,312,500 | ₫1,125,000 |
+| BRL | R$30 | R$360 | R$315 | R$270 |
+| MXN | MX$100 | MX$1,200 | MX$1,050 | MX$900 |
+| CLP | CLP 5,400 | CLP 64,800 | CLP 56,700 | CLP 48,600 |
+| COP | COP 20,000 | COP 240,000 | COP 210,000 | COP 180,000 |
+| PEN | S/ 18 | S/ 216 | S/ 189 | S/ 162 |
+
+Argentina (ARS) and Turkey (TRY) have no fixed prices. Their prices are converted from GBP at the current exchange rate, because high inflation would quickly make fixed prices out of date.
+
+Copy may quote a local price only from this table, and only to an audience in that currency. The approved lines stay in GBP unless the piece is clearly for one country.
 
 **Approved lines:** First 25 users free. From £4 per learner a month, paid annually. Pay annually and save 20%. Over 1,000 learners? Talk to us about a custom price.
 
@@ -380,8 +430,6 @@ Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wa
 
 Agents must not use these until a person answers them and moves the answer into the brief.
 
-- [ ] VAT: are the prices before or after VAT?
-- [ ] Monthly payment: are the first 25 places also free when paying monthly?
 - [ ] Subprocessors and DPA: who handles file processing and transactional email, and can we send the subprocessor list and our DPA on request?
 - [ ] Integrations: does Embed connect to any LMS, HR system, Slack or Teams? How do people receive their nudges?
 - [ ] Customer proof: any customers, results or quotes we're allowed to use?

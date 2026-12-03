@@ -4,7 +4,7 @@ Everything the team needs a person to supply, confirm or decide. Teammates add e
 
 Format: `- [ ] Question or gap. (raised by: teammate, file)`
 
-**Questions about Embed itself** (VAT, monthly free places, integrations and how nudges are delivered, customer proof, target size and sectors, walkthrough film, social handles, sign-off, founders' LinkedIn profiles, closing the tool library) are tracked in the brief's own **Open questions** section in `docs/embed-brief.md`. Answer them there, so every teammate picks them up. This file holds launch decisions only.
+**Questions about Embed itself** (integrations and how nudges are delivered, customer proof, target size and sectors, walkthrough film, social handles, sign-off, founders' LinkedIn profiles, closing the tool library) are tracked in the brief's own **Open questions** section in `docs/embed-brief.md`. Answer them there, so every teammate picks them up. This file holds launch decisions only.
 
 ## Blocking: answer before Phase 1 if you can
 
