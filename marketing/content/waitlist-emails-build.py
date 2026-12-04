@@ -195,8 +195,8 @@ welcome_html = wrap(
         logo(),
         headline("We're so excited about 12 January, and you'll be one of the first in."),
         row(
-            "On launch day you'll get free access to Embed and a live link to onboard your team. "
-            "You'll be up and running in about 20 minutes, building capability from the training you already have. "
+            "On launch day we'll run a live group demo for everyone on the waiting list. We'll introduce the new site and show you how Embed works. "
+            "When you're ready, you'll be up and running in about 20 minutes, building capability from the training you already have. "
             "The first 25 places are free."
         ),
         row(
@@ -226,8 +226,8 @@ welcome_html = wrap(
 )
 welcome_text = (
     "We're so excited about 12 January, and you'll be one of the first in.\n\n"
-    "On launch day you'll get free access to Embed and a live link to onboard your team. "
-    "You'll be up and running in about 20 minutes, building capability from the training you already have. "
+    "On launch day we'll run a live group demo for everyone on the waiting list. We'll introduce the new site and show you how Embed works. "
+    "When you're ready, you'll be up and running in about 20 minutes, building capability from the training you already have. "
     "The first 25 places are free.\n\n"
     "JOIN US LIVE TO GET STARTED\n"
     "Tuesday 12 January 2027\n"
@@ -268,12 +268,12 @@ def reminder(opening, middle, signoff):
 
 day_html, day_text = reminder(
     "Tomorrow's the day. Embed goes live and your free seat will be ready.",
-    "Join us at 2:30pm UK on Tuesday 12 January and we'll onboard your team together. It takes about 20 minutes.",
+    "Join us at 2:30pm UK on Tuesday 12 January for a live group demo. We'll introduce the new site and show you how Embed works, so you can get started straight after.",
     "See you tomorrow,",
 )
 hour_html, hour_text = reminder(
     "Today's the day. Embed is live and your free seat is ready.",
-    "Join us at 2:30pm UK and we'll onboard your team together. It takes about 20 minutes.",
+    "Join us at 2:30pm UK for a live group demo. We'll introduce the new site and show you how Embed works, so you can get started straight after.",
     "See you shortly,",
 )
 
