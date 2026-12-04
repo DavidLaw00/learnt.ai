@@ -73,29 +73,27 @@ Meeting ID 837 2271 6303
 
 ## Calendar invite text
 
-A group demo for everyone on the waiting list: it introduces the new site and shows how Embed works. The text leads with the problems Embed solves, taken from the brief's "The problem Embed solves", "Message by job" and "Embed at a glance". Built in `waitlist-emails-build.py` and used in the Google and Outlook links and the attached .ics.
+A group demo for everyone on the waiting list: it introduces the new site and shows how Embed works. The "What Embed is built for" points and the closing lines are from Dave's comms pack (4 Dec 2026), as he supplied them. Google Calendar, Outlook and calendars that read the .ics HTML description (X-ALT-DESC) show the bold text and bullets; others show the plain-text version with • bullets. Built in `waitlist-emails-build.py`.
 
 Title: Embed by Learnt.ai: live launch and group demo
 
-```
 Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom for a group demo with everyone on the waiting list. We'll introduce the new site and show you how Embed works.
 
-The problems Embed is built to solve:
-• You can't see whether your people can actually do what matters until it goes wrong.
-• What people learn fades without use, often before the moment it counts.
-• A completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday.
-• Work is changing fast, and capability has to keep pace.
-• Your people are already short of time, so more training isn't the answer.
+**What Embed is built for:**
 
-We'll show how Embed keeps what matters fresh in no more than 3 minutes a week, and shows you, live, who can actually do what, where it's slipping and where the risk is.
+- **Capability that's known, not assumed.** See who can do what matters, across every site and team, before it's put to the test.
+- **Keeping what matters fresh.** What isn't used fades, quietly. Embed keeps it ready for the moment it counts.
+- **Beyond the completion record.** See who can apply it on a busy Tuesday, not just who sat the course.
+- **Keeping pace with change.** As work changes, your people's capability keeps up.
+- **Respecting your people's time.** No more than 3 minutes a week, built from what you already have and live the same day.
 
-The first 25 places are free.
+We'll show you how Embed keeps what matters fresh in no more than 3 minutes a week. You'll also see the live view of who can do what, where capability is strong and where it needs support.
+**Start with 25 people, free.**
 
-Join Zoom: https://us06web.zoom.us/j/83722716303
-Meeting ID: 837 2271 6303
+Join Zoom: https://us06web.zoom.us/j/83722716303  
+Meeting ID: 837 2271 6303  
 
 Questions before then? Email hello@learnt.ai
-```
 
 ## Notes
 

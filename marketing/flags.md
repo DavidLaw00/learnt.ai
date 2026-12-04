@@ -37,6 +37,7 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] Waitlist sign-ups now go to the HubSpot form "Embed waiting list" (on the Bubble branch, not yet deployed). Add a hidden "Lawful basis" field to the form so Consent is saved, delete the test contact, and check whether the form creates marketing contacts. See marketing/automation/waitlist-to-hubspot.md. (raised by: waitlist to HubSpot)
 - [ ] HubSpot's custom field names don't match marketing/automation/hubspot-properties.md (for example `first_touch_experiment`, not `embed_first_experiment`), and the "First-touch channel" options don't match the taxonomy codes. Decide which wins before any Zapier step is built from the spec. (raised by: waitlist to HubSpot)
 - [ ] Waitlist emails use "Capability that's known, not assumed.", which isn't one of the brief's approved lines. Add it to the brief if it's the launch line. (raised by: waitlist emails)
+- [ ] The waitlist calendar invite uses Dave's comms pack (4 Dec 2026) as he supplied it: the five "What Embed is built for" points and "Start with 25 people, free." None of these are in the brief yet. The brief's free-places wording is "First 25 users free" / "The first 25 places are free", and "live the same day" and "across every site and team" aren't brief claims. Move the comms pack into the brief so the rest of the team can use it. (raised by: waitlist emails)
 
 ## People and quotes
 
