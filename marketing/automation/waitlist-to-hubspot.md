@@ -15,7 +15,7 @@ Built 4 Dec 2026 on the Bubble branch `waitlist-emails` (version 53qcl) of the a
 
 - It needs no HubSpot token and no Zapier. HubSpot's form submission address takes only the account ID and the form ID.
 - HubSpot stopped new "legacy private apps" (the usual token route) on 26 Oct 2026, and Webhooks by Zapier needs a paid Zapier plan. See `marketing/research/tool-plans.md`.
-- It needs no new custom property. Find the list in HubSpot with the filter **Form submission: Embed waiting list**.
+- It needs no new custom property. The waiting list is the active HubSpot segment **Embed waiting list** (list ID 31, created 4 Dec 2026): everyone who has submitted the form, updated automatically. Find it under CRM → Segments (Lists).
 
 ## What was built
 
