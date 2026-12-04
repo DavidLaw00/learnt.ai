@@ -5,8 +5,8 @@ Writes one JSON payload and one HTML preview per template, and invite.ics /
 invite-attachments.json (the Postmark Attachments array Bubble sends with the
 welcome email).
 
-Set PASSCODE once the Zoom passcode is known, rerun, then update the Postmark
-templates and the attachments value in Bubble's embed_waitlist_join workflow.
+After changing the Zoom details, rerun, then update the Postmark templates and
+the attachments value in Bubble's embed_waitlist_join workflow.
 """
 import base64
 import json
@@ -14,9 +14,9 @@ import sys
 from datetime import datetime, timezone
 from urllib.parse import quote, urlencode
 
-ZOOM = "https://us06web.zoom.us/j/83722716303?pwd=4v7P2nP9PINZTP2whxoRir1x4bIegt.1"
+ZOOM = "https://us06web.zoom.us/j/83722716303"
 MEETING_ID = "837 2271 6303"
-PASSCODE = ""  # [HUMAN: Zoom passcode] -- leave empty to omit the passcode line
+PASSCODE = ""  # The meeting has no passcode; leave empty to omit the passcode line
 PRIVACY = "https://learnt.ai/privacy"
 # Swap for the Embed wordmark once it is hosted (set LOGO_W/LOGO_H to keep its shape)
 LOGO_W, LOGO_H = 56, 56

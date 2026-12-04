@@ -77,8 +77,7 @@ Built in `waitlist-emails-build.py` from the brief's "Getting started" steps, se
 
 ## Notes
 
-- The Zoom link has HubSpot's per-contact tracking codes removed.
 - The Outlook button opens Outlook on the web for work and school accounts (outlook.office.com).
 - Every email has a Postmark unsubscribe link and a link to https://learnt.ai/privacy.
-- [HUMAN: Zoom passcode] Set PASSCODE in the build script, rerun it, update the three Postmark templates and paste the new invite-attachments.json into the welcome schedule in `embed_waitlist_join`.
+- The Zoom meeting has no passcode, so the link is the plain meeting link. If the Zoom details change, update the build script, rerun it, update the three Postmark templates and paste the new invite-attachments.json into the welcome schedule in `embed_waitlist_join`.
 - [HUMAN: logo file URL] The header uses the Embed icon already hosted in Bubble. To use the full Embed wordmark, upload it in Bubble (Data, File manager), then set LOGO and LOGO_W/LOGO_H in the build script and update the templates.
