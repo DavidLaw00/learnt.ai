@@ -1,0 +1,46 @@
+Purpose: How Embed waiting-list sign-ups reach HubSpot, and what is still to finish.
+Audience: Internal (Dave, Bubble and HubSpot)
+Channel / placement: Bubble backend workflow → HubSpot form submission
+Brief sections used: Security and data (roles), Names, links and company details
+Research used: marketing/research/tool-plans.md
+Experiment: none (tracking backbone)
+Launch timing: pre-launch
+Status: ready for human
+
+# Waiting list to HubSpot
+
+Built 4 Dec 2026 on the Bubble branch `waitlist-emails` (version 53qcl) of the app `learntai`. Nothing is live until that branch is merged and deployed.
+
+## Why a HubSpot form
+
+- It needs no HubSpot token and no Zapier. HubSpot's form submission address takes only the account ID and the form ID.
+- HubSpot stopped new "legacy private apps" (the usual token route) on 26 Oct 2026, and Webhooks by Zapier needs a paid Zapier plan. See `marketing/research/tool-plans.md`.
+- It needs no new custom property. Find the list in HubSpot with the filter **Form submission: Embed waiting list**.
+
+## What was built
+
+| Where | What |
+|---|---|
+| HubSpot | Form **Embed waiting list** (made by Dave): Email field only. Form ID `7e4ec33c-c2f2-48e8-b759-31a63892536f`, account 149844720. |
+| Bubble, API Connector | New collection **HubSpot Forms** (no authentication), with one call, **Embed waitlist - submit form**: `POST https://api.hsforms.com/submissions/v3/integration/submit/149844720/7e4ec33c-c2f2-48e8-b759-31a63892536f`. The body sends `email` and `lawful_basis` = `consent`, plus the page address and the name "Introducing Embed: waiting list". It's used as an action and initialised. |
+| Bubble, backend workflow `embed_waitlist_join` | New last action, after the three emails are scheduled: **HubSpot Forms - Embed waitlist - submit form**, with email = the `email` parameter, trimmed and lower case. |
+
+How it behaves:
+- The workflow's first step already stops if the email is on the list. A repeat sign-up sends nothing to HubSpot.
+- The HubSpot step runs last, so if HubSpot fails, the emails are already scheduled.
+- Someone already in HubSpot gets the submission added to their record. Their other fields don't change.
+
+## Tested
+
+One real submission was sent from the Bubble editor on 4 Dec 2026, to an address Dave chose:
+- HubSpot created the contact with **Record source: Form**, **Lifecycle stage: Lead** and the conversion "Introducing Embed: waiting list: Embed waiting list".
+- A second submission added a second conversion to the same contact. It didn't make a duplicate.
+
+## Still to do
+
+- [ ] **Dave: add a hidden "Lawful basis" field to the form.** HubSpot ignored `lawful_basis` in the test, because it only saves fields that are on the form. In the form editor, add the contact property **Lawful basis** as a hidden field, then save and publish. Dave chose Consent for waiting-list sign-ups (4 Dec 2026). The Bubble call already sends it.
+- [ ] **Dave: delete the test contact** in HubSpot, unless you want to keep it for the branch preview test. The HubSpot tools connected to Claude can't delete records.
+- [ ] **Dave: test on the branch preview.** Sign up on the preview with a new address and check it appears in HubSpot once. Sign up again with the same address and check nothing new arrives in HubSpot or Postmark.
+- [ ] **Re-initialise when convenient.** Bubble marks the call "should reinitialise" because the test value was reset to hello@learnt.ai. It still works as built; re-initialising sends one more submission.
+- [ ] **After deploy: backfill.** People who joined before deploy aren't in HubSpot. Send them through the same form, alongside the decision on sending them the welcome email.
+- [ ] **Check the form's settings:** whether it creates marketing contacts, and that its follow-up email and notifications are what you want. Postmark already sends the welcome. `[VERIFY: marketing contact billing on your HubSpot plan]`
