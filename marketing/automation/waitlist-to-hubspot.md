@@ -44,6 +44,15 @@ One real submission was sent from the Bubble editor on 4 Dec 2026, to an address
 - **Fix:** every parameter reference in both workflows was switched to the API workflow parameter form: the duplicate check, the new record, the three scheduled emails, the HubSpot step, and the Postmark step's to, template alias and attachments. Bubble reports no issues.
 - **Still to do:** run the preview test again (sign up twice with the same address). Delete the blank waiting-list record and the two scheduled reminders the failed run left behind (Bubble editor → Logs → Scheduler).
 
+## Sign-up form, confirmation and privacy page (4 Dec 2026)
+
+All on the Bubble branch `waitlist-emails` (53qcl), so nothing changes on the live site until deploy.
+
+- **Confirmation alert.** The Join button's workflow now ends by showing an alert at the top of the page for 6 seconds, after the popup closes: "Thank you. You're on the Embed waiting list. Look out for an email from us with the details and a calendar invite."
+- **Consent text under the email field**, as Dave asked, with "recieve" corrected to "receive" and a link to https://learnt.ai/privacy: "We will not share your email with anyone. By joining the waiting list you consent to receive emails notifying you about the launch. See our privacy policy for more information."
+- **Privacy page** (the existing `privacy` page, not the Embed one). A new section, **Embed waiting list and launch emails**, sits at the end of the policy. It covers what is collected (email address only), what it's used for (confirmation, reminders before the launch session, news when Embed is available), the legal basis (consent), how to withdraw (email hello@learnt.ai), that the email isn't sold or shared for anyone else's purposes, that service providers send the emails and hold the list in a CRM, and how long it's kept. It points back to the policy's existing "Data transfer to a third country" and "Your rights" sections. It names no providers and gives no fixed retention period, because neither is decided. `[HUMAN: review the privacy wording, ideally with whoever looks after data protection, before deploy]`
+- The screenshot check couldn't run: the branch preview is password-protected. Check both pages on the preview.
+
 ## Still to do
 
 - [x] **Hidden "Lawful basis" field added to the form** (Dave, 4 Dec 2026), with Consent as its default. A third test submission saved Lawful basis = Consent.
