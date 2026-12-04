@@ -1,4 +1,4 @@
-Purpose: Confirm a waitlist sign-up and get people to the live launch onboarding session
+Purpose: Confirm a waitlist sign-up and get people to the live launch and group demo
 Audience: CEO, MD or senior leader; Head of L&D (anyone who joins the waitlist)
 Channel / placement: Postmark, stream `embed-waiting-list`, sent by the Bubble app from the introducing_embed waitlist form
 Brief sections used: Embed at a glance, Pricing, Messaging, Voice and style, Names, links and company details
@@ -73,7 +73,29 @@ Meeting ID 837 2271 6303
 
 ## Calendar invite text
 
-Built in `waitlist-emails-build.py` from the brief's "Getting started" steps, set-up time, time per person, human review and free places. Used in the Google and Outlook links and the attached .ics.
+A group demo for everyone on the waiting list: it introduces the new site and shows how Embed works. The text leads with the problems Embed solves, taken from the brief's "The problem Embed solves", "Message by job" and "Embed at a glance". Built in `waitlist-emails-build.py` and used in the Google and Outlook links and the attached .ics.
+
+Title: Embed by Learnt.ai: live launch and group demo
+
+```
+Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom for a group demo with everyone on the waiting list. We'll introduce the new site and show you how Embed works.
+
+The problems Embed is built to solve:
+• You can't see whether your people can actually do what matters until it goes wrong.
+• What people learn fades without use, often before the moment it counts.
+• A completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday.
+• Work is changing fast, and capability has to keep pace.
+• Your people are already short of time, so more training isn't the answer.
+
+We'll show how Embed keeps what matters fresh in no more than 3 minutes a week, and shows you, live, who can actually do what, where it's slipping and where the risk is.
+
+The first 25 places are free.
+
+Join Zoom: https://us06web.zoom.us/j/83722716303
+Meeting ID: 837 2271 6303
+
+Questions before then? Email hello@learnt.ai
+```
 
 ## Notes
 

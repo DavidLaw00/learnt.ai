@@ -26,22 +26,22 @@ START_UTC = "20270112T143000Z"
 END_UTC = "20270112T153000Z"
 
 # ---------- Calendar event ----------
-EVENT_TITLE = "Embed by Learnt.ai: live launch onboarding"
+EVENT_TITLE = "Embed by Learnt.ai: live launch and group demo"
 ZOOM_LINES = [f"Join Zoom: {ZOOM}", f"Meeting ID: {MEETING_ID}"] + ([f"Passcode: {PASSCODE}"] if PASSCODE else [])
 EVENT_DETAILS = "\n".join(
     [
-        "Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom and we'll onboard your team together, live.",
+        "Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom for a group demo with everyone "
+        "on the waiting list. We'll introduce the new site and show you how Embed works.",
         "",
-        "In the session we'll:",
-        "• Add your people. It can be just you to begin with.",
-        "• Build your first content from a PDF, PowerPoint, some text or your own words.",
-        "• Review the questions. A person approves every question before anyone sees it.",
-        "• Assign it to a group and go live.",
+        "The problems Embed is built to solve:",
+        "• You can't see whether your people can actually do what matters until it goes wrong.",
+        "• What people learn fades without use, often before the moment it counts.",
+        "• A completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday.",
+        "• Work is changing fast, and capability has to keep pace.",
+        "• Your people are already short of time, so more training isn't the answer.",
         "",
-        "It takes about 20 minutes to set up. After that, your people spend no more than 3 minutes a week, "
-        "and you see, live, who can actually do what.",
-        "",
-        "Bring a document you already use, such as a policy, a procedure or a training deck.",
+        "We'll show how Embed keeps what matters fresh in no more than 3 minutes a week, "
+        "and shows you, live, who can actually do what, where it's slipping and where the risk is.",
         "",
         "The first 25 places are free.",
         "",
