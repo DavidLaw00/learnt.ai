@@ -28,27 +28,46 @@ END_UTC = "20270112T153000Z"
 # ---------- Calendar event ----------
 EVENT_TITLE = "Embed by Learnt.ai: live launch and group demo"
 ZOOM_LINES = [f"Join Zoom: {ZOOM}", f"Meeting ID: {MEETING_ID}"] + ([f"Passcode: {PASSCODE}"] if PASSCODE else [])
+EVENT_INTRO = (
+    "Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom for a group demo with everyone "
+    "on the waiting list. We'll introduce the new site and show you how Embed works."
+)
+# From Dave's comms pack (4 Dec 2026). (bold lead-in, rest of the line)
+EVENT_POINTS = [
+    ("Capability that's known, not assumed.",
+     "See who can do what matters, across every site and team, before it's put to the test."),
+    ("Keeping what matters fresh.",
+     "What isn't used fades, quietly. Embed keeps it ready for the moment it counts."),
+    ("Beyond the completion record.",
+     "See who can apply it on a busy Tuesday, not just who sat the course."),
+    ("Keeping pace with change.",
+     "As work changes, your people's capability keeps up."),
+    ("Respecting your people's time.",
+     "No more than 3 minutes a week, built from what you already have and live the same day."),
+]
+EVENT_SHOW = (
+    "We'll show you how Embed keeps what matters fresh in no more than 3 minutes a week. "
+    "You'll also see the live view of who can do what, where capability is strong and where it needs support."
+)
+EVENT_FREE = "Start with 25 people, free."
+EVENT_QUESTIONS = "Questions before then? Email hello@learnt.ai"
+
+# Plain text, for calendars that don't show formatting (the .ics DESCRIPTION)
 EVENT_DETAILS = "\n".join(
-    [
-        "Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom for a group demo with everyone "
-        "on the waiting list. We'll introduce the new site and show you how Embed works.",
-        "",
-        "The problems Embed is built to solve:",
-        "• You can't see whether your people can actually do what matters until it goes wrong.",
-        "• What people learn fades without use, often before the moment it counts.",
-        "• A completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday.",
-        "• Work is changing fast, and capability has to keep pace.",
-        "• Your people are already short of time, so more training isn't the answer.",
-        "",
-        "We'll show how Embed keeps what matters fresh in no more than 3 minutes a week, "
-        "and shows you, live, who can actually do what, where it's slipping and where the risk is.",
-        "",
-        "The first 25 places are free.",
-        "",
-        *ZOOM_LINES,
-        "",
-        "Questions before then? Email hello@learnt.ai",
-    ]
+    [EVENT_INTRO, "", "What Embed is built for:"]
+    + [f"• {b} {t}" for b, t in EVENT_POINTS]
+    + ["", EVENT_SHOW, EVENT_FREE, "", *ZOOM_LINES, "", EVENT_QUESTIONS]
+)
+
+# Simple HTML, for Google Calendar, Outlook and the .ics X-ALT-DESC
+EVENT_DETAILS_HTML = (
+    f"{EVENT_INTRO}<br><br>"
+    "<b>What Embed is built for:</b>"
+    "<ul>" + "".join(f"<li><b>{b}</b> {t}</li>" for b, t in EVENT_POINTS) + "</ul>"
+    f"{EVENT_SHOW}<br><b>{EVENT_FREE}</b><br><br>"
+    f'Join Zoom: <a href="{ZOOM}">{ZOOM}</a><br>'
+    + "<br>".join(ZOOM_LINES[1:])
+    + f"<br><br>{EVENT_QUESTIONS}"
 )
 
 GOOGLE = "https://calendar.google.com/calendar/render?" + urlencode(
@@ -56,7 +75,7 @@ GOOGLE = "https://calendar.google.com/calendar/render?" + urlencode(
         "action": "TEMPLATE",
         "text": EVENT_TITLE,
         "dates": f"{START_UTC}/{END_UTC}",
-        "details": EVENT_DETAILS,
+        "details": EVENT_DETAILS_HTML,
         "location": ZOOM,
     },
     quote_via=quote,
@@ -69,7 +88,7 @@ OUTLOOK = "https://outlook.office.com/calendar/0/deeplink/compose?" + urlencode(
         "subject": EVENT_TITLE,
         "startdt": "2027-01-12T14:30:00Z",
         "enddt": "2027-01-12T15:30:00Z",
-        "body": EVENT_DETAILS,
+        "body": EVENT_DETAILS_HTML,
         "location": ZOOM,
     },
     quote_via=quote,
@@ -107,6 +126,8 @@ ICS = "\r\n".join(
         f"DTEND:{END_UTC}",
         "SUMMARY:" + ics_escape(EVENT_TITLE),
         "DESCRIPTION:" + ics_escape(EVENT_DETAILS),
+        "X-ALT-DESC;FMTTYPE=text/html:"
+        + ics_escape(f"<html><body>{EVENT_DETAILS_HTML}</body></html>"),
         "LOCATION:" + ics_escape(ZOOM),
         "URL:" + ZOOM,
         "BEGIN:VALARM",

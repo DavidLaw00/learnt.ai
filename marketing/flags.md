@@ -35,6 +35,7 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] People who joined the waiting list before the waitlist-emails branch is deployed got no emails. Decide whether to send them the welcome. (raised by: waitlist emails)
 - [ ] Waitlist welcome email says "On launch day you'll get...". Take the form down, or change the email, on 12 January so late joiners don't get pre-launch wording. (raised by: waitlist emails)
 - [ ] Waitlist emails use "Capability that's known, not assumed.", which isn't one of the brief's approved lines. Add it to the brief if it's the launch line. (raised by: waitlist emails)
+- [ ] The waitlist calendar invite uses Dave's comms pack (4 Dec 2026) as he supplied it: the five "What Embed is built for" points and "Start with 25 people, free." None of these are in the brief yet. The brief's free-places wording is "First 25 users free" / "The first 25 places are free", and "live the same day" and "across every site and team" aren't brief claims. Move the comms pack into the brief so the rest of the team can use it. (raised by: waitlist emails)
 
 ## People and quotes
 
