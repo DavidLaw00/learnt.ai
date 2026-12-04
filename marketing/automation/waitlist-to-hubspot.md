@@ -42,7 +42,7 @@ One real submission was sent from the Bubble editor on 4 Dec 2026, to an address
 - Dave signed up once on the branch preview. The page passed the email to `embed_waitlist_join` correctly, but every step inside read it as blank. The waiting-list record was saved with no email, the welcome went to Postmark with an empty "To" (nothing was sent), and HubSpot received an empty email (no contact was created).
 - **Cause:** both waitlist backend workflows (`embed_waitlist_join` and `embed_waitlist_send_email`) read their parameters with a "current workflow item" reference. Bubble accepts it in the editor but returns blank when the workflow runs. Workflows built in the editor use an "API workflow parameter" reference instead.
 - **Fix:** every parameter reference in both workflows was switched to the API workflow parameter form: the duplicate check, the new record, the three scheduled emails, the HubSpot step, and the Postmark step's to, template alias and attachments. Bubble reports no issues.
-- **Still to do:** run the preview test again (sign up twice with the same address). Delete the blank waiting-list record and the two scheduled reminders the failed run left behind (Bubble editor → Logs → Scheduler).
+- **Still to do:** run the preview test again (sign up twice with the same address). The blank waiting-list record was deleted on 4 Dec 2026. Dave still needs to delete the two scheduled reminders the failed run left behind (Bubble editor → Logs → Scheduler).
 
 ## Sign-up form, confirmation and privacy page (4 Dec 2026)
 
