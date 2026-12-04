@@ -31,7 +31,8 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] What can be offered at a pre-launch demo: early access, help at launch, anything else? (raised by: set-up)
 - [ ] How long should each round run? The proposal is two weeks. (raised by: set-up)
 
-- [ ] Waitlist form on introducing_embed: the duplicate-email check searches a field that logged-out visitors can't see, so it may never find a match. Someone who joins twice could get every email twice. Check it in Bubble's debugger before deploying. (raised by: waitlist emails, Bubble branch waitlist-emails)
+- [ ] Waitlist emails need the Zoom passcode and, if wanted, a hosted link to the Embed wordmark. See marketing/content/waitlist-emails.md. (raised by: waitlist emails)
+- [ ] People who joined the waiting list before the waitlist-emails branch is deployed got no emails. Decide whether to send them the welcome. (raised by: waitlist emails)
 - [ ] Waitlist welcome email says "On launch day you'll get...". Take the form down, or change the email, on 12 January so late joiners don't get pre-launch wording. (raised by: waitlist emails)
 - [ ] Waitlist emails use "Capability that's known, not assumed.", which isn't one of the brief's approved lines. Add it to the brief if it's the launch line. (raised by: waitlist emails)
 

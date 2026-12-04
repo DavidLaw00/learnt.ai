@@ -1,27 +1,66 @@
-"""Builds the three Embed waitlist templates as Postmark API payloads."""
+"""Builds the Embed waitlist emails for Postmark, plus the calendar invite.
+
+Run: python3 waitlist-emails-build.py <output-dir>
+Writes one JSON payload and one HTML preview per template, and invite.ics /
+invite-attachments.json (the Postmark Attachments array Bubble sends with the
+welcome email).
+
+Set PASSCODE once the Zoom passcode is known, rerun, then update the Postmark
+templates and the attachments value in Bubble's embed_waitlist_join workflow.
+"""
+import base64
 import json
+import sys
+from datetime import datetime, timezone
 from urllib.parse import quote, urlencode
 
 ZOOM = "https://us06web.zoom.us/j/83722716303?pwd=4v7P2nP9PINZTP2whxoRir1x4bIegt.1"
 MEETING_ID = "837 2271 6303"
-PRIVACY = "https://learnt.ai/embed-privacy"
+PASSCODE = ""  # [HUMAN: Zoom passcode] -- leave empty to omit the passcode line
+PRIVACY = "https://learnt.ai/privacy"
+# Swap for the Embed wordmark once it is hosted (set LOGO_W/LOGO_H to keep its shape)
+LOGO_W, LOGO_H = 56, 56
+LOGO = "https://s3.amazonaws.com/appforest_uf/f1783938250794x616214934747474300/Untitled%20%28300%20x%20300%20px%29%20%281%29.png"
 
-EVENT_TITLE = "Embed by Learnt.ai: join us live to get started"
-EVENT_DETAILS = (
-    "Join us live on Zoom and we'll onboard your team together.\n\n"
-    f"Join the Zoom: {ZOOM}\n"
-    f"Meeting ID: {MEETING_ID}"
+START_UTC = "20270112T143000Z"
+END_UTC = "20270112T153000Z"
+
+# ---------- Calendar event ----------
+EVENT_TITLE = "Embed by Learnt.ai: live launch onboarding"
+ZOOM_LINES = [f"Join Zoom: {ZOOM}", f"Meeting ID: {MEETING_ID}"] + ([f"Passcode: {PASSCODE}"] if PASSCODE else [])
+EVENT_DETAILS = "\n".join(
+    [
+        "Embed by Learnt.ai goes live today. Join Aidan Brooks on Zoom and we'll onboard your team together, live.",
+        "",
+        "In the session we'll:",
+        "• Add your people. It can be just you to begin with.",
+        "• Build your first content from a PDF, PowerPoint, some text or your own words.",
+        "• Review the questions. A person approves every question before anyone sees it.",
+        "• Assign it to a group and go live.",
+        "",
+        "It takes about 20 minutes to set up. After that, your people spend no more than 3 minutes a week, "
+        "and you see, live, who can actually do what.",
+        "",
+        "Bring a document you already use, such as a policy, a procedure or a training deck.",
+        "",
+        "The first 25 places are free.",
+        "",
+        *ZOOM_LINES,
+        "",
+        "Questions before then? Email hello@learnt.ai",
+    ]
 )
 
 GOOGLE = "https://calendar.google.com/calendar/render?" + urlencode(
     {
         "action": "TEMPLATE",
         "text": EVENT_TITLE,
-        "dates": "20270112T143000Z/20270112T153000Z",
+        "dates": f"{START_UTC}/{END_UTC}",
         "details": EVENT_DETAILS,
         "location": ZOOM,
     },
     quote_via=quote,
+    safe="/",
 )
 OUTLOOK = "https://outlook.office.com/calendar/0/deeplink/compose?" + urlencode(
     {
@@ -36,6 +75,59 @@ OUTLOOK = "https://outlook.office.com/calendar/0/deeplink/compose?" + urlencode(
     quote_via=quote,
 )
 
+
+def ics_escape(s):
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def ics_fold(line):
+    out, b = [], line.encode("utf-8")
+    while len(b) > 73:
+        cut = 73
+        while (b[cut] & 0xC0) == 0x80:  # don't split a UTF-8 character
+            cut -= 1
+        out.append(b[:cut].decode("utf-8"))
+        b = b[cut:]
+    out.append(b.decode("utf-8"))
+    return "\r\n ".join(out)
+
+
+ICS = "\r\n".join(
+    ics_fold(l)
+    for l in [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Learnt.ai//Embed launch//EN",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "BEGIN:VEVENT",
+        "UID:embed-launch-20270112@learnt.ai",
+        "DTSTAMP:" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+        f"DTSTART:{START_UTC}",
+        f"DTEND:{END_UTC}",
+        "SUMMARY:" + ics_escape(EVENT_TITLE),
+        "DESCRIPTION:" + ics_escape(EVENT_DETAILS),
+        "LOCATION:" + ics_escape(ZOOM),
+        "URL:" + ZOOM,
+        "BEGIN:VALARM",
+        "ACTION:DISPLAY",
+        "DESCRIPTION:" + ics_escape(EVENT_TITLE),
+        "TRIGGER:-PT15M",
+        "END:VALARM",
+        "END:VEVENT",
+        "END:VCALENDAR",
+    ]
+) + "\r\n"
+
+ATTACHMENTS = [
+    {
+        "Name": "Embed launch - 12 January.ics",
+        "Content": base64.b64encode(ICS.encode("utf-8")).decode("ascii"),
+        "ContentType": "text/calendar",
+    }
+]
+
+# ---------- HTML helpers ----------
 TEXT = "font-family:Arial,Helvetica,sans-serif;color:#173F57;font-size:16px;line-height:25px;text-align:left;"
 LINK = "color:#39A2AE;text-decoration:underline;"
 
@@ -52,6 +144,23 @@ def button(href, label, bg="#0C577A"):
         f'font-size:16px;line-height:20px;font-weight:bold;color:#FFFFFF !important;text-decoration:none;">'
         f'<span style="color:#FFFFFF;">{label}</span></a></td></tr></table>'
     )
+
+
+def logo():
+    return row(
+        f'<img src="{LOGO}" width="{LOGO_W}" height="{LOGO_H}" alt="Embed" '
+        f'style="display:block;width:{LOGO_W}px;height:{LOGO_H}px;border:0;">',
+        pad="0 0 28px 0",
+    )
+
+
+def headline(text):
+    return row(text, pad="0", extra="font-size:21px;line-height:29px;font-weight:bold;color:#0C577A;")
+
+
+def zoom_details(size="14px"):
+    lines = [f"Meeting ID {MEETING_ID}"] + ([f"Passcode {PASSCODE}"] if PASSCODE else [])
+    return "<br>".join(lines)
 
 
 def footer():
@@ -73,6 +182,7 @@ def wrap(rows):
     )
 
 
+TEXT_ZOOM = f"Meeting ID {MEETING_ID}" + (f"\nPasscode {PASSCODE}" if PASSCODE else "")
 TEXT_FOOTER = (
     "\n\n---\nYou're getting this because you joined the Embed waiting list at learnt.ai.\n"
     "Unsubscribe: {{{ pm:unsubscribe }}}\n"
@@ -82,7 +192,8 @@ TEXT_FOOTER = (
 # ---------- 1. Welcome ----------
 welcome_html = wrap(
     [
-        row("We're so excited about 12 January, and you'll be one of the first in.", pad="0"),
+        logo(),
+        headline("We're so excited about 12 January, and you'll be one of the first in."),
         row(
             "On launch day you'll get free access to Embed and a live link to onboard your team. "
             "You'll be up and running in about 20 minutes, building capability from the training you already have. "
@@ -94,6 +205,8 @@ welcome_html = wrap(
             '<div style="font-size:13px;line-height:18px;font-weight:bold;letter-spacing:1px;color:#0C577A;">JOIN US LIVE TO GET STARTED</div>'
             '<div style="padding-top:10px;font-size:20px;line-height:26px;font-weight:bold;color:#0C577A;">Tuesday 12 January 2027</div>'
             '<div style="padding-top:4px;font-size:16px;line-height:24px;">2:30pm GMT, on Zoom</div>'
+            f'<div style="padding-top:10px;font-size:14px;line-height:21px;color:#5D7483;">'
+            f'<a href="{ZOOM}" target="_blank" style="{LINK}">Zoom link</a><br>{zoom_details()}</div>'
             "</td></tr></table>",
             pad="28px 0 0 0",
         ),
@@ -101,10 +214,12 @@ welcome_html = wrap(
         row(
             '<div style="font-size:14px;line-height:21px;color:#5D7483;padding-bottom:10px;">Add it to your calendar:</div>'
             + button(GOOGLE, "Add to Google Calendar")
-            + button(OUTLOOK, "Add to Outlook"),
+            + button(OUTLOOK, "Add to Outlook")
+            + '<div style="font-size:14px;line-height:21px;color:#5D7483;padding-top:4px;">'
+            "Using Apple Calendar or something else? Open the invite attached to this email.</div>",
             pad="20px 0 0 0",
         ),
-        row("Looking forward to working with you then,", pad="20px 0 0 0"),
+        row("Looking forward to working with you then,", pad="24px 0 0 0"),
         row("<strong>Aidan Brooks</strong><br>Co-founder, Embed by Learnt.ai", pad="8px 0 0 0"),
         footer(),
     ]
@@ -116,10 +231,12 @@ welcome_text = (
     "The first 25 places are free.\n\n"
     "JOIN US LIVE TO GET STARTED\n"
     "Tuesday 12 January 2027\n"
-    "2:30pm GMT, on Zoom\n\n"
+    "2:30pm GMT, on Zoom\n"
+    f"Zoom link: {ZOOM}\n{TEXT_ZOOM}\n\n"
     "Capability that's known, not assumed.\n\n"
     f"Add to Google Calendar: {GOOGLE}\n\n"
     f"Add to Outlook: {OUTLOOK}\n\n"
+    "Using Apple Calendar or something else? Open the invite attached to this email.\n\n"
     "Looking forward to working with you then,\n"
     "Aidan Brooks\n"
     "Co-founder, Embed by Learnt.ai" + TEXT_FOOTER
@@ -130,7 +247,8 @@ welcome_text = (
 def reminder(opening, middle, signoff):
     html = wrap(
         [
-            row(f"<strong>{opening}</strong>", pad="0", extra="font-size:18px;line-height:26px;color:#0C577A;"),
+            logo(),
+            headline(opening),
             row(middle),
             row(button(ZOOM, "Join the Zoom"), pad="28px 0 0 0"),
             row(
@@ -140,16 +258,11 @@ def reminder(opening, middle, signoff):
             ),
             row(signoff, pad="24px 0 0 0"),
             row("Aidan", pad="8px 0 0 0"),
-            row(f"Meeting ID {MEETING_ID}", pad="20px 0 0 0", extra="font-size:14px;line-height:21px;color:#5D7483;"),
+            row(zoom_details(), pad="20px 0 0 0", extra="font-size:14px;line-height:21px;color:#5D7483;"),
             footer(),
         ]
     )
-    text = (
-        f"{opening}\n\n{middle}\n\n"
-        f"Join the Zoom: {ZOOM}\n\n"
-        f"{signoff}\nAidan\n\n"
-        f"Meeting ID {MEETING_ID}" + TEXT_FOOTER
-    )
+    text = f"{opening}\n\n{middle}\n\nJoin the Zoom: {ZOOM}\n\n{signoff}\nAidan\n\n{TEXT_ZOOM}" + TEXT_FOOTER
     return html, text
 
 
@@ -165,32 +278,15 @@ hour_html, hour_text = reminder(
 )
 
 templates = [
-    {
-        "Name": "Embed_Waitlist_Welcome",
-        "Alias": "embed-waitlist-welcome",
-        "Subject": "You're in: join us live on 12 January",
-        "HtmlBody": welcome_html,
-        "TextBody": welcome_text,
-    },
-    {
-        "Name": "Embed_Waitlist_Reminder_Day_Before",
-        "Alias": "embed-waitlist-reminder-day-before",
-        "Subject": "Tomorrow at 2:30pm: Embed goes live",
-        "HtmlBody": day_html,
-        "TextBody": day_text,
-    },
-    {
-        "Name": "Embed_Waitlist_Reminder_Hour_Before",
-        "Alias": "embed-waitlist-reminder-hour-before",
-        "Subject": "Today's the day: we start at 2:30pm",
-        "HtmlBody": hour_html,
-        "TextBody": hour_text,
-    },
+    {"Name": "Embed_Waitlist_Welcome", "Alias": "embed-waitlist-welcome",
+     "Subject": "You're in: join us live on 12 January", "HtmlBody": welcome_html, "TextBody": welcome_text},
+    {"Name": "Embed_Waitlist_Reminder_Day_Before", "Alias": "embed-waitlist-reminder-day-before",
+     "Subject": "Tomorrow at 2:30pm: Embed goes live", "HtmlBody": day_html, "TextBody": day_text},
+    {"Name": "Embed_Waitlist_Reminder_Hour_Before", "Alias": "embed-waitlist-reminder-hour-before",
+     "Subject": "Today's the day: we start at 2:30pm", "HtmlBody": hour_html, "TextBody": hour_text},
 ]
 
 if __name__ == "__main__":
-    import sys
-
     out = sys.argv[1]
     for t in templates:
         t["TemplateType"] = "Standard"
@@ -199,5 +295,9 @@ if __name__ == "__main__":
             json.dump(t, f)
         with open(f"{out}/{t['Alias']}.html", "w") as f:
             f.write(t["HtmlBody"])
-    print("google:", GOOGLE)
-    print("outlook:", OUTLOOK)
+    with open(f"{out}/invite.ics", "w", newline="") as f:
+        f.write(ICS)
+    with open(f"{out}/invite-attachments.json", "w") as f:
+        json.dump(ATTACHMENTS, f, separators=(",", ":"))
+    print("google url length", len(GOOGLE), "outlook url length", len(OUTLOOK))
+    print("attachments json length", len(json.dumps(ATTACHMENTS, separators=(",", ":"))))

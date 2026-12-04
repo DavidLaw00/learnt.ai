@@ -13,7 +13,7 @@ The launch date and the live session came from Dave in chat on 4 Dec 2026. They 
 
 Where Dave's draft differed from the brief, the brief's wording is used, as he agreed: "about 20 minutes" (not "within 30" or "under 30"), and "The first 25 places are free" (from the brief's Pricing section).
 
-Postmark templates use the `learnt.ai_embed` layout. `waitlist-emails-build.py` builds the HTML and text bodies and the calendar links. Change the copy there, then update the templates in Postmark.
+Postmark templates use the `learnt.ai_embed` layout, with the Embed logo at the top and the first line in larger bold. The welcome email carries an .ics calendar invite (for Apple Calendar and others) as an attachment. `waitlist-emails-build.py` builds the HTML and text bodies and the calendar links. Change the copy there, then update the templates in Postmark.
 
 | # | Postmark alias | Sent | Subject |
 |---|---|---|---|
@@ -65,9 +65,20 @@ Aidan
 
 Meeting ID 837 2271 6303
 
+## How it's wired (Bubble branch `waitlist-emails`)
+
+- The page workflow on "Join the waitlist" schedules the backend workflow `embed_waitlist_join` with the email, then closes the popup.
+- `embed_waitlist_join` (runs with privacy rules ignored) stops if that email is already on the waiting list, so repeat sign-ups get nothing. Otherwise it saves the record (email in lower case) and schedules `embed_waitlist_send_email` three times: now, 11 Jan 14:30 GMT and 12 Jan 13:30 GMT. Reminders are skipped if their time has passed.
+- `embed_waitlist_send_email` calls the API Connector call "Postmark - Embed Waitlist" with the template alias and, for the welcome, the calendar attachment.
+
+## Calendar invite text
+
+Built in `waitlist-emails-build.py` from the brief's "Getting started" steps, set-up time, time per person, human review and free places. Used in the Google and Outlook links and the attached .ics.
+
 ## Notes
 
 - The Zoom link has HubSpot's per-contact tracking codes removed.
 - The Outlook button opens Outlook on the web for work and school accounts (outlook.office.com).
-- Every email has a Postmark unsubscribe link and a link to https://learnt.ai/embed-privacy.
-- The meeting ID is shown as given. The passcode is only inside the link, so anyone typing the ID by hand will be asked for it.
+- Every email has a Postmark unsubscribe link and a link to https://learnt.ai/privacy.
+- [HUMAN: Zoom passcode] Set PASSCODE in the build script, rerun it, update the three Postmark templates and paste the new invite-attachments.json into the welcome schedule in `embed_waitlist_join`.
+- [HUMAN: logo file URL] The header uses the Embed icon already hosted in Bubble. To use the full Embed wordmark, upload it in Bubble (Data, File manager), then set LOGO and LOGO_W/LOGO_H in the build script and update the templates.
