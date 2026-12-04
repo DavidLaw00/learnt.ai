@@ -35,10 +35,11 @@ How it behaves:
 One real submission was sent from the Bubble editor on 4 Dec 2026, to an address Dave chose:
 - HubSpot created the contact with **Record source: Form**, **Lifecycle stage: Lead** and the conversion "Introducing Embed: waiting list: Embed waiting list".
 - A second submission added a second conversion to the same contact. It didn't make a duplicate.
+- The first two submissions didn't save `lawful_basis`, because it wasn't on the form. After Dave added it as a hidden field, a third submission saved Consent.
 
 ## Still to do
 
-- [ ] **Dave: add a hidden "Lawful basis" field to the form.** HubSpot ignored `lawful_basis` in the test, because it only saves fields that are on the form. In the form editor, add the contact property **Lawful basis** as a hidden field, then save and publish. Dave chose Consent for waiting-list sign-ups (4 Dec 2026). The Bubble call already sends it.
+- [x] **Hidden "Lawful basis" field added to the form** (Dave, 4 Dec 2026), with Consent as its default. A third test submission saved Lawful basis = Consent.
 - [ ] **Dave: delete the test contact** in HubSpot, unless you want to keep it for the branch preview test. The HubSpot tools connected to Claude can't delete records.
 - [ ] **Dave: test on the branch preview.** Sign up on the preview with a new address and check it appears in HubSpot once. Sign up again with the same address and check nothing new arrives in HubSpot or Postmark.
 - [ ] **Re-initialise when convenient.** Bubble marks the call "should reinitialise" because the test value was reset to hello@learnt.ai. It still works as built; re-initialising sends one more submission.
