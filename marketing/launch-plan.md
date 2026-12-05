@@ -2,8 +2,8 @@ Purpose: The launch plan for Embed by Learnt.ai: goal, funnel, message house, st
 Audience: internal (the team and Dave)
 Channel / placement: internal plan
 Brief sections used: all, especially Vision, Our story, Hopes and fears, Embed at a glance, Pricing, Proof, Audience, Use cases, Messaging, Calls to action, Guardrails, Open questions
-Research used: none yet. `marketing/research/` was empty on 5 Dec 2026; research-dependent points are marked `[VERIFY: pending research]`
-Experiment: none (sets the frame for growth-lead's registry)
+Research used: `marketing/research/launch-sites.md`, `ad-platforms.md`, `publications.md` (all checked 2026-12-05); `communities.md` and `keywords.md` arrived late and are for the channel owners to use in detail. `calendar.md` not yet written: points that depend on it are marked `[VERIFY: pending research]`
+Experiment: none (sets the frame for growth-lead's registry, `marketing/growth/experiments.md`, EXP-R1-20 to EXP-R1-28)
 Launch timing: both
 Status: draft (for Dave's decisions; brand-reviewer to check the message house wording)
 
@@ -22,7 +22,7 @@ Owner: `launch-strategist`. Last updated: Saturday 5 December 2026.
 | Founder profiles: `ready for human`, not yet in `approvals.md` | Media list, ad plan, Product Hunt plan, community plan: wait for research files | 1. Press spokesperson and quote sign-off (blocks release and pitches, due out by Wed 16 Dec) |
 | HubSpot properties and Bubble-to-Zapier specs (stand as written) | Press kit and Product Hunt gallery: no logo, screenshots or headshots | 2. May the **embargoed** press release and pitches name 12 January? (blocks every pitch) |
 | This plan and the message house (draft) | Social posts: no official handles | 3. What the £10,000 covers, and which budget scenario (blocks paid plan and PR tool choice) |
-| | Any tracking by source: analytics tool and sign-up events unknown | 4. Brand files, product screenshots and founder headshots (blocks press kit, gallery, ads) |
+| Growth taxonomy, funnel and R1 registry (draft, 5 Dec); `launch-sites.md` (5 Dec, several `[VERIFY]`) | Any tracking by source: analytics tool and sign-up events unknown; TidyCal UTM pass-through untested | 4. Brand files, product screenshots and founder headshots (blocks press kit, gallery, ads) |
 | | | 5. Proposed target focus (blocks ad targeting and press tiering) |
 | | | 6. Dave's availability for daily review over 19 Dec to 4 Jan, and who builds the site and ads 4 to 8 Jan |
 
@@ -55,10 +55,10 @@ These are planning ranges, not benchmarks. Recalibrate on Wed 9 Dec once `ad-pla
 |---|---|---|---|
 | Qualified demos booked from marketing channels | 7 Dec to 11 Jan | 5 to 15 | No public announcement before L; only founder posts, the site and press briefings feed demos. Christmas removes two weeks. |
 | Qualified demos booked | 12 to 26 Jan | 15 to 40 | Demo becomes the second action after launch, for bigger buyers. |
-| Visits to Embed pages | 12 to 26 Jan | 3,000 to 8,000 | Standard budget's paid share over 14 days plus press, Product Hunt and founder posts. Cost per click `[VERIFY: pending research, ad-platforms.md]`. |
-| Sign-ups | 12 to 26 Jan | 60 to 200 | Assumes 2 to 3% of visits sign up; a placeholder until research or Round data replace it. Self-serve and 25 free lower the barrier. |
+| Visits to Embed pages | 12 to 26 Jan | 2,000 to 6,000 | Paid media in the standard scenario buys roughly 1,200 to 1,700 clicks at published cost-per-click medians (section 8, `[VERIFY]`); the rest from press, Product Hunt, founder posts and search. |
+| Sign-ups | 12 to 26 Jan | 40 to 150 | Assumes 2 to 3% of visits sign up; a placeholder until Round data replace it (no benchmark for this category, `ad-platforms.md`). Self-serve and 25 free lower the barrier. |
 | Share of sign-ups from primary audiences | 12 to 26 Jan | At least 50% | Ads and press target CEOs and heads of L&D; Product Hunt and communities bring a wider crowd. |
-| Teams that go live | 12 to 26 Jan | 20 to 70 (about a third of sign-ups) | Assumption: set-up is about 20 minutes, but uploading content and adding people takes a decision. |
+| Teams that go live | 12 to 26 Jan | 15 to 50 (about a third of sign-ups) | Assumption: set-up is about 20 minutes, but uploading content and adding people takes a decision. |
 | Paid places | Measure from 12 Feb | `[HUMAN: confirm target]`; none expected by 26 Jan | First 25 places are free, so paid places come when teams grow past 25. |
 
 ### Channel signals (all `[HUMAN: confirm target]`)
@@ -67,8 +67,8 @@ These are planning ranges, not benchmarks. Recalibrate on Wed 9 Dec once `ad-pla
 |---|---|---|
 | Press pieces (UK and US, any tier) | 3 to 8 by 26 Jan | A new brand with no customer proof, pitching just before Christmas. Trade press is the likeliest. Lead times `[VERIFY: pending research, publications.md]`. |
 | Product Hunt | Main measure: sign-ups carrying the Product Hunt UTM. Ranking is a signal only (a top-10 day finish as a stretch). | How Product Hunt shows ranks `[VERIFY: pending research, launch-sites.md]`. |
-| Ad cost per sign-up | Ceiling to test against: £60 to £200 | About £6,250 paid media in the standard scenario, if paid brings half of 60 to 200 sign-ups. A team of 100 on annual payment is £3,600 a year (brief, Pricing), so judge on cost per team that goes live, not per click. |
-| Ad cost per qualified demo | `[HUMAN: confirm target]` after first week | No benchmark until `ad-platforms.md`. |
+| Ad cost per sign-up | Ceiling to test against: £100 to £200 | About £6,250 paid media in the standard scenario buying 1,200 to 1,700 clicks; at 2 to 3% sign-up, that is roughly 25 to 50 paid sign-ups. A team of 100 on annual payment is £3,600 a year (brief, Pricing), so judge on cost per team that goes live, not per click. |
+| Ad cost per qualified demo | `[HUMAN: confirm target]` after first week | `ad-platforms.md` has no benchmark for this category. |
 | Founder posts | Profile visits and demo or sign-up clicks via founder UTMs | Tags already in `marketing/social/founder-profiles.md`; growth-lead folds them into the taxonomy. |
 
 ---
@@ -184,6 +184,8 @@ Organisation size and sectors are an open question in the brief. This focus is f
 | Second wave | Sales and product teams, cyber security awareness | Use-case pages exist; test as a separate audience in round 2. |
 | Geography | UK first in spend (about 70/30 UK/US), US for press and Product Hunt | Prices show only in pounds and US spelling is unresolved; US paid conversion may suffer until the brief settles it. |
 
+**Audience-size check.** LinkedIn guidance asks for audiences of 50,000+ for Sponsored Content (`ad-platforms.md`, `[VERIFY: current minimum in Campaign Manager]`). Sector plus size plus job title, split by market and by CEO vs L&D, may fall below that. `paid-media-manager` checks sizes in Campaign Manager with `[HUMAN: account owner]` and widens to "regulated or safety-critical" as one audience if needed.
+
 ---
 
 ## 6. Channel plan
@@ -210,16 +212,30 @@ Never a channel: the AI Community of Practice. No competitor brand bidding unles
 
 ### Experiments (with `growth-lead`)
 
-Each channel runs as tracked experiments, one variable at a time. Candidates for growth-lead's registry (growth-lead sets IDs and codes):
+Each channel runs as tracked experiments, one variable at a time. Round 1 runs Mon 7 Dec 2026 to Fri 22 Jan 2027, excluding the break; Round 2 starts Mon 25 Jan (growth-lead's proposal in `marketing/growth/taxonomy.md`, `[HUMAN: confirm windows]`). No experiment spans the 12 January switch, because the call to action changes. IDs `EXP-R1-01` to `-19` are reserved for Dave's outreach.
 
-| Candidate | Variable | Channel | Primary metric |
+| ID (growth-lead's registry) | Test | Channel | Owner |
 |---|---|---|---|
-| Message angle by audience: skills fade vs completion isn't capability vs the AI hope | Message | LinkedIn ads | Cost per sign-up |
-| CEO vs head of L&D targeting, same ad | Audience | LinkedIn ads | Primary-audience sign-up share |
-| Use-case landing page vs home page | Landing page | Google ads | Visit-to-sign-up rate |
-| Story-led vs problem-led founder posts | Message | Organic LinkedIn | Demo or sign-up clicks per 1,000 impressions |
-| Pitch angle 1 vs angle 3 to trade press | Message | Press | Reply rate (aggregate) |
-| Optional pre-launch demo ad, 5 to 11 Jan | Offer (DEMO) | LinkedIn ads | Cost per qualified demo `[HUMAN: decide]` |
+| EXP-R1-20 | Launch-page headline | Web | `copywriter`, `seo-conversion-specialist` |
+| EXP-R1-21 | LinkedIn ad angle, heads of L&D | LinkedIn ads | `paid-media-manager`, `creative-director` |
+| EXP-R1-22 | LinkedIn ad audience, CEO vs L&D | LinkedIn ads | `paid-media-manager` |
+| EXP-R1-23 | Google ad angle, compliance | Google ads | `paid-media-manager` |
+| EXP-R1-24 | Founder post angle, pre-launch | Organic LinkedIn | `social-media-manager` |
+| EXP-R1-25 | Press pitch angle | Press | `pr-manager` |
+| EXP-R1-26 | Product Hunt tagline | Product Hunt | `community-launch-manager` |
+| EXP-R1-27 | LinkedIn ad offer | LinkedIn ads | `paid-media-manager` |
+| EXP-R1-28 | LinkedIn ad market, UK vs US | LinkedIn ads | `paid-media-manager` |
+
+**Message-angle codes mapped to this plan** (growth-lead's codes were provisional until this message house existed):
+
+| Code | Message house layer | Story angle |
+|---|---|---|
+| `FEAR-AI` | Roof and audience pillars: fear answered with hope | 1 |
+| `STORY` | Foundation: credibility | 2 |
+| `COMPL` | Completion isn't capability (L&D and Risk pillars) | 3 |
+| `FADE` | Knowing fades (proof: Tatel & Ackerman) | 4 |
+| `EASE` | 20 minutes, 3 minutes a week, first 25 users free | 5 |
+| `PROOF` | Proof points: the science | supports 3 and 4 |
 
 ---
 
@@ -239,20 +255,23 @@ L = Tuesday 12 January 2027. Dead zone roughly Sat 19 Dec to Mon 4 Jan: no outbo
 | 15 Dec | Tue | Press kit reviewed. Post-launch page versions drafted. | **Dave approves pitches and press kit** | Spokesperson and quotes decided |
 | 16 Dec | Wed | Launch email draft. Founder posts calendar draft. | **Embargoed pitches sent** by `[HUMAN: sender]`, embargo to 12 Jan | Pages live (journalists check the site), press kit hosted `[HUMAN: where]` |
 | 17 Dec | Thu | Ad plan and copy; Product Hunt listing and runbook; community map; `creative-director` second short run: ad creative specs | Briefings with interested journalists `[HUMAN: spokesperson]` | |
-| 18 Dec | Fri | All reviews closed. Launch-readiness list. Phase 4 summary here. | **Dave approves post-launch pages, blog, ads, PH listing, social calendar** (or by 5 Jan) | Last working day before break |
+| 18 Dec | Fri | All reviews closed. Launch-readiness list. Phase 4 summary here. | **Dave approves post-launch pages, blog, ads, PH listing, social calendar** (or by 5 Jan). PH listing may be scheduled now if the window allows (research suggests about 30 days ahead, so from about 13 Dec `[VERIFY: launch-sites.md]`) `[HUMAN: maker account]` | Last working day before break |
 | 19 Dec to 3 Jan | Break | Nothing | Only replies Dave chooses to answer. Designer works on assets if agreed `[HUMAN]` | |
 | 4 Jan | Mon | Restart: `pr-manager` follow-up drafts; `growth-lead` round plan; final fixes | Site: build post-launch versions (hidden). Ads: build in accounts. | Approved drafts from 18 Dec |
 | 5 Jan | Tue | Press follow-ups ready | Follow-ups sent `[HUMAN]`; optional pre-launch demo ads start `[HUMAN: decide]` | |
 | 6 to 7 Jan | Wed to Thu | Final assets checked; launch-day runbook rehearsed | Ads submitted for platform review `[VERIFY: review times]`; Product Hunt listing prepared or scheduled `[VERIFY: PH rules]` | Gallery and screenshots |
 | 8 Jan | Fri | Launch-day rota and reply guides final | Dave approves anything left; switch-over checklist owners named | |
 | 11 Jan | Mon | Last checks: links, UTMs, embargo time | Embargo reminder to journalists `[HUMAN]` | |
-| **12 Jan (L)** | **Tue** | Team on call for reply drafts | Site switches to "Get started free"; embargo lifts; Product Hunt goes live (00:01 Pacific `[VERIFY]`, about 08:01 UK); founder and company posts; ads live; launch email sent; founder profiles switch | Embargo lift time `[HUMAN: confirm]`; PH day `[HUMAN: confirm]` |
+| **12 Jan (L)** | **Tue** | Team on call for reply drafts | **Before 08:00 UK:** site switches to "Get started free" and sign-up is open (Product Hunt features only products that are currently available `[VERIFY: launch-sites.md]`). **08:01 UK** (12:01 am PST, 03:01 EST): Product Hunt goes live `[VERIFY: launch-sites.md]`. Then: embargo lifts, founder and company posts, ads live, launch email sent, founder profiles switch | Embargo lift time `[HUMAN: confirm]`; PH day `[HUMAN: confirm]` |
 | 13 to 15 Jan | Wed to Fri | Daily numbers; community value posts begin; first ad pacing check | Replies on PH, communities, social `[HUMAN: rota]` | |
 | 18 Jan | Mon | Mid-round check (L+6) | US holiday `[VERIFY: pending research, calendar.md]` | |
 | 19 to 22 Jan | Tue to Fri | Second content push: bylines, use-case posts | | |
-| 25 to 26 Jan | Mon to Tue | **Round review** (`growth-lead` leads): results by experiment ID, decisions, next round | Export aggregate numbers by experiment ID `[HUMAN]` | Tracking live from L |
+| 22 Jan | Fri | Round 1 closes (growth-lead's proposed window) | Export aggregate numbers by experiment ID `[HUMAN]` | Tracking live from L |
+| 25 to 26 Jan | Mon to Tue | **Round 1 review** (`growth-lead` leads): results by experiment ID, decisions, learnings; Round 2 starts Mon 25 Jan; reserve budget release decided | Dave approves Round 2 plan | Aggregates in `marketing/growth/data/` |
 
-**Lining up on L.** Embargo lift, Product Hunt start, site switch, founder posts and ads all key off one time. Proposal: 08:00 UK on 12 Jan, if Product Hunt's day starts at 00:01 Pacific `[VERIFY]`. Alternative: 00:01 UK embargo for UK morning editions, with PH following. `[HUMAN: confirm]`.
+**Lining up on L.** Embargo lift, Product Hunt start, site switch, founder posts and ads all key off one time. Proposal: embargo lifts at 08:00 UK on 12 Jan, with the site switched before then and Product Hunt live at 08:01 UK (12:01 am PST) `[VERIFY: launch-sites.md]`. Alternative: 00:01 UK embargo for UK morning editions, which means the site must switch overnight. `[HUMAN: confirm]`.
+
+**Product Hunt on Tuesday.** Research found Tuesday to Thursday bring the most traffic and the most competition; a 2026 community analysis gives about 30 launches on an average Tuesday (`launch-sites.md`, checked 2026-12-05). Product Hunt's audience is mainly makers and early adopters, not CEOs or heads of L&D, so treat it as credibility and backlinks, not the main demo or sign-up source. Recommendation: keep 12 January for one combined moment unless Dave prefers Wed 13 January so founders can cover replies for a full Pacific day `[HUMAN: decide]`.
 
 ---
 
@@ -287,8 +306,8 @@ Priority A must be approved or sent before the break (by Fri 18 Dec). Status val
 | # | Pri | Deliverable | Owner | Audience | Channel | Timing | Draft due | Dave approves by | Depends on | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | A | Launch plan and message house | `launch-strategist` | Internal | n/a | both | 5 Dec | 7 Dec | Brief | draft |
-| 2 | A | Research: `publications.md`, `calendar.md` first, then `ad-platforms.md`, `keywords.md`, `launch-sites.md`, `communities.md` | `market-researcher` | Internal | n/a | n/a | 7 Dec (first two), 9 Dec (rest) | n/a | none | in progress |
-| 3 | A | Taxonomy, funnel, experiment backlog | `growth-lead` | Internal | All | both | 7 Dec | 8 Dec | #1 | not started |
+| 2 | A | Research: `publications.md`, `calendar.md` first, then `ad-platforms.md`, `keywords.md`, `communities.md` (`launch-sites.md` done 5 Dec, with `[VERIFY]` gaps) | `market-researcher` | Internal | n/a | n/a | 7 Dec (first two), 9 Dec (rest) | n/a | none | in progress |
+| 3 | A | Taxonomy, funnel, experiment backlog (`marketing/growth/`) | `growth-lead` | Internal | All | both | 5 Dec | 8 Dec | #1 | draft (written 5 Dec; see #25) |
 | 4 | A | Tracking and UTM plan; keyword map | `seo-conversion-specialist` | Internal | Web, all | both | 8 Dec; map 9 Dec | 9 Dec | #3, `keywords.md`, analytics `[HUMAN]` | not started |
 | 5 | A | Press strategy and embargo plan | `pr-manager` | CEO, L&D, Risk | Press | both | 7 Dec | 8 Dec | #1, `calendar.md` | not started |
 | 6 | A | Press release (embargoed to L) with draft quotes for approval | `pr-manager` | CEO, L&D, Risk | Press | post-launch (sent pre-launch under embargo) | 8 Dec | 11 Dec | #5; spokesperson, embargoed date `[HUMAN]` | not started |
@@ -309,7 +328,8 @@ Priority A must be approved or sent before the break (by Fri 18 Dec). Status val
 | 21 | B | Bylined articles (two) | `content-marketer` | L&D, Risk | Press | post-launch | 18 Dec | 8 Jan | #8 byline guidelines | not started |
 | 22 | B | Press follow-ups | `pr-manager` | Journalists | Press | pre-launch | 4 Jan | 5 Jan | #9 | not started |
 | 23 | B | Launch-day rota and switch-over checklist | `launch-strategist` | Internal | All | post-launch | 8 Jan | 8 Jan | All above | not started |
-| 24 | C | Round review and next round plan | `growth-lead` | Internal | All | post-launch | 26 Jan | 26 Jan | Aggregates `[HUMAN]` | not started |
+| 24 | C | Round 1 review and Round 2 plan | `growth-lead` | Internal | All | post-launch | 26 Jan | 26 Jan | Aggregates `[HUMAN]` | not started |
+| 25 | A | Taxonomy, funnel and R1 registry updated to this message house (angle codes mapped in section 6) | `growth-lead` | Internal | All | both | 7 Dec | 8 Dec | #1 | draft (exists) |
 
 **Not activated:** `outbound-sdr` (outbound is Dave's). `automation-architect`: the existing specs stand; only a bounded task if the tracking plan (#4) finds a gap, for example the "teams that go live" event.
 

@@ -6,6 +6,97 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 
 **Questions about Embed itself** (VAT, monthly free places, integrations and how nudges are delivered, customer proof, target size and sectors, walkthrough film, social handles, closing the tool library, the EU patent, US prices and spelling) are tracked in the brief's own **Open questions** section in `docs/embed-brief.md`. Answer them there, so every teammate picks them up. This file holds launch decisions only.
 
+Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `marketing/launch-plan.md`. Teammates: add new entries under the right heading.
+
+## Blocking now (in order of how much work each unblocks)
+
+- [ ] Who is the press spokesperson: David Law, Aidan Brooks or both? Needed by Tue 8 Dec for the press release. (raised by: set-up)
+- [ ] May the **embargoed** press release and pitches (private, to journalists only) name Tuesday 12 January? Public copy stays silent on dates until you say. Needed by Tue 8 Dec. (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Will David and Aidan approve press quotes drafted from the brief's approved lines? Needed by Fri 11 Dec. (raised by: set-up)
+- [ ] Who sends the embargoed pitches by Wed 16 Dec, from which address, and who handles replies and briefings before the break? (raised by: launch-strategist, launch-plan.md)
+- [ ] Can you supply logo files, brand colours and fonts, real product screenshots and founder headshots by Wed 9 Dec? They block the press kit, Product Hunt gallery and ads. (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Who puts approved pages live on the website, and can the pre-launch pages be live by Mon 14 Dec, before pitches go? (raised by: launch-strategist, launch-plan.md)
+- [ ] CLAUDE.md says the £10,000 covers paid media plus PR tools or agency. Does it also cover creative production, launch-site fees and tool subscriptions (HubSpot, Zapier, Bubble, Buffer, Waalaxy)? Needed by Mon 14 Dec. (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Which budget scenario: lean (£5,000 committed, £5,000 held), standard (£8,250 committed, £1,750 held; recommended) or aggressive (all £10,000 by 22 Jan)? See launch-plan.md section 8. Needed by Mon 14 Dec. (raised by: launch-strategist, launch-plan.md)
+- [ ] Do you approve the founders' LinkedIn profiles (marketing/social/founder-profiles.md, `ready for human`), and when will they go live? Before they do, swap in the tracking tags from marketing/growth/taxonomy.md for the proposed `founder-dl` / `founder-ab`. (raised by: set-up; growth-lead, marketing/growth/taxonomy.md)
+- [ ] Will you review and approve over the break (19 Dec to 4 Jan), or must everything for launch be approved by Fri 18 Dec? (raised by: launch-strategist, launch-plan.md)
+- [ ] Product Hunt's featuring guidelines reportedly feature only products that are "currently available". Will sign-up at https://learnt.ai/signup be open from 00:01 PT (08:01 GMT) on Tue 12 Jan? If not, the launch may not be featured. [VERIFY on help.producthunt.com] (raised by: market-researcher, marketing/research/launch-sites.md)
+- [ ] Research could not read producthunt.com, help.producthunt.com, news.ycombinator.com, linkedin.com or reddit.com directly (blocked by the session's network settings). Rules and specs from those sites are marked [VERIFY]. Allow these domains, or have a human check the marked items, before anything is drafted against them. (raised by: market-researcher, marketing/research/)
+
+## Budget
+
+- [ ] Should any of the £10,000 be kept back for Round 2 (from Mon 25 Jan)? The lean and standard scenarios hold a reserve. (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Run a small pre-launch "Book a demo" LinkedIn test from Tue 5 to Mon 11 Jan (up to 10% of the LinkedIn line), or keep all ads for launch day? (raised by: launch-strategist, launch-plan.md)
+- [ ] Accept a UK/US ad spend split of about 70/30 while US prices and spelling are open in the brief? (raised by: launch-strategist, launch-plan.md)
+- [ ] Should the ads bid on or target competitor brand names? The default is no. (raised by: set-up)
+
+## Dates and timing
+
+- [ ] Product Hunt on Tue 12 January with everything else (recommended), or Wed 13 January? Research: Tuesday is busy and competitive (marketing/research/launch-sites.md). (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] What time does the embargo lift on 12 January: 08:00 UK to match Product Hunt going live at 08:01 UK (proposed), or 00:01 UK? (raised by: launch-strategist, launch-plan.md)
+- [ ] When can the launch date be mentioned in public? Until then, public copy says nothing about dates. (raised by: set-up)
+- [ ] Is Mon 4 Jan a working day for the team, with press follow-ups from Tue 5 Jan? (raised by: launch-strategist, launch-plan.md)
+- [ ] Confirm the round windows: Round 1 Mon 7 Dec to Fri 22 Jan (excluding the break), then two-week rounds from Mon 25 Jan. (raised by: set-up; growth-lead, marketing/growth/taxonomy.md)
+- [ ] Dave: do your Round 1 outreach campaigns already use experiment IDs other than the reserved EXP-R1-01 to -19? If so, tell the growth lead. (raised by: growth-lead, marketing/growth/taxonomy.md)
+
+## Targets and focus
+
+- [ ] Confirm or change the proposed targets for demos, visits, sign-ups, teams going live and cost per sign-up (launch-plan.md section 1). (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Confirm the proposed target focus for ad targeting and press tiering: roughly 100 to 1,000 employees, regulated or safety-critical sectors (launch-plan.md section 5). Copy won't name it until it's in the brief. (raised by: launch-strategist, launch-plan.md)
+- [ ] Is a "qualified" demo one of the brief's four audiences, at an organisation in the target focus? (raised by: launch-strategist, launch-plan.md)
+- [ ] Add an operations-leader row to the brief's Hopes and fears, or keep that audience on "What to tell them" only? (raised by: launch-strategist, launch-plan.md)
+
+## People and quotes
+
+- [ ] Is the media contact hello@learnt.ai, or a named person? (raised by: set-up)
+- [ ] Are there facts about Learnt.ai beyond the brief (founding year, team size, funding) that press can use? If so, add them to the brief. (raised by: set-up)
+- [ ] Should one publication get an exclusive or early look under embargo? (raised by: set-up)
+- [ ] Will David and Aidan be the Product Hunt maker accounts, and should we use a hunter? (raised by: set-up)
+- [ ] Who covers replies on Product Hunt, in communities and on social on 12 January, and for which hours (Product Hunt's day runs 08:01 UK Tue to 07:59 UK Wed)? (raised by: set-up; launch-strategist, launch-plan.md)
+- [ ] Who exports the weekly numbers from each tool (HubSpot, TidyCal, analytics, Buffer, ads, Product Hunt, email), and is Monday the right day? (raised by: growth-lead, marketing/growth/funnel.md)
+
+## Assets
+
+- [ ] Where will the press kit be hosted (a page on learnt.ai or a shared folder), and who uploads it? (raised by: launch-strategist, launch-plan.md)
+- [ ] Is there a designer (in-house or freelance) for the Product Hunt gallery, ad images and press images, and can they work over the break? (raised by: launch-strategist, launch-plan.md)
+- [ ] Who records the demo video, and when can they get access? (raised by: set-up)
+
+## Accounts, access and tracking
+
+- [ ] Which ad accounts exist (LinkedIn Campaign Manager, Google Ads), and who builds and switches on campaigns? (raised by: set-up)
+- [ ] Which analytics tool is used, and can it track sign-ups and "team goes live" from https://learnt.ai/signup? (raised by: set-up)
+- [ ] Can the website or Bubble split launch-page traffic for the headline test (EXP-R1-20), and with which tool? (raised by: growth-lead, marketing/growth/experiments.md)
+- [ ] Which email marketing tool, or will HubSpot's own email do? (raised by: set-up)
+- [ ] Is there an existing email list (for example past users of the AI tools), and do you have consent to email it about the launch? (raised by: set-up)
+- [ ] Which HubSpot plan, and how many custom properties does it allow? The field list marks must-haves. (raised by: set-up)
+- [ ] HubSpot: add `LS` (other launch sites) to the First-touch channel dropdown, decide how to handle audience `ALL`, and add a Market property (UK, US, ALL)? (raised by: growth-lead, marketing/growth/taxonomy.md)
+- [ ] Which Bubble plan and which Zapier plan? Database-trigger events and Webhooks by Zapier may both need paid plans. (raised by: set-up)
+- [x] CRM: HubSpot (trial). Field list in marketing/automation/hubspot-properties.md. (Dave, 23 Nov 2026)
+- [x] Chat alerts: Microsoft Teams. (Dave, 23 Nov 2026)
+- [x] Bubble can send events to Zapier. Set-up in marketing/automation/bubble-to-zapier.md. (set-up)
+
+## Outbound (Dave's, outside this team; kept so nothing is lost)
+
+- [ ] Which priority prospects does the private phase start with? Criteria only; names stay in Waalaxy or HubSpot. (raised by: set-up)
+- [ ] Which LinkedIn accounts run Waalaxy, free or premium, and do you accept the account-restriction risk of automating LinkedIn on the founders' accounts? (raised by: set-up)
+- [ ] Have you recorded a legitimate-interests assessment for B2B outreach under UK GDPR? (raised by: set-up)
+- [ ] What can be offered at a pre-launch demo (early access, help at launch, anything else)? The website's demo pages need the same answer. (raised by: set-up)
+- [ ] How should marketing and outbound avoid contacting the same person twice (for example a HubSpot suppression rule)? (raised by: launch-strategist, launch-plan.md)
+- [x] Cold email: parked for now. LinkedIn outreach only. (Dave, 23 Nov 2026)
+
+## Facts to verify (for market-researcher; a human is needed only if research can't confirm)
+
+- [ ] Does https://app.learnt.ai/book-a-demo pass UTM tags to TidyCal, and does TidyCal keep them and send them to Zapier? Test with ?utm_campaign=exp-r0-00; the "How did you hear about us?" booking question is the fallback. Needs a human to test. (raised by: growth-lead, marketing/growth/taxonomy.md; automation, hubspot-properties.md)
+- [ ] Exact dead-zone dates, UK and US bank holidays from 19 Dec 2026 to 4 Jan 2027, and the US holiday on Mon 18 Jan 2027. (raised by: CLAUDE.md; launch-strategist)
+- [ ] Product Hunt: start time, scheduling window (about 30 days ahead?), "currently available" rule, and exact wording of the rules on asking for support; all `[VERIFY]` in launch-sites.md. (raised by: launch-strategist)
+- [ ] January lead times and embargo norms for UK and US trade and business press. (raised by: team-playbook.md; launch-strategist)
+- [ ] LinkedIn and Google ad review times in early January, and current cost ranges by audience in the UK and US. (raised by: launch-strategist)
+- [ ] LinkedIn profile limits and banner size used in founder-profiles.md. (raised by: social, founder-profiles.md)
+
+## Brief open questions that block launch work soonest (answer in the brief, not here)
+
+Priority order only: social handles (press kit, Product Hunt, social calendar); US prices and spelling (US ads and pitches); target size and sectors (copy); walkthrough film (Product Hunt, press kit); integrations and how nudges arrive (journalist and Product Hunt questions).
+
 ## Answered (24 Nov 2026)
 
 - [x] Launch date: public launch Tuesday 12 January 2027. Private demos with priority prospects start now, before Christmas. (Dave)
@@ -14,54 +105,3 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [x] Sign-off: Dave approves everything personally, through a daily review pack. (Dave; recorded in the brief)
 - [x] Founders' LinkedIn profiles: update before launch. Draft in marketing/social/founder-profiles.md. (Dave; recorded in the brief)
 - [x] "Before launch" calls-to-action note: confirmed. (Dave; recorded in the brief)
-
-## Blocking now
-
-- [ ] Is the £10,000 for paid media only, or does it also cover PR tools, an agency, and Product Hunt or other launch-site costs? Should any be kept back for January? (raised by: set-up)
-- [ ] Which priority prospects should the private phase start with? Give criteria, not names: they belong in Waalaxy or HubSpot, not here. (raised by: set-up)
-- [ ] When will the founders' profile updates go live? Outbound should start after they do, because prospects check the profile first. (raised by: set-up)
-- [ ] Should Product Hunt go on 12 January with everything else, or on a different day? Research will advise. (raised by: set-up)
-- [ ] When can the launch date be mentioned in public? Before 12 January, copy says nothing about dates. (raised by: set-up)
-
-## Pipeline, tools and tracking
-
-- [x] CRM: HubSpot (trial). Field list in marketing/automation/hubspot-properties.md. (Dave, 23 Nov 2026)
-- [ ] Which HubSpot plan, and how many custom properties does it allow? Free plans may cap them; the field list marks must-haves. (raised by: set-up)
-- [x] Chat alerts: Microsoft Teams. (Dave, 23 Nov 2026)
-- [ ] Which email marketing tool, or will HubSpot's own email do? (raised by: set-up)
-- [x] Bubble can send events to Zapier. Set-up in marketing/automation/bubble-to-zapier.md. (set-up)
-- [ ] Which Bubble plan is the app on, and which Zapier plan? Database-trigger events in Bubble and Webhooks by Zapier may both need paid plans. (raised by: set-up)
-- [ ] Which LinkedIn accounts run Waalaxy: David, Aidan or both? Are they free or premium? Automating LinkedIn breaches its User Agreement and can get accounts restricted, so do you accept that risk on the founders' accounts? (raised by: set-up)
-- [x] Cold email: parked for now. LinkedIn outreach only. (Dave, 23 Nov 2026)
-- [ ] Have you recorded a legitimate-interests assessment for B2B outreach under UK GDPR? (raised by: set-up)
-- [ ] What can be offered at a pre-launch demo: early access, help at launch, anything else? (raised by: set-up)
-- [ ] How long should each round run? The proposal is two weeks. (raised by: set-up)
-- [ ] Round windows: R1 proposed as Mon 7 Dec 2026 to Fri 22 Jan 2027 (excluding the break), then two-week rounds from Mon 25 Jan. Experiment IDs 01–19 in each round are reserved for Dave's outreach; if Round 1 outreach already uses other IDs, tell the growth lead. (raised by: growth-lead, marketing/growth/taxonomy.md)
-- [ ] Does https://app.learnt.ai/book-a-demo pass UTM tags through to TidyCal, and does TidyCal keep them and send them to Zapier? Test with ?utm_campaign=exp-r0-00. Until confirmed, the required "How did you hear about us?" booking question is the fallback. (raised by: growth-lead, marketing/growth/taxonomy.md)
-- [ ] HubSpot: add `LS` (other launch sites) to the First-touch channel dropdown, decide how to handle audience `ALL`, and consider a Market property (UK, US, ALL). (raised by: growth-lead, marketing/growth/taxonomy.md)
-- [ ] Can the website or Bubble split launch-page traffic for a headline test (EXP-R1-20)? Which tool? (raised by: growth-lead, marketing/growth/experiments.md)
-- [ ] Who exports the weekly numbers from each tool (HubSpot, TidyCal, analytics, Buffer, ads, Product Hunt, email), and is Monday the right day? (raised by: growth-lead, marketing/growth/funnel.md)
-- [ ] Founder-profile tracking links: replace the proposed `founder-dl` / `founder-ab` tags with the ones in marketing/growth/taxonomy.md before the profiles go live. (raised by: growth-lead, marketing/growth/taxonomy.md)
-
-## People and quotes
-
-- [ ] Who is the press spokesperson: David Law, Aidan Brooks or both? (raised by: set-up)
-- [ ] Will David and Aidan approve press quotes? The team will draft them from the brief's approved lines for sign-off. (raised by: set-up)
-- [ ] Is the media contact hello@learnt.ai, or a named person? (raised by: set-up)
-- [ ] Are there facts about Learnt.ai beyond the brief (founding year of Learnt.ai, team size, funding) that press can use? Add them to the brief if so. (raised by: set-up)
-
-## Assets
-
-- [ ] Brand guidelines, logo files, colours and fonts. (raised by: set-up)
-- [ ] Real product screenshots and access to record a demo video. (raised by: set-up)
-
-## Accounts, access and decisions
-
-- [ ] Which ad accounts exist (LinkedIn Campaign Manager, Google Ads), and who sets up campaigns? (raised by: set-up)
-- [ ] Which analytics tool is used, and which sign-up and activation events can it track on https://learnt.ai/signup? (raised by: set-up)
-- [ ] Will David and Aidan be the Product Hunt maker accounts? Should we use a hunter? (raised by: set-up)
-- [ ] Is there an existing email list, for example past users of the AI tools, and do you have consent to email it about the launch? (raised by: set-up)
-- [ ] Should the ads bid on or target competitor brand names? The default is no. (raised by: set-up)
-- [ ] Should one publication get an exclusive or embargoed early look? (raised by: set-up)
-- [ ] Who covers replies on Product Hunt, in communities and on social on launch day? (raised by: set-up)
-- [ ] What are the KPI targets for sign-ups, teams going live and cost per sign-up? (raised by: set-up)
