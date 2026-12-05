@@ -279,12 +279,12 @@ L = Tuesday 12 January 2027. Dead zone roughly Sat 19 Dec to Mon 4 Jan: no outbo
 
 CLAUDE.md: the £10,000 covers paid media plus any PR tools or agency. **Still undecided:** whether it also covers creative production (designer, video), launch-site fees, tool subscriptions (HubSpot, Zapier, Bubble, Buffer, Waalaxy), and how much to hold back after 26 Jan. `[HUMAN: budget]`.
 
-No cost benchmarks yet. What each pound buys in clicks or impressions comes from `ad-platforms.md` `[VERIFY: pending research]`. Below, "what it buys" is in time and scope.
+**Benchmarks (planning only, never for copy; all from `ad-platforms.md`, checked 2026-12-05, `[VERIFY]`):** LinkedIn median cost per click about $9.16 in the UK and $8.99 in the US (ZenABM, Feb 2026, via a third party); minimum $10 a day per campaign. Google UK B2B/SaaS about £2.64 per click (Q1 2026); UK education and training £1 to £4 per click; US corporate training about $9.89 per click. No benchmark covers this exact category, and no keyword volumes were available, so treat these as ranges to test. Click estimates below assume about £7 to £10 per LinkedIn click `[VERIFY: GBP equivalent of the published dollar medians]`.
 
 | Line | Lean | Standard (recommended) | Aggressive | What it buys |
 |---|---|---|---|---|
-| LinkedIn ads (UK about 70%, US about 30%) | £2,000 (20%) | £3,500 (35%) | £4,500 (45%) | Standard: about £250 a day for 14 days from L, split across 3 to 4 ad sets by audience and pillar |
-| Google search ads | £1,500 (15%) | £2,000 (20%) | £2,500 (25%) | Standard: about £140 a day for 14 days on problem and use-case keywords |
+| LinkedIn ads (UK about 70%, US about 30%) | £2,000 (20%) | £3,500 (35%) | £4,500 (45%) | Standard: about £320 a day over the 11 launch days of Round 1 (12 to 22 Jan), across 3 to 4 ad sets; roughly 350 to 500 clicks |
+| Google search ads | £1,500 (15%) | £2,000 (20%) | £2,500 (25%) | Standard: about £180 a day over 11 days on problem and use-case keywords; roughly 750 clicks at £2.64, or 500 to 2,000 across the £1 to £4 range |
 | Retargeting (site visitors) | £500 (5%) | £750 (7.5%) | £1,000 (10%) | Reminders to visitors who didn't sign up |
 | PR tool (media database or wire, one only) | £500 (5%) | £1,000 (10%) | £1,000 (10%) | One month of a tool, if research shows it adds reach over a hand-built list. No retained agency: £10,000 can't fund one alongside media. |
 | Creative production | £500 (5%) | £1,000 (10%) | £1,000 (10%) | Designer time for gallery, ads, press images; only if not done in-house `[HUMAN]` |
@@ -356,11 +356,12 @@ Priority A must be approved or sent before the break (by Fri 18 Dec). Status val
 | Risk | Likelihood | Response |
 |---|---|---|
 | Press not landing: new brand, no customer proof, pitching days before Christmas | High | Pitch trade press first with angles 3 and 4; offer bylines; brief interested journalists before the break; follow up 5 Jan. Measure on sign-ups, not coverage. |
-| Embargo broken or misunderstood | Medium | State embargo date and time in the subject and first line; send only to people who accept embargoes `[VERIFY: norms per outlet]`; prepare to go early if broken `[HUMAN: decide]`. |
+| Embargo broken or misunderstood | Medium | None of the researched titles publishes an embargo policy, and embargoes aren't binding (`publications.md`). Ask each desk first whether it honours embargoes; state date and time in the subject and first line; prepare to go early if broken `[HUMAN: decide]`. |
 | Dave's approval is a bottleneck (one approver, compressed weeks) | High | Daily review sorted by deadline; press first; batch related pieces; agree whether approvals happen during the break. |
 | Pre-launch pages not live before pitches go | Medium | Pages approved 11 Dec, live 14 Dec; if not, delay pitches no later than 17 Dec `[HUMAN: decide]`. |
 | No brand assets or screenshots in time | High | Creative briefs by 9 Dec; ask for assets now; text-only press kit as fallback. |
-| Product Hunt timing clash or Tuesday competition | Medium | Research on day and time; option to move PH to Wed 13 Jan so founders can reply all day `[HUMAN: decide]`. |
+| Product Hunt timing clash or Tuesday competition | Medium | Tuesday is among the busiest days (`launch-sites.md`); judge PH on sign-ups, not rank; option to move to Wed 13 Jan `[HUMAN: decide]`. |
+| Product Hunt won't feature a product that isn't available | Medium | Sign-up must be open before 08:01 UK on L; site switch tested on 11 Jan `[VERIFY: launch-sites.md]`. |
 | Temptation to ask for upvotes or recruit voters | Medium | Rule 4; runbook asks only for feedback; brand-reviewer checks every message. |
 | Ad rejections or slow review in early January | Medium | Submit by 7 Jan; only approved claims; no superlatives; backup ad per set. |
 | US conversion weak because prices show only in pounds | Medium | Weight spend to UK; review after a week; Dave to settle US pricing in the brief. |
