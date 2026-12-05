@@ -5,12 +5,13 @@ Brief sections used: Embed at a glance; Pricing; The problem Embed solves; The p
 Research used: none
 Experiment: none
 Launch timing: both (version A: pre-launch; version B: post-launch, from Tue 12 Jan 2027)
-Status: draft
+Status: in review
 
 ---
 
 ## Notes for the reviewer and for Dave
 
+- **For the designer: internal labels.** The version headings below ("Version A: pre-launch (until Mon 11 Jan 2027)" and "Version B: from launch (Tue 12 Jan 2027)") and the dates in them are internal notes only. They must not appear on either designed page or PDF. Name the files without dates: "one-pager-pre" and "one-pager-launch". Only the text under each "Version" heading is laid out; this notes block is not. Before anything is printed, search the files for `[HUMAN` and `[VERIFY` and confirm neither appears.
 - Each version is meant to fit one A4 side. If the designer runs out of room, cut the science list to the first two claims, never the source names.
 - **Links and UTMs.** There is no channel code for sales collateral in `marketing/growth/taxonomy.md`, and `marketing/seo/tracking-plan.md` doesn't exist yet. Links below are shown untagged. `[HUMAN: growth-lead to add a channel code for sales collateral (for example `DOC`) so these links can be tagged; until then they report as direct traffic]`. If Dave uses the one-pager inside his own outreach, his `LI-OUT` tags apply instead.
 - **Pricing before launch.** Prices are brief facts, so they appear in both versions. Version A doesn't say "sign up and start", because sign-up isn't open before launch. Whether "First 25 users free" should appear before launch is Dave's call: the taxonomy treats `EASE` as post-launch only. `[HUMAN: keep or remove "First 25 users free" in version A]`
@@ -19,7 +20,7 @@ Status: draft
 
 ---
 
-# Version A: pre-launch (until Mon 11 Jan 2027)
+# Version A: pre-launch (until Mon 11 Jan 2027) [INTERNAL LABEL: do not print; file name "one-pager-pre"]
 
 ## Embed by Learnt.ai
 
@@ -106,7 +107,7 @@ Questions: hello@learnt.ai. A real person replies.
 
 ---
 
-# Version B: from launch (Tue 12 Jan 2027)
+# Version B: from launch (Tue 12 Jan 2027) [INTERNAL LABEL: do not print; file name "one-pager-launch"]
 
 Same as version A, with these sections replaced. Everything else (headline, problem, what Embed does, science, pricing table, security, footer) stays word for word.
 

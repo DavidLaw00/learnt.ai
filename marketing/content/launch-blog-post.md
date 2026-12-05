@@ -5,7 +5,7 @@ Brief sections used: Vision (opening only); Hopes and fears (CEO row); The probl
 Research used: none
 Experiment: none
 Launch timing: post-launch (publish Tue 12 Jan 2027, once Dave approves the launch announcement)
-Status: draft
+Status: in review
 
 ---
 
@@ -22,8 +22,9 @@ Status: draft
 | Aidan's LinkedIn post | `https://learnt.ai/news/[HUMAN: slug]?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=all_gen_compl_content_x_ab` |
 | Launch email or newsletter | `https://learnt.ai/news/[HUMAN: slug]?utm_source=newsletter&utm_medium=email&utm_campaign=base_email_all&utm_content=all_gen_compl_content_x_co` (`newsletter` until the email tool is chosen) |
 
-- **No date in the copy.** The post says "now open" but names no date, in line with the rule that public copy doesn't announce the launch date until Dave approves.
-- Suggested meta description (under 160 characters, `[VERIFY with seo-conversion-specialist]`): "Completion isn't capability. Embed keeps what matters fresh and shows you who can do it, in no more than 3 minutes a week. Backed by science."
+- **No date in the copy.** The post names no date, in line with the rule that public copy doesn't announce the launch date until Dave approves.
+- **Don't publish until a human confirms sign-up at https://learnt.ai/signup is live** (blocking flag in `marketing/flags.md`), because the post says "You can sign up and start".
+- Suggested meta description (138 characters; the limit of under 160 characters is `[VERIFY with seo-conversion-specialist or market-researcher]`, flagged in `marketing/flags.md`): "Completion isn't capability. Embed keeps what matters fresh, and shows you who can do it. No more than 3 minutes a week. Backed by science."
 
 ---
 
@@ -35,7 +36,7 @@ You know what your AI can do. Do you know what your people can do?
 
 The world is investing heavily in AI, and it is likely to change every part of work. People still play an essential role, but what they need to know and do keeps shifting. Capability has to keep up, and leaders need to be able to see it.
 
-The goal is simple to say: a workforce that gets more capable as AI arrives, with proof. Embed by Learnt.ai is built to get you there, and it is now open to everyone.
+The goal is simple to say: a workforce that gets more capable as AI arrives, with proof. Embed by Learnt.ai is built to get you there. You can sign up and start, no sales call needed.
 
 ## Three problems hiding in plain sight
 
