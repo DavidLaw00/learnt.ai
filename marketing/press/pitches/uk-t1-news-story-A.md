@@ -21,7 +21,7 @@ David Law and Aidan Brooks have a combined 35+ years in people development. They
 
 That mission is Embed by Learnt.ai: no more than 3 minutes a week of short questions and realistic scenarios on what matters in each role, and a live view for leaders of who can actually do what. AI drafts; a person approves every question.
 
-Why it may suit {publication}'s readers: it is about the human side of AI at work, and about capability rather than completion.
+Why {publication}'s readers: the human side of AI at work, and capability rather than completion.
 
 If you accept embargoes, reply and I'll send the release with the date. [HUMAN: choose spokesperson] can brief you before 18 December or from 5 January.
 
