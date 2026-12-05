@@ -5,7 +5,7 @@ Brief sections used: Vision (vision, mission, approved vision lines); Our story 
 Research used: none (journalist routes and embargo norms live in marketing/research/publications.md and belong to pr-manager)
 Experiment: none on the page itself. Inbound pitch links carry EXP-R1-25 (press pitch angle, STORY vs FADE); the page headline is neutral so it fits both pitch versions.
 Launch timing: both (pre-launch version written in full; launch-day changes listed)
-Status: draft
+Status: in review (second review; fixes from marketing/reviews/web-landing-press.md, 5 Dec 2026)
 
 ---
 
@@ -16,14 +16,16 @@ Status: draft
 - **Inbound links (for pr-manager, from the taxonomy):** pitches to one outlet use `?utm_source={outlet-slug}&utm_medium=press&utm_campaign=exp-r1-25_press_uk&utm_content=all_gen_story_site_a_co` (variant B: `all_gen_fade_site_b_co`; US outlets: `_press_us`). The press release uses `utm_source=press-release&utm_medium=press&utm_campaign=base_press_all`. Links **on** this page are untagged (taxonomy rule 6).
 - **No dates, no prices before launch.** The public page says nothing about a launch or a date (CLAUDE.md, Launch facts). Pricing and "First 25 users free" are added on launch day only. US journalists: prices appear in pounds only, never US dollars (brief open question).
 - **Quotes.** None on the page. Any founder quote comes from pr-manager as a "draft quote for approval" and is added only once David or Aidan approves it.
-- Title and meta: `[pending seo-conversion-specialist]`.
+- **Embargo rule for the press resources (build note).** This page is public from Mon 14 Dec. Before launch day, link only material with no launch date and no embargoed content: the fact sheet and founder bios from the brief. The embargoed release and anything dated go to journalists privately with the pitch, never from this page. The release is added on launch day (see the launch-day table). `[HUMAN: pr-manager to confirm what the pre-launch press kit contains; logged in marketing/flags.md]`
+- **Indexing.** seo-conversion-specialist proposes either keeping embargoed material off this page (done above) or setting it to `noindex` and unlinked until the embargo lifts (`marketing/seo/on-page.md`). A `noindex` page is still public, so the embargo rule applies either way. `[HUMAN: decide; already in marketing/flags.md]`
+- Title and meta come from `marketing/seo/on-page.md`.
 
 ---
 
 ## SEO
 
-- Page title: `[pending seo-conversion-specialist]`
-- Meta description: `[pending seo-conversion-specialist]`
+- Page title: Press and media | Embed by Learnt.ai
+- Meta description: Facts, founder backgrounds and company details for journalists writing about Embed by Learnt.ai. Press questions: hello@learnt.ai.
 
 ---
 
@@ -114,9 +116,11 @@ Text link: See the science → https://learnt.ai/embed-science
 
 ### 6. Press resources
 
+Build note: until launch day, nothing linked from this section may hold the embargoed release, a launch date or launch-day wording.
+
 | Item | Status |
 |---|---|
-| Press kit (fact sheet, founder bios, Q&A) | `[HUMAN: where the press kit is hosted, and its link]` |
+| Press kit, pre-launch (fact sheet and founder bios from the brief only; nothing dated or embargoed) | `[HUMAN: where the press kit is hosted, and its link. pr-manager to confirm contents]` |
 | Logo and brand files | `[HUMAN: not yet supplied]` |
 | Product screenshots | `[HUMAN: not yet supplied]` |
 | Founder headshots | `[HUMAN: not yet supplied]` |
@@ -152,7 +156,7 @@ Switched at the same time as the rest of the site, before the embargo lifts `[HU
 | Hero buttons | Book a demo only | **Get started free** → https://learnt.ai/signup (first), **Book a demo** → https://app.learnt.ai/book-a-demo (second) |
 | Line under hero buttons | Press enquiries: hello@learnt.ai | First 25 users free. Press enquiries: hello@learnt.ai |
 | Section 3, fact table | No pricing, no sign-up | Add three rows, brief wording: "Free allowance: First 25 users free"; "Price after that: From £4 per learner a month, paid annually (£48 a year), cheaper with volume"; "How you buy: Self-serve: sign up and start, no sales call needed". Add text link: Pricing → https://learnt.ai/pricing. Prices in pounds only. Nothing about VAT or monthly payment. |
-| Section 6 | Press resources | Add the approved press release `[HUMAN: link once published]` |
+| Section 6 | Pre-launch press kit only (fact sheet and founder bios, nothing dated or embargoed) | Add the approved press release and the full press kit `[HUMAN: links once published]` |
 | Section 7 heading and body | "See it for yourself", demo only | Heading: "Start today." Body: About 20 minutes to set up. First 25 users free. Buttons: Get started free (first), Book a demo (second). |
 | Inbound links | Pitch links with `_site_` offer | Release links per taxonomy (`base_press_all`, offer `signup` or `site`), from pr-manager |
 | Anything about the launch date | Not mentioned | Still not stated on the page unless Dave approves public date wording |
