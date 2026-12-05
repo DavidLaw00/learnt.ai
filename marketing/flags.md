@@ -23,6 +23,18 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [ ] Product Hunt's featuring guidelines reportedly feature only products that are "currently available". Will sign-up at https://learnt.ai/signup be open from 00:01 PT (08:01 GMT) on Tue 12 Jan? If not, the launch may not be featured. [VERIFY on help.producthunt.com] (raised by: market-researcher, marketing/research/launch-sites.md)
 - [ ] Research could not read producthunt.com, help.producthunt.com, news.ycombinator.com, linkedin.com or reddit.com directly (blocked by the session's network settings). Rules and specs from those sites are marked [VERIFY]. Allow these domains, or have a human check the marked items, before anything is drafted against them. (raised by: market-researcher, marketing/research/)
 
+## Website copy (raised by copywriter, 5 Dec 2026)
+
+- [ ] What happens in a pre-launch demo: what it covers, how long it is and who runs it? The brief only says a demo is the way to see Embed before launch. The pre-launch home, press and About pages have a proposed outline built from the brief's product description, marked `[HUMAN]`. Needed by Thu 10 Dec for the pages to be approved Fri 11 Dec. (raised by: copywriter, marketing/web/home-pre-launch.md)
+- [ ] Press page address: the brief's key links table has no press page. New page (add its address to the brief), or point press links at https://learnt.ai/embed-why-embed or https://learnt.ai/? Needed by Fri 11 Dec, before pitch links are built. (raised by: copywriter, marketing/web/landing-press.md)
+- [ ] About page address: the key links table has no About page. New page (add it to the brief), or use the About copy on Why Embed (https://learnt.ai/embed-why-embed)? (raised by: copywriter, marketing/web/about.md)
+- [ ] Security page address: the key links table has none. The brief's two short-version security lines that say "learner" are held for it. New page? (raised by: copywriter, marketing/web/home-pre-launch.md)
+- [ ] The brief contradicts itself on monthly pricing. Its pricing table and monthly worked examples assume the first 25 places are free when paying monthly, but Open questions asks whether they are. The pricing page shows annual payment only until you answer this in the brief. (raised by: copywriter, marketing/web/pricing.md)
+- [ ] Science sources: the brief promises research "linked to every source" but gives author and year only. Please add the full reference and a link for each of the ten sources to the brief. Needed before the science page goes live. (raised by: copywriter, marketing/web/science.md)
+- [ ] Headline test EXP-R1-20, variant C ("As AI changes work, keep your people growing with it.") is a vision line. The brief says product pages lead with outcomes. Keep C on the launch home page, or test A against B only? (raised by: copywriter, marketing/web/home-launch.md)
+- [ ] The site's own "Book a demo" buttons are untagged, following taxonomy rule 6 (tagging them would overwrite the visitor's real source). Should the site pass incoming UTMs through to https://app.learnt.ai/book-a-demo instead? For seo-conversion-specialist and the web owner. (raised by: copywriter, marketing/web/home-pre-launch.md)
+- [ ] May "First 25 users free" appear on pre-launch pages? It's left off for now, because before launch there's no way to sign up, and the taxonomy treats it as post-launch only. (raised by: copywriter, marketing/web/home-pre-launch.md)
+
 ## Budget
 
 - [ ] Should any of the £10,000 be kept back for Round 2 (from Mon 25 Jan)? The lean and standard scenarios hold a reserve. (raised by: set-up; launch-strategist, launch-plan.md)
@@ -54,6 +66,16 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [ ] Will David and Aidan be the Product Hunt maker accounts, and should we use a hunter? (raised by: set-up)
 - [ ] Who covers replies on Product Hunt, in communities and on social on 12 January, and for which hours (Product Hunt's day runs 08:01 UK Tue to 07:59 UK Wed)? (raised by: set-up; launch-strategist, launch-plan.md)
 - [ ] Who exports the weekly numbers from each tool (HubSpot, TidyCal, analytics, Buffer, ads, Product Hunt, email), and is Monday the right day? (raised by: growth-lead, marketing/growth/funnel.md)
+- [ ] Who is the author of the founders' launch note: David Law, Aidan Brooks, or both? It's written in "we" and is a draft in their voice; nothing in it can be quoted as their words until they approve it. (raised by: content-marketer, marketing/content/founders-launch-note.md)
+
+## Content (raised by content-marketer, 5 Dec)
+
+- [ ] Sales one-pager, pre-launch version: keep "First 25 users free" and the prices before launch, or hold them until 12 January? The growth taxonomy treats the `EASE` angle as post-launch only. (raised by: content-marketer, marketing/content/one-pager.md)
+- [ ] No channel code exists for sales collateral (the one-pager), so its links are untagged and will report as direct traffic. Growth-lead to add one (for example `DOC`) to the taxonomy? (raised by: content-marketer, marketing/content/one-pager.md)
+- [ ] Who publishes the launch blog post on learnt.ai/news, and what is its URL slug? The slug is needed for the tagged share links. (raised by: content-marketer, marketing/content/launch-blog-post.md)
+- [ ] `marketing/seo/tracking-plan.md` doesn't exist yet. Content UTMs were built from `marketing/growth/taxonomy.md` and need confirming by seo-conversion-specialist. (raised by: content-marketer, marketing/content/)
+- [ ] Customer launch kit: how will customers get it (download on the getting-started page, onboarding email, other), and who hosts it? (raised by: content-marketer, marketing/content/customer-launch-kit.md)
+- [ ] The brief's short security wording says "Learner names…" and "learner data", but the house style bans "learners" outside pricing. The content drafts keep the security wording verbatim, as the brief requires. Confirm that's right, or add an employee-facing version to the brief. (raised by: content-marketer, marketing/content/customer-launch-kit.md)
 
 ## Assets
 
