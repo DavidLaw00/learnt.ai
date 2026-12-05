@@ -1,16 +1,17 @@
 Purpose: The founders' launch note: the main long-form "why" behind Embed, built on the brief's vision, "What we believe" and "Our story". Published on launch day as a LinkedIn article from a founder's profile, and reusable as a newsletter.
-Audience: CEO, MD or senior leader (primary); Head of L&D (primary)
+Audience: CEO, MD or senior leader (primary); Head of L&D (primary); Employees (launch and internal comms), in the hopes-and-fears section only
 Channel / placement: LinkedIn article from `[HUMAN: choose author: David Law, Aidan Brooks, or both]` (`LI-ORG`), or the launch newsletter (`EMAIL`) if a consented list exists `[HUMAN: is there a list, and consent to email it?]` (already in `marketing/flags.md`)
 Brief sections used: Vision (vision, mission, What we believe, How Embed delivers it, approved vision lines); Our story (story, approved story lines, founders table, the thread that runs through it, How to tell it); Hopes and fears (CEO, Head of L&D and Employees rows, and Rules); The problem Embed solves; Proof (Tatel & Ackerman, 2025; Rules for evidence); Embed at a glance; The product; Calls to action; Voice and style; Guardrails
 Research used: none
 Experiment: none
 Launch timing: post-launch (publish Tue 12 Jan 2027, once Dave approves the launch announcement)
-Status: draft
+Status: in review
 
 ---
 
 ## Notes for the reviewer and for Dave
 
+- **Label in the daily review:** "draft for approval by David Law and Aidan Brooks". Don't publish until a human confirms sign-up at https://learnt.ai/signup is live (blocking flag in `marketing/flags.md`), because the note says "You can sign up and start".
 - **Draft in the founders' voice, for their approval.** The brief has no quotes from David or Aidan. Every sentence here is built from the brief's approved lines, but nothing in this note may be quoted elsewhere (press, social, ads) as their words until they approve it.
 - **Author.** Written in "we", so it works from either founder or both. `[HUMAN: choose author]`. If one founder publishes it, the other can share it. Pick the matching UTM set below.
 - **What's left out, on purpose:** the 35+ years aren't split between the founders (so Aidan's "more than 20 years" from the founders table isn't used); the tool library closure isn't mentioned ("we've put our focus on Embed"); the AI Community of Practice isn't mentioned, because the brief says it must never be used to launch Embed; no AI statistics or forecasts; no date.
@@ -39,7 +40,7 @@ The world is investing heavily in AI, and it is likely to change every part of l
 
 Our vision is a future where human capability grows alongside AI. Our mission is to help organisations keep their people getting better at what matters, and prove it, as AI changes the work.
 
-Embed by Learnt.ai is how we deliver it, and it is now open to everyone. This note is about why we built it.
+Embed by Learnt.ai is how we deliver it. You can sign up and start, no sales call needed. This note is about why we built it.
 
 ## What we believe
 

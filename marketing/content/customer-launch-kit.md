@@ -1,11 +1,11 @@
 Purpose: A short, editable pack that a customer's leader uses to introduce Embed to their own people. It names the employee fear from the brief ("Will I be replaced, or left behind?") and answers it with the brief's hope and line. Contains an announcement email, team-meeting talking points and a short FAQ.
-Audience: Employees (launch and internal comms), reached through the customer's leader (usually a CEO, MD or head of L&D who has signed up)
+Audience: CEO, MD or senior leader; Head of L&D (as customers). End readers: Employees (Hopes and fears, launch and internal comms).
 Channel / placement: Customer internal comms. Given to customers by Learnt.ai `[HUMAN: how customers get the kit, for example a download on the getting-started page or a link in the onboarding emails, and who hosts it]`
 Brief sections used: Hopes and fears (Employees row, and Rules); Vision (What we believe); Embed at a glance (In plain words, Time per person, Category); The product (Keep it fresh; Built from what you have, led by people; Responsible AI; Where it sits); Proof (Tatel & Ackerman, 2025; Rules for evidence); Security and data (short version; How Embed handles personal data: Roles); Voice and style; Guardrails
 Research used: none
 Experiment: none
 Launch timing: post-launch (customers only exist from Tue 12 Jan 2027)
-Status: draft
+Status: in review
 
 ---
 
@@ -67,7 +67,7 @@ Questions? Ask [EDIT: contact name or team].
 ## 3. FAQ for your people
 
 **What is Embed?**
-Embed keeps what matters in your role fresh in your head, and helps [EDIT: organisation] see what our people can do. It's capability reinforcement, not a course library and not a learning management system.
+Embed keeps what matters in your role fresh in your head, and helps [EDIT: organisation] see what our people can do. It's capability reinforcement and assurance, not a course library and not a learning management system.
 
 **Is this more training?**
 No. It doesn't add courses. It's no more than 3 minutes a week of short questions and realistic scenarios, timed so what you already know sticks.
