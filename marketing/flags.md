@@ -82,6 +82,11 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [ ] Where will the press kit be hosted (a page on learnt.ai or a shared folder), and who uploads it? (raised by: launch-strategist, launch-plan.md)
 - [ ] Is there a designer (in-house or freelance) for the Product Hunt gallery, ad images and press images, and can they work over the break? (raised by: launch-strategist, launch-plan.md)
 - [ ] Who records the demo video, and when can they get access? (raised by: set-up)
+- [ ] Product screenshots and recordings must come from a demo account with fictional people and content. Can one be set up by Wed 9 Dec? Every screen showing capability data will carry an "Illustrative data" label and needs your approval before use. (raised by: creative-director, marketing/creative/visual-direction.md)
+- [ ] Is the 60 to 90 second demo video the "walkthrough film" in the brief's open questions, or does a walkthrough film already exist that we should use instead? Until the brief answers, no public copy describes the video's length or content. (raised by: creative-director, marketing/creative/scripts/demo-video.md)
+- [ ] Photography for the banner, ads, press key visual and launch film: a short commissioned shoot, licensed stock, or graphics only? Recommendation: no AI-generated photorealistic people. Confirm, and say whether it comes out of the creative production line of the budget. (raised by: creative-director, marketing/creative/visual-direction.md)
+- [ ] Who voices the videos (a founder or a voice artist), and is there budget for licensed music? (raised by: creative-director, marketing/creative/scripts/)
+- [ ] Specs not yet in research, for market-researcher: press image sizes, open-graph image size, LinkedIn organic post image and company page cover sizes, LinkedIn profile banner size (1584 x 396 px is unverified), Product Hunt maximum gallery images and alt-text support, LinkedIn ad alt-text support, the WCAG 2.2 contrast reference. Needed by Wed 16 Dec. (raised by: creative-director, marketing/creative/asset-list.md)
 
 ## Accounts, access and tracking
 
@@ -138,3 +143,9 @@ Priority order only: social handles (press kit, Product Hunt, social calendar); 
 - [x] Sign-off: Dave approves everything personally, through a daily review pack. (Dave; recorded in the brief)
 - [x] Founders' LinkedIn profiles: update before launch. Draft in marketing/social/founder-profiles.md. (Dave; recorded in the brief)
 - [x] "Before launch" calls-to-action note: confirmed. (Dave; recorded in the brief)
+
+## Raised by brand review (5 Dec)
+
+- [ ] VAT is a go-live gate for 12 January. A public price list with unclear VAT treatment is a UK advertising-rules risk. Please answer the VAT open question in the brief before launch day. (raised by: brand-reviewer, marketing/reviews/web-pricing.md)
+- [ ] The press page is public from 14 Dec. Its press kit link must hold nothing embargoed (no release, no launch date) until 12 Jan; journalists get those privately with the pitch. Agreed? (raised by: brand-reviewer, marketing/reviews/web-landing-press.md)
+- [ ] The science page goes live on 14 Dec, so the full references and links for the ten sources are needed by Thu 10 Dec. If they aren't ready, the line "linked to every source" comes out until they are. (raised by: brand-reviewer, marketing/reviews/web-science.md)
