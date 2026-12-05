@@ -14,6 +14,7 @@ This repository holds the marketing work for a major, multi-channel launch of **
 | **Budget** | £10,000 maximum in total, covering paid media plus any PR tools or agency. Plan a lean split and show what each pound buys. |
 | **Markets** | UK and US. Research, press tiers, ad targeting and timing cover both. US launch-site timing (for example Product Hunt's Pacific-time day) needs planning. US prices and US spelling are open questions in the brief, so don't show US-dollar prices or switch spelling. |
 | **Sign-off** | Dave approves all content personally. See "Daily review" below. |
+| **Scope of this team** | PR and marketing around the 12 January launch: press, website and launch pages, content, Product Hunt and launch sites, organic social, paid media and creative. **Outbound (LinkedIn and email) is run by Dave outside this team.** Don't write outreach sequences; the demo and booking specs already in `marketing/automation/` stand. |
 
 Public copy must not announce the launch date until Dave approves the announcement; the brief bans promising future dates.
 
