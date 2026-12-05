@@ -36,6 +36,12 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] Have you recorded a legitimate-interests assessment for B2B outreach under UK GDPR? (raised by: set-up)
 - [ ] What can be offered at a pre-launch demo: early access, help at launch, anything else? (raised by: set-up)
 - [ ] How long should each round run? The proposal is two weeks. (raised by: set-up)
+- [ ] Round windows: R1 proposed as Mon 7 Dec 2026 to Fri 22 Jan 2027 (excluding the break), then two-week rounds from Mon 25 Jan. Experiment IDs 01–19 in each round are reserved for Dave's outreach; if Round 1 outreach already uses other IDs, tell the growth lead. (raised by: growth-lead, marketing/growth/taxonomy.md)
+- [ ] Does https://app.learnt.ai/book-a-demo pass UTM tags through to TidyCal, and does TidyCal keep them and send them to Zapier? Test with ?utm_campaign=exp-r0-00. Until confirmed, the required "How did you hear about us?" booking question is the fallback. (raised by: growth-lead, marketing/growth/taxonomy.md)
+- [ ] HubSpot: add `LS` (other launch sites) to the First-touch channel dropdown, decide how to handle audience `ALL`, and consider a Market property (UK, US, ALL). (raised by: growth-lead, marketing/growth/taxonomy.md)
+- [ ] Can the website or Bubble split launch-page traffic for a headline test (EXP-R1-20)? Which tool? (raised by: growth-lead, marketing/growth/experiments.md)
+- [ ] Who exports the weekly numbers from each tool (HubSpot, TidyCal, analytics, Buffer, ads, Product Hunt, email), and is Monday the right day? (raised by: growth-lead, marketing/growth/funnel.md)
+- [ ] Founder-profile tracking links: replace the proposed `founder-dl` / `founder-ab` tags with the ones in marketing/growth/taxonomy.md before the profiles go live. (raised by: growth-lead, marketing/growth/taxonomy.md)
 
 ## People and quotes
 
