@@ -73,7 +73,7 @@ Embed keeps what matters in your role fresh in your head, and helps [EDIT: organ
 No. It doesn't add courses. It's no more than 3 minutes a week of short questions and realistic scenarios, timed so what you already know sticks.
 
 **Is AI replacing me?**
-No. AI should strengthen people, not replace them. Embed uses AI in exactly that way: it drafts, people decide. A person approves, edits or rejects every AI-drafted question before anyone sees it. AI is changing your work. Embed helps you stay great at the parts that need you.
+AI should strengthen people, not replace them. Embed uses AI in exactly that way: it drafts, people decide. A person approves, edits or rejects every AI-drafted question before anyone sees it. AI is changing your work. Embed helps you stay great at the parts that need you. [EDIT: anything your organisation has decided to say about roles. Only say what you can stand behind.]
 
 **What will I actually do?**
 Answer a few short questions and realistic scenarios built from [EDIT: our own policies and procedures]. They test judgement, not memory. You get feedback on every answer.
@@ -88,12 +88,14 @@ Because what we learn fades without use. "A 2025 review of 457 reports on practi
 Embed gives leaders a picture of what each person can do, and where knowledge is starting to fade, so we can help before it becomes a problem. [EDIT: who in our organisation sees this, and how we will and won't use it. Please answer this honestly and specifically: it's the question your people care about most.]
 
 **What happens to my data?**
+Embed is provided by Learnt.ai. Learnt.ai states:
+
 - Your data is encrypted in transit and at rest.
 - Learner names, email addresses and answers are not sent to the AI that creates your content.
 - Our AI providers don't use your data to train their models.
 - We never sell customer or learner data.
 
-[EDIT: organisation] is the Data Controller for your data, and Learnt.ai is the Data Processor, following our documented instructions. [EDIT: link to your own privacy notice or data protection contact]
+Under UK GDPR, [EDIT: organisation] is normally the Data Controller for its learner and employee data. Learnt.ai is the Data Processor, and processes personal data only to provide, secure, support and improve Embed, following [EDIT: organisation]'s documented instructions. [EDIT: confirm this with your data protection lead, and link to your own privacy notice or data protection contact]
 
 **Is there science behind it?**
 Yes. Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading. The research is about these methods; it isn't a study of Embed. You can read the sources at https://learnt.ai/embed-science.

@@ -5,24 +5,27 @@ Brief sections used: Embed at a glance; The problem Embed solves; The product; P
 Research used: marketing/research/keywords.md (themes only; for seo-conversion-specialist's title and meta)
 Experiment: none (BASE). EXP-R1-20 (headline test) runs on the launch version only, from 12 January, so no test spans the switch.
 Launch timing: pre-launch
-Status: draft
+Status: in review (second review; fixes from marketing/reviews/web-home-pre-launch.md, 5 Dec 2026)
 
 ---
 
 ## Notes for the builder and reviewers
 
+- **Build condition, section 6 (evidence).** Show the line "Backed by spacing and recall research, linked to every source." only if https://learnt.ai/embed-science has a live link for every source when this page goes live. Otherwise show the heading "Backed by science." alone and leave the line out. Restore the line when the science page's links are added. Both options are marked in section 6. `[HUMAN: the ten full references and links are needed in the brief by Thu 10 Dec; logged in marketing/flags.md]`
+- **Copy is final as written.** Reviewer markers have been removed. Build every line as it appears.
+
 - **One ask.** The only button on the page is Book a demo. "How it works" and "See the science" are text links for sceptical readers, not competing asks. No "Get started free", no sign-up link, no prices, no dates.
 - **"First 25 users free" is left out on purpose.** Before launch there's no way to sign up, so the free allowance would invite a question the page can't answer. The growth taxonomy treats it as post-launch only. It returns in `home-launch.md`.
 - **Links on this page carry no UTM tags.** Taxonomy rule 6 says never tag the site's own links, because a tag overwrites the visitor's real source (press, LinkedIn, and so on), and channel `WEB` never goes on a UTM. The UTMs belong on the inbound links that bring people here. `[HUMAN: seo-conversion-specialist to confirm whether the site should pass the visitor's incoming UTMs through to https://app.learnt.ai/book-a-demo. See marketing/flags.md]`
-- **Title and meta:** `[pending seo-conversion-specialist]`.
-- Every line below is either brief wording (word for word) or a short connecting line. Approved lines are marked (AL) for the reviewer only; strip the markers before build.
+- **Title and meta** come from `marketing/seo/on-page.md` (seo-conversion-specialist, 5 Dec), option A.
+- Every line below is either brief wording (word for word) or a short connecting line.
 
 ---
 
 ## SEO
 
-- Page title: `[pending seo-conversion-specialist]`
-- Meta description: `[pending seo-conversion-specialist]`
+- Page title: Your people, measurably better at what matters | Embed
+- Meta description: Embed keeps what matters fresh, and shows you who can do it. No more than 3 minutes a week, built from content you already have. Book a demo.
 
 ---
 
@@ -30,9 +33,9 @@ Status: draft
 
 Eyebrow: Embed by Learnt.ai
 
-# Your people, measurably better at what matters. (AL)
+# Your people, measurably better at what matters.
 
-Subhead: Embed turns your standards, values and know-how into everyday performance, with a living picture of capability to prove it. (AL)
+Subhead: Embed turns your standards, values and know-how into everyday performance, with a living picture of capability to prove it.
 
 Button: **Book a demo** → https://app.learnt.ai/book-a-demo
 
@@ -42,7 +45,7 @@ Line under button: Capability reinforcement and assurance. Not a course library.
 
 ## 2. The problem (name the problem)
 
-## You can't see whether people can actually do what matters until it goes wrong. (AL, Message by job)
+## You can't see whether people can actually do what matters until it goes wrong.
 
 **Work is changing fast.** AI is likely to change every part of work. People still play an essential role, but what they need to know and do keeps shifting.
 
@@ -54,13 +57,13 @@ Line under button: Capability reinforcement and assurance. Not a course library.
 
 **More training isn't the fix.** Your people are already short of time. The answer is keeping what matters alive, not adding more courses.
 
-Pull line: Your LMS records that training happened. Embed shows whether it stuck. (AL)
+Pull line: Your LMS records that training happened. Embed shows whether it stuck.
 
 ---
 
 ## 3. How it works (explain how)
 
-## A few minutes a week of practice on what matters, timed so it sticks. (AL, Message by job)
+## A few minutes a week of practice on what matters, timed so it sticks.
 
 Embed does two jobs. It keeps what matters fresh in people's heads, and it proves who can do it.
 
@@ -118,9 +121,13 @@ Text link: All use cases → https://learnt.ai/embed-use-cases
 
 ## 6. The evidence (prove it)
 
-## Backed by science. (AL)
+## Backed by science.
 
-Backed by spacing and recall research, linked to every source. (AL, Message by job)
+**Build option 1 (only if every source on https://learnt.ai/embed-science is linked when this page goes live):** add this line under the heading:
+
+Backed by spacing and recall research, linked to every source.
+
+**Build option 2 (default until the links are live):** no line under the heading. Go straight to the paragraph below.
 
 Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading.
 
@@ -142,10 +149,10 @@ Text link: See the science → https://learnt.ai/embed-science
 
 ## 7. Easy to start (remove friction)
 
-## Up and running in about 20 minutes. (AL)
+## Up and running in about 20 minutes.
 
 - About 20 minutes to set up.
-- No more than 3 minutes a week. (AL)
+- No more than 3 minutes a week.
 - Built from what you already have: PDF, PowerPoint, text or your own words.
 - Works alongside your LMS, not instead of it.
 - Questions? Email hello@learnt.ai. A real person replies.

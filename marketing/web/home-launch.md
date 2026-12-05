@@ -3,30 +3,31 @@ Audience: CEO, MD or senior leader (primary); Head of L&D (primary). Risk, compl
 Channel / placement: Website, Home (https://learnt.ai/)
 Brief sections used: Embed at a glance; Pricing (approved lines only); The problem Embed solves; The product; Getting started; Proof (headline proof, Tatel & Ackerman, rules for evidence); Audience; Use cases; Security and data (short version); Messaging (approved lines, Message by job); Calls to action; Voice and style; Guardrails; Key links; Company details
 Research used: marketing/research/keywords.md (themes only; for seo-conversion-specialist)
-Experiment: EXP-R1-20, launch-page headline. Variable: hero headline only (A control, B and C variants below). Everything else on the page stays fixed.
+Experiment: EXP-R1-20, launch-page headline. Variable: hero headline only (A control, B variant below). Everything else on the page stays fixed.
 Launch timing: post-launch
-Status: draft
+Status: in review (second review; fixes from marketing/reviews/web-home-launch.md, 5 Dec 2026)
 
 ---
 
 ## Notes for the builder and reviewers
 
 - **Same body as `home-pre-launch.md`**, with three changes: the calls to action follow the brief's table, "First 25 users free" and the price line appear, and the hero headline runs as EXP-R1-20.
-- **EXP-R1-20 variants** (from `marketing/growth/experiments.md`), all approved lines, word for word:
+- **EXP-R1-20 variants**, both approved lines, word for word. The test is A against B only:
   - A (control): "Your people, measurably better at what matters."
   - B: "Competent, not just trained."
-  - C: "As AI changes work, keep your people growing with it."
-  - **For Dave:** variant C is one of the brief's vision lines. The brief says to use the vision on About, founder posts and press, and that "product and use-case pages still lead with outcomes". The home page sits between the two. Keep C, or test A against B only? `[HUMAN: decide; logged in marketing/flags.md]`
+  - The registry's third variant (a vision line) is dropped. The brief says "Product and use-case pages still lead with outcomes", and the home page is a product page. growth-lead to update EXP-R1-20 in `marketing/growth/experiments.md`.
   - A true split test needs a tool `[HUMAN: already in marketing/flags.md]`. If there's no split tool, run A only.
+- **Build condition, section 6 (evidence).** Show the line "Backed by spacing and recall research, linked to every source." only if https://learnt.ai/embed-science has a live link for every source on launch day. Otherwise show the heading "Backed by science." alone. Both options are marked in section 6.
+- **Go-live gate: VAT.** This page shows a price line. `[HUMAN: the VAT open question in the brief must be answered before this page goes live on 12 January; logged in marketing/flags.md]`. The copy says nothing about VAT.
 - **Monthly payment is not mentioned.** Whether the free 25 applies when paying monthly is an open question, so only "From £4 per learner a month, paid annually" appears. Nothing about VAT.
-- Links on this page are untagged (taxonomy rule 6). Title and meta: `[pending seo-conversion-specialist]`.
+- Links on this page are untagged (taxonomy rule 6). Title and meta come from `marketing/seo/on-page.md` (the title stays the same as pre-launch; the meta is its post-launch version).
 
 ---
 
 ## SEO
 
-- Page title: `[pending seo-conversion-specialist]`
-- Meta description: `[pending seo-conversion-specialist]`
+- Page title: Your people, measurably better at what matters | Embed
+- Meta description: Embed keeps what matters fresh, and shows you who can do it. About 20 minutes to set up. First 25 users free. Get started free.
 
 ---
 
@@ -35,7 +36,7 @@ Status: draft
 Eyebrow: Embed by Learnt.ai
 
 # Your people, measurably better at what matters.
-(EXP-R1-20 variant A. B: "Competent, not just trained." C: "As AI changes work, keep your people growing with it.")
+(EXP-R1-20 variant A. Variant B: "Competent, not just trained.")
 
 Subhead: Embed turns your standards, values and know-how into everyday performance, with a living picture of capability to prove it.
 
@@ -123,7 +124,11 @@ Text link: All use cases → https://learnt.ai/embed-use-cases
 
 ## Backed by science.
 
+**Build option 1 (only if every source on https://learnt.ai/embed-science is linked on launch day):** add this line under the heading:
+
 Backed by spacing and recall research, linked to every source.
+
+**Build option 2 (default until the links are live):** no line under the heading. Go straight to the paragraph below.
 
 Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading.
 

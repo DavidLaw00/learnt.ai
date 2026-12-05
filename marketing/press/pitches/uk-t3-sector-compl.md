@@ -15,7 +15,7 @@ Send: Wed 13 to Fri 15 Jan 2027 (L+1 to L+3). One follow-up on Wed 20 Jan (L+8),
 
 [HUMAN: personalise: one sentence, up to 15 words, on the journalist's recent piece about competence, training or assurance in the sector]
 
-David Law spent eight years at Energy & Utility Skills, the sector skills body for energy, utilities and waste, latterly as Head of Quality, assuring competence schemes against employer-defined standards. This week his company, Learnt.ai, launched Embed to bring that assurance to any organisation.
+David Law spent eight years at Energy & Utility Skills, the sector skills body for energy, utilities and waste, latterly as Head of Quality, assuring competence schemes against employer-defined standards. This week Learnt.ai, where he is Founder, launched Embed to bring that assurance to any organisation.
 
 {Swap-in sentence for the sector, below.}
 

@@ -35,7 +35,7 @@ Learnt.ai launched Embed today. {Compliance:} "Everyone passed the course. Embed
 
 People get no more than 3 minutes a week of practice built from their organisation's own policies. Leaders see who can actually do what, with dated evidence behind every capability. AI drafts; a person approves every question.
 
-The full release is below. Founder David Law spent eight years assuring competence schemes as Head of Quality at a sector skills body, and is available for comment.
+The full release is below. Founder David Law spent eight years at a sector skills body, latterly as Head of Quality, assuring competence schemes, and is available for comment.
 
 Get started: https://learnt.ai/signup?utm_source={outlet-slug}&utm_medium=press&utm_campaign=base_press_{mkt}&utm_content=risk_{uc}_compl_signup_x_co
 
