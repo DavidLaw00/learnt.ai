@@ -88,9 +88,11 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 
 - [ ] Does https://app.learnt.ai/book-a-demo pass UTM tags to TidyCal, and does TidyCal keep them and send them to Zapier? Test with ?utm_campaign=exp-r0-00; the "How did you hear about us?" booking question is the fallback. Needs a human to test. (raised by: growth-lead, marketing/growth/taxonomy.md; automation, hubspot-properties.md)
 - [ ] Exact dead-zone dates, UK and US bank holidays from 19 Dec 2026 to 4 Jan 2027, and the US holiday on Mon 18 Jan 2027. (raised by: CLAUDE.md; launch-strategist)
-- [ ] Product Hunt: start time, scheduling window (about 30 days ahead?), "currently available" rule, and exact wording of the rules on asking for support; all `[VERIFY]` in launch-sites.md. (raised by: launch-strategist)
+- [ ] Product Hunt: start time, scheduling window (about 30 days ahead?) and exact wording of the rules on asking for support; all `[VERIFY]` in launch-sites.md. The "currently available" rule is under Blocking. (raised by: launch-strategist)
 - [ ] January lead times and embargo norms for UK and US trade and business press. (raised by: team-playbook.md; launch-strategist)
-- [ ] LinkedIn and Google ad review times in early January, and current cost ranges by audience in the UK and US. (raised by: launch-strategist)
+  - Researcher, 2026-12-05: partly answered in marketing/research/calendar.md (dead zone, holidays, January lead times) and publications.md. None of the titles checked publishes an embargo policy.
+- [ ] The researcher's direct page fetching is blocked (for example peoplemanagement.co.uk, hrmagazine.co.uk, personneltoday.com, trainingjournal.com), so the press routes and dates in publications.md and calendar.md come from search extracts only. Either allow these domains in the session's network settings so the researcher can re-check, or have a person click through each cited page before the pitches around 16 Dec. (raised by: market-researcher, marketing/research/publications.md)
+- [ ] LinkedIn and Google ad review times in early January; the GBP equivalent of LinkedIn's published dollar cost-per-click medians; current LinkedIn minimum audience size (ad-platforms.md). (raised by: launch-strategist)
 - [ ] LinkedIn profile limits and banner size used in founder-profiles.md. (raised by: social, founder-profiles.md)
 
 ## Brief open questions that block launch work soonest (answer in the brief, not here)
