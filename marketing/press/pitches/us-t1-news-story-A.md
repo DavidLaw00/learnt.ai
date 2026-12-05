@@ -19,9 +19,9 @@ Under embargo.
 
 David Law and Aidan Brooks have a combined 35+ years in people development. They built 110 AI tools used by more than 34,000 people. Then they chose a bigger mission: making sure human capability grows alongside AI.
 
-That mission is Embed by Learnt.ai: no more than 3 minutes a week of short questions and realistic scenarios on what matters in each role, and a live view for leaders of who can actually do what. AI drafts; a person approves every question.
+That mission is Embed by Learnt.ai: no more than 3 minutes a week of short questions and realistic scenarios on what matters, and a live view for leaders of who can actually do what. AI drafts; a person approves every question.
 
-For {publication}'s readers, it starts from one question: "You know what your AI can do. Do you know what your people can do?"
+For {publication}'s readers: "You know what your AI can do. Do you know what your people can do?"
 
 If you accept embargoes, reply and I'll send the release with the date. [HUMAN: choose spokesperson] can brief you before 18 December or from 5 January.
 
