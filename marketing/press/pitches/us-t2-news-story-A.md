@@ -5,7 +5,7 @@ Brief sections used: Our story (110 AI tools, more than 34,000 people), What we 
 Research used: `marketing/research/publications.md` row 32 (checked 2026-12-05)
 Experiment: EXP-R1-25, variant A (`STORY`), message (pitch angle)
 Launch timing: pre-launch
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 Send: Wed 16 Dec 2026 (L-27), US morning. `{outlet-slug}` = `venturebeat`. British English and no prices.
 
@@ -17,7 +17,7 @@ Send: Wed 16 Dec 2026 (L-27), US morning. `{outlet-slug}` = `venturebeat`. Briti
 
 Under embargo.
 
-David Law and Aidan Brooks built 110 AI tools used by more than 34,000 people. Their new product, Embed by Learnt.ai, uses AI in one way: it drafts, people decide.
+David Law and Aidan Brooks built 110 AI tools used by more than 34,000 people. Their new product, Embed by Learnt.ai, uses AI to strengthen people, not replace them: it drafts, people decide.
 
 Its AI drafts questions and scenarios from an organisation's own content, and a person approves, edits or rejects every question before anyone sees it. "Learner names, email addresses and answers are not sent to the AI that creates your content."
 
@@ -34,7 +34,8 @@ https://learnt.ai/embed-science?utm_source=venturebeat&utm_medium=press&utm_camp
 ---
 
 Notes:
-- About 143 words, counting the personalisation line at 15 words and the spokesperson as two.
+- About 147 words, counting the personalisation line at 15 words and the spokesperson as two.
+- "Uses AI to strengthen people, not replace them: it drafts, people decide" is the brief's What we believe line, applied to Embed (review 6 Dec, issue 1). No exclusivity claim about how Embed uses AI.
 - The security line is quoted exactly from the brief's short version (its "Learner" wording is a known flag in `marketing/flags.md`, Content). Don't add certifications; they belong to Bubble, AWS, OpenAI and OpenRouter, and hosting is in the US.
 - If asked which models or services are used, answer only from the brief's suppliers table (`follow-ups.md`).
 - CES runs 6 to 9 January; the one follow-up on 5 January lands just before it.

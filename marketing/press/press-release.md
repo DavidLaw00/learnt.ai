@@ -106,7 +106,7 @@ Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wa
 
 `[HUMAN: founding year, team size, funding: not in the brief; leave out unless added to the brief]`
 
-**Science sources:** https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co (all claims and sources).
+**Science sources:** https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co (all claims and sources) `[VERIFY: same check as above; if the live page doesn't list every source, write "summary of the research"]`.
 
 **Images:** logo, product screenshots and founder photographs `[HUMAN: press kit link once hosted; no press page address is in the brief]`.
 
