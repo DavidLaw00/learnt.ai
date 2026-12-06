@@ -148,42 +148,64 @@ The strategist's three scenarios (`launch-plan.md`, section 8). Paid media cover
 | **Standard (recommended)** | **£6,250** | **62.5%** | **£1,750** |
 | Aggressive | £8,000 | 80% | £0 |
 
-### By campaign (percent of paid media)
+### By campaign (percent of paid media, with the pound amount it stands for)
 
-| Line | Lean | **Standard** | Aggressive |
+Pounds are shown so every column can be checked against `launch-plan.md` section 8. All pound amounts are `[HUMAN: budget]`.
+
+| Line | Lean (£4,000) | **Standard (£6,250)** | Aggressive (£8,000) |
 |---|---|---|---|
-| L5 LinkedIn pre-launch demo, UK (if Dave approves) | 0% | **5.6%** | 5.6% |
-| L1 EXP-R1-21 A, shared control, UK L&D | 25% | **12.6%** | 10% |
-| L2 EXP-R1-21 B, UK L&D, `FADE` | 25% | **12.6%** | 10% |
-| L3 EXP-R1-22 B, UK CEO | 0% | **12.6%** | 10% |
-| L4 EXP-R1-28 B, US L&D | 0% | **12.6%** | 10% |
-| L7 LinkedIn Risk, UK (BASE) | 0% | **0%** | 10.6% |
-| **LinkedIn subtotal** | **50%** | **56%** | **56.2%** |
-| G1 EXP-R1-23 compliance, UK | 17.5% | **9.6%** | 8.8% |
-| G2 L&D general, UK | 10% | **5.6%** | 5% |
-| G3 Health and safety, UK | 6.3% | **4%** | 3.8% |
-| G4 Cyber, UK | 0% | **2.4%** | 2.5% |
-| G6 Sales, UK | 0% | **0%** | 1.2% |
-| G5 Brand, UK | 3.7% | **2.4%** | 2.5% |
-| G9 Compliance, US | 0% | **4%** | 3.8% |
-| G10 L&D general, US | 0% | **4%** | 3.7% |
-| **Google subtotal** | **37.5%** | **32%** | **31.3%** |
-| L6 Retargeting, UK and US | 12.5% | **12%** | 12.5% |
-| **Total** | **100%** | **100%** | **100%** |
+| L5 LinkedIn pre-launch demo, UK (if Dave approves) | 0% (£0) | **5.6% (£350)** | 5.625% (£450) |
+| L1 EXP-R1-21 A, shared control, UK L&D | 25% (£1,000) | **12.6% (£787.50)** | 10% (£800) |
+| L2 EXP-R1-21 B, UK L&D, `FADE` | 25% (£1,000) | **12.6% (£787.50)** | 10% (£800) |
+| L3 EXP-R1-22 B, UK CEO | 0% (£0) | **12.6% (£787.50)** | 10% (£800) |
+| L4 EXP-R1-28 B, US L&D | 0% (£0) | **12.6% (£787.50)** | 10% (£800) |
+| L7 LinkedIn Risk, UK (BASE) | 0% (£0) | **0% (£0)** | 10.625% (£850) |
+| **LinkedIn subtotal** | **50% (£2,000)** | **56% (£3,500)** | **56.25% (£4,500)** |
+| G1 EXP-R1-23 compliance, UK | 17.5% (£700) | **9.6% (£600)** | 8.75% (£700) |
+| G2 L&D general, UK | 10% (£400) | **5.6% (£350)** | 5% (£400) |
+| G3 Health and safety, UK | 6.25% (£250) | **4% (£250)** | 3.75% (£300) |
+| G4 Cyber, UK | 0% (£0) | **2.4% (£150)** | 2.5% (£200) |
+| G6 Sales, UK | 0% (£0) | **0% (£0)** | 1.25% (£100) |
+| G5 Brand, UK | 3.75% (£150) | **2.4% (£150)** | 2.5% (£200) |
+| G9 Compliance, US | 0% (£0) | **4% (£250)** | 3.75% (£300) |
+| G10 L&D general, US | 0% (£0) | **4% (£250)** | 3.75% (£300) |
+| **Google subtotal** | **37.5% (£1,500)** | **32% (£2,000)** | **31.25% (£2,500)** |
+| L6 Retargeting, UK and US | 12.5% (£500) | **12% (£750)** | 12.5% (£1,000) |
+| **Total** | **100% (£4,000)** | **100% (£6,250)** | **100% (£8,000)** |
 
-If Dave says no to the pre-launch campaign, its 5.6% goes equally to L1 to L4, so the shared control and its spokes stay equal.
+The subtotals match `launch-plan.md` section 8 exactly in every scenario: LinkedIn £2,000 / £3,500 / £4,500; Google £1,500 / £2,000 / £2,500; retargeting £500 / £750 / £1,000.
 
-### By stage and market
+If Dave says no to the pre-launch campaign, its share goes equally to L1 to L4, so the shared control and its spokes stay equal.
+
+### By stage
 
 | | Lean | **Standard** | Aggressive |
 |---|---|---|---|
-| Awareness (L2) | 25% | **12.6%** | 10% |
-| Consideration (L1, L3, L4, L7, non-brand Google) | 58.8% | **67.4%** | 69.4% |
-| Conversion (retargeting, brand, pre-launch demo) | 16.2% | **20%** | 20.6% |
-| UK | 100% (US left to press and Product Hunt) | **about 80%** | about 82% |
-| US | 0% | **about 20%** (L4, G9, G10; retargeting is shared) | about 18% |
+| Awareness (L2) | 25% (£1,000) | **12.6% (£787.50)** | 10% (£800) |
+| Consideration (L1, L3, L4, L7, non-brand Google) | 58.75% (£2,350) | **67.4% (£4,212.50)** | 69.375% (£5,550) |
+| Conversion (retargeting, brand, pre-launch demo) | 16.25% (£650) | **20% (£1,250)** | 20.625% (£1,650) |
 
-The strategist proposed about 70/30 UK/US on LinkedIn. This plan comes out at 75/25 on LinkedIn and about 80/20 overall. The US is weighted lower because prices show only in pounds and US spelling is an open question in the brief. EXP-R1-28 measures exactly that gap. `[HUMAN: confirm UK/US split; already in flags.md]`
+### By market (the true split)
+
+Retargeting (L6) serves UK and US visitors together, so it's shown separately rather than guessed.
+
+| | Lean | **Standard** | Aggressive |
+|---|---|---|---|
+| UK (L1 to L3, L5, L7, G1 to G6) | 87.5% (£3,500) | **67.4% (£4,212.50)** | 70% (£5,600) |
+| US (L4, G9, G10) | 0% (£0; US left to press and Product Hunt) | **20.6% (£1,287.50)** | 17.5% (£1,400) |
+| Shared retargeting (L6) | 12.5% (£500) | **12% (£750)** | 12.5% (£1,000) |
+| UK/US, excluding shared retargeting | 100/0 | **about 77/23** | 80/20 |
+
+**LinkedIn UK/US split (excluding retargeting):**
+
+| | Lean | **Standard** | Aggressive |
+|---|---|---|---|
+| Four hub campaigns only (L1 to L4) | 100/0 (L1, L2 only) | **75/25** (£2,362.50 / £787.50) | 75/25 (£2,400 / £800) |
+| All LinkedIn, including L5 and L7 | 100/0 | **77.5/22.5** (£2,712.50 / £787.50) | about 82/18 (£3,700 / £800) |
+
+The strategist proposed about 70/30 UK/US on LinkedIn (`launch-plan.md`). This plan comes out at 75/25 across the four hub campaigns (77.5/22.5 with the pre-launch campaign) in the standard scenario, and at about 77/23 across all paid media excluding shared retargeting. The US is weighted lower because prices show only in pounds and US spelling is an open question in the brief. EXP-R1-28 measures exactly that gap. This is one decision for Dave, not two `[HUMAN: confirm one UK/US split; flags.md, brand-reviewer paid pack, "UK/US split: one decision"]`.
+
+Note for the strategist (`launch-plan.md`, not this file): the launch plan's "about £320 a day" for LinkedIn in the standard scenario includes the £350 for the pre-launch campaign. Without it, the launch-window LinkedIn spend is about £286 a day (£3,150 over 11 days).
 
 ### What the standard scenario buys (planning only, never for copy)
 

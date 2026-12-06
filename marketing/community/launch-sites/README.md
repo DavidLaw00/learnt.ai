@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Guardrails (no invented reviews, ratings
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), section 2 and Notes
 Experiment: none (`BASE` links)
 Launch timing: post-launch
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-launch-sites.md)
+Status: ready for human
 
 # Other launch sites: what's in and what's out
 
