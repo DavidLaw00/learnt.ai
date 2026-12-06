@@ -2,10 +2,10 @@ Purpose: The tiered UK and US media list for the Embed launch, built only from r
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
 Channel / placement: Press: internal list for the human who sends
 Brief sections used: Our story, The problem Embed solves, Audience, Use cases (angles only)
-Research used: `marketing/research/publications.md` (checked 2026-12-05 by market-researcher; **read by pr-manager on Sat 5 Dec 2026**; a second researcher may still be adding rows, so re-check the file before sending), `marketing/research/calendar.md` (checked 2026-12-05)
+Research used: `marketing/research/publications.md` (checked 2026-12-05 by market-researcher; re-read by pr-manager on Sun 6 Dec 2026, 54 rows, unchanged; re-check the file before sending in case rows are added), `marketing/research/calendar.md` (checked 2026-12-05)
 Experiment: EXP-R1-25 (version A `STORY` / B `FADE` assigned per row for wave 1 news pitches)
 Launch timing: both
-Status: draft
+Status: in review
 
 # Media list
 
@@ -19,7 +19,8 @@ Status: draft
 
 ## Key
 
-- **Wave:** 0 = first look (Mon 14 Dec); 1N = embargoed news pitch (Wed 16 Dec); 1C = comment or byline pitch (Wed 16 Dec, no embargo, no launch news); 2 = release to a submission route on L (Tue 12 Jan); 3 = sector pitch (L+1 to L+3); H = hold (no route, or no fit).
+- **Wave:** 0 = first look (Mon 14 Dec); 1N = embargoed news pitch (Wed 16 Dec); 1C = comment or byline pitch (Wed 16 Dec, no embargo, no launch news); 2 = release to a submission route on L (Tue 12 Jan); 3 = sector pitch (L+1 to L+3); 3B = byline offer after L, only if the December news pitch drew no interest; H = hold (no route, or no fit).
+- **One approach per title at a time.** No title gets a news pitch and a byline offer in the same week.
 - **Ver.:** EXP-R1-25 version for wave 1 news pitches. A = `STORY`, B = `FADE`. "–" = not in the test.
 - **Slug:** `utm_source` for links given to this outlet (taxonomy: `{outlet-slug}`).
 - **Byline:** proposal number in `bylines.md`.
@@ -41,12 +42,12 @@ Status: draft
 | 10 | theHRDIRECTOR | UK | `thehrdirector` | H (later issue) | – | 3, 1 | Themed print issues, business news | Synopsis via the Article Submission Portal | **Long lead**: January 2026 pitch deadline was 12 Oct 2025, so January 2027 is very likely closed `[VERIFY current calls]`. No paid or sponsored editorial | B1 | Not listed | A | https://thehrdirector.com/business-news/hr/thehrdirector-announces-launch-redesigned-editorial-portal-submit-article-ideas-may-2025-issue |
 | 11 | UNLEASH | UK, US, EU | `unleash` | 1C | – | 1 | AI, workforce strategy, skills, leadership; "The Briefing" newsletter (Fridays) | "Apply to contribute" form on author pages. Press page: say why it matters now; no generic pitches | No news-desk address found | B3 | Profiles, no beat (none listed) | B | https://www.unleash.ai/authors/daniel-richardson; https://www.unleash.ai/events/unleash-paris/attend/press-analysts-and-media |
 | 12 | HR Magazine (SHRM) | US | `shrm` | 1N | A | 1 | News | Press releases for SHRM.org: hrnews@shrm.org; for HR Magazine: HRMag@shrm.org | No unsolicited manuscripts or vendor submissions. News route only | – | Not listed | A | https://www.shrm.org/about/press-room/how-to-contact-shrm-media-relations |
-| 13 | HR Executive (HRE) | US | `hr-executive` | 1N | B | 1 | HR tech, HRIS | Story pitches to the Editor in Chief or Managing Editor, via the contact form ("If you have a story idea, please contact our editorial team") | Bylines: one-paragraph abstract plus bio, 800 to 1,000 words | B1 | Row 13 | A | https://hrexecutive.com/about-human-resource-executive; https://hrexecutive.com/contact-us/ |
-| 14 | HR Dive | US | `hr-dive` | 1N | A | 1 | News, opinion | "Submit a tip"; opinion submission form | Paid press-release posting exists: not coverage, not recommended | B1 (opinion form) | Not listed | A | https://www.hrdive.com/feedback; https://www.hrdive.com/opinion/submit-opinion/ |
+| 13 | HR Executive (HRE) | US | `hr-executive` | 1N, then 3B | B | 1 | HR tech, HRIS | Story pitches to the Editor in Chief or Managing Editor, via the contact form ("If you have a story idea, please contact our editorial team") | Bylines: one-paragraph abstract plus bio, 800 to 1,000 words. Byline offer only after L | B1 | Row 13 | A | https://hrexecutive.com/about-human-resource-executive; https://hrexecutive.com/contact-us/ |
+| 14 | HR Dive | US | `hr-dive` | 1N, then 3B | A | 1 | News, opinion | "Submit a tip"; opinion submission form | Paid press-release posting exists: not coverage, not recommended. Opinion form only after L | B1 (opinion form) | Not listed | A | https://www.hrdive.com/feedback; https://www.hrdive.com/opinion/submit-opinion/ |
 | 15 | HR Brew (Morning Brew) | US | `hr-brew` | H | – | 1 | Recruiting, retention, culture, HR tech | **No official pitch route found** | Third-party blog says vendor release quotes don't run `[VERIFY]` | – | Reporters on about page, beats not stated | B | https://hr-brew.com/about **Ask market-researcher** |
 | 16 | TD magazine (ATD) | US | `td-magazine` | H (byline later) | – | 2 | Features | Submission guidelines page; magazine contacts page | Bimonthly. No product promotion or "disguised press releases". Lead time not found | B5 (vendor-neutral) | Not listed | A | https://www.td.org/td-magazine-submission-guidelines |
 | 17 | Chief Learning Officer | US | `clo` | 1C | – | 2 | L&D and talent; quarterly focus areas | Call for Proposals form | Mostly web-only. No previously published work. 2024 calendar only `[VERIFY 2027 calendar]` | B2 | Not listed | A | https://info.chieflearningofficer.com/contribute |
-| 18 | Training Industry | US | `training-industry` | 1N (if route confirmed) and 1C | A | 2 | Web articles year-round; quarterly magazine | Contributor page; 2027 magazine call for proposals | 2027 print themes likely set; web year-round. Editor inbox from a 2024 issue `[VERIFY]` | B2 | Row 18 | A | https://trainingindustry.com/writing-for-training-industry/ |
+| 18 | Training Industry | US | `training-industry` | 1C (web article) | – | 2 | Web articles year-round; quarterly magazine | Contributor page; 2027 magazine call for proposals | 2027 print themes likely set; web year-round. Editor inbox from a 2024 issue `[VERIFY]` | B2 | Row 18 | A | https://trainingindustry.com/writing-for-training-industry/ |
 | 19 | Training magazine | US | `training-magazine` | 1N | B | 1 | Print and digital, quarterly | Email the address on the partner team page `[VERIFY]` | Quarterly: January print likely closed; pitch online | – | Row 19 (individual address not copied) | A | https://partners.trainingmag.com/our-team/ |
 | 20 | Learning Solutions (Learning Guild) | US | `learning-solutions` | H (byline later) | – | 2 | Articles 500 to 1,500 words | Pitch guide | No media releases or product pitches. Vendor-neutral only. Page undated `[VERIFY]` | B5 (vendor-neutral) | Row 20 | A | https://www.learningguild.com/content/6166/learning-solutions-contribute/ |
 | 21 | TLNT | US | `tlnt` | H | – | 1 | Talent, HR | Editorial submissions page; only partial extract seen | Format and route `[VERIFY]` | B1 | Not listed | B | https://www.tlnt.com/write |
@@ -56,7 +57,7 @@ Status: draft
 | # (pubs) | Publication | Mkt | Slug | Wave | Ver. | Angle | Beat or section | Route (as published) | Lead time and watch-outs | Byline | Named | Conf. | Source (checked 2026-12-05) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 22 | UKTN | UK | `uktn` | 1N | A | 1, 4 | Start-ups, funding, launches | editor@uktech.news, "for pitches or editorial enquiries" | Embargo not stated | – | Not listed | A | https://www.uktech.news/contact |
-| 23 | Sifted | UK, EU | `sifted` | 1N, 1C | B | 1 | Start-up news, op-eds | News tips: news@sifted.eu (non-production page `[VERIFY on sifted.eu]`). Op-eds 600 to 800 words: op-ed@sifted.eu | Prefers exclusives and early warning. Readers are European start-up and VC | B3 | Not listed | A/B | https://sifted.eu/articles/opinion-piece-guide-sifted |
+| 23 | Sifted | UK, EU | `sifted` | 1N, then 3B | B | 1 | Start-up news, op-eds | News tips: news@sifted.eu (non-production page `[VERIFY on sifted.eu]`). Op-eds 600 to 800 words: op-ed@sifted.eu | Prefers exclusives and early warning. Readers are European start-up and VC. Op-ed offer only after L | B3 | Not listed | A/B | https://sifted.eu/articles/opinion-piece-guide-sifted |
 | 24 | BusinessCloud | UK | `businesscloud` | 1N | A | 1, 4 | Tech news, start-ups | Contact page: tip-offs welcome, newsdesk email. Address not seen `[VERIFY]` | Embargo not stated | – | Not listed | A | https://businesscloud.co.uk/contact |
 | 25 | Startups.co.uk | UK | `startups-co-uk` | 1N | B | 4, 1 | Start-up news; Startups 100 | "Press releases, news announcements and general press queries": hello@startups.co.uk | Startups 100 is for businesses launched in the past five years (su100@startups.co.uk): eligibility depends on founding date `[HUMAN]` | – | Not listed | A | https://startups.co.uk/contact-us/ |
 | 26 | TechRound | UK | `techround` | H | – | – | Start-up features, funding | Funding-news page only; general route not found `[VERIFY]` | No funding news to submit | – | Not listed | B | https://techround.co.uk/funding/submit-your-funding-round-for-publishing/ |
@@ -73,7 +74,7 @@ Status: draft
 | # (pubs) | Publication | Mkt | Use case | Slug | Wave | Angle | Beat or section | Route (as published) | Lead time and watch-outs | Byline | Named | Conf. | Source (checked 2026-12-05) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 34 | Compliance Week | US | Compliance | `compliance-week` | 3 | 3 | Compliance, ethics | editor@complianceweek.com (outside contributions from in-house practitioners) | Bylines from in-house executives only, "no vendors" (Cision `[VERIFY]`). No "blatant promotional content". **Pitch news, not a byline** | – | Not listed | A | https://www.complianceweek.com/editorial-submissions-media-inquiries/ |
-| 35 | Corporate Compliance Insights | US | Compliance | `cci` | 2 and 3 | 3 | **Vendor news section**; opinion | Invites GRC vendors to submit news for the vendor news section; vendor authors stay neutral. Writer guidelines PDF (May 2026) | One of few explicit vendor-news routes | B4 | Not listed | A | https://www.corporatecomplianceinsights.com/vendor-authors/ |
+| 35 | Corporate Compliance Insights | US | Compliance | `cci` | 2 (with byline offer) | 3 | **Vendor news section**; opinion | Invites GRC vendors to submit news for the vendor news section; vendor authors stay neutral. Writer guidelines PDF (May 2026) | One of few explicit vendor-news routes. The B4 opinion offer goes as one line in the wave 2 note; no separate wave 3 pitch | B4 | Not listed | A | https://www.corporatecomplianceinsights.com/vendor-authors/ |
 | 36 | SHP | UK | Health and safety | `shp` | 3 | 3 | Features, news | Contributor page: synopsis plus bullet points. Editor address uses an old domain `[VERIFY]` | Embargo not stated | B4 | Not listed | B | https://www.shponline.co.uk/shp-contributors-we-need-you |
 | 37 | IOSH Magazine | UK | Health and safety | `iosh-magazine` | H | 3 | Features, news | **Not found** for the magazine. IOSH press team is for IOSH itself | Bimonthly, published by Redactive. `[VERIFY]` | B4 | Not confirmed | C | https://iosh.com/press-contacts **Ask market-researcher** |
 | 38 | EHS Today | US | Health and safety | `ehs-today` | 3 (byline only) | 3 | Safety, training | Contributor guidelines: abstract first, exclusive, "not created by AI" | News route not found `[VERIFY]`. **Byline must be written by the founder, not drafted by AI** (see bylines.md) | B4 | Row 38 | A | https://www.ehstoday.com/EHSToday-Contributor-Guidelines |
@@ -104,17 +105,18 @@ Status: draft
 | Wave | UK | US | Global | Total |
 |---|---|---|---|---|
 | 0 first look | 1 (Personnel Today) | 0 | 0 | 1 |
-| 1N embargoed news (EXP-R1-25) | 7 (A: HRreview, UKTN, BusinessCloud, plus Personnel Today if no first look; B: Learning News, HR Grapevine, Sifted, Startups.co.uk) | 7 (A: SHRM, HR Dive, Training Industry, VentureBeat; B: HR Executive, Training magazine, TechCrunch optional) | 0 | 14 to 15 |
-| 1C comment and byline | 5 (HR magazine, Training Journal, TrainingZone, HRZone, CMI) plus Sifted op-ed | 2 (Chief Learning Officer, Training Industry web) | 1 (UNLEASH) | 9 |
-| 2 release on L | 1 (Infosecurity) | 2 (CCI vendor news, Dark Reading) | 0 | 3 |
-| 3 sector | 4 (Computer Weekly, SHP, Infosecurity op-ed, HSJ) | 4 (Compliance Week, CCI, EHS Today byline, Cybersecurity Dive) | 0 | 8 |
+| 1N embargoed news (EXP-R1-25) | 7 to 8 (A: HRreview, UKTN, BusinessCloud, plus Personnel Today if no first look; B: Learning News, HR Grapevine, Sifted, Startups.co.uk) | 5 to 6 (A: SHRM, HR Dive, VentureBeat; B: HR Executive, Training magazine, TechCrunch optional) | 0 | 12 to 14 |
+| 1C comment and byline | 5 (HR magazine, Training Journal, TrainingZone, HRZone, CMI) | 2 (Chief Learning Officer, Training Industry web) | 1 (UNLEASH) | 8 |
+| 2 release on L | 1 (Infosecurity) | 2 (CCI vendor news with byline line, Dark Reading) | 0 | 3 |
+| 3 sector | 4 (Computer Weekly, SHP, Infosecurity op-ed, HSJ) | 3 (Compliance Week, EHS Today byline abstract, Cybersecurity Dive) | 0 | 7 |
+| 3B byline after L (only if no news interest) | 1 (Sifted op-ed) | 2 (HR Executive, HR Dive opinion) | 0 | 3 |
 | H hold | 11 | 10 | 0 | 21 (incl. podcasts) |
 
-Version balance in wave 1N: UK 4 A / 4 B (if Personnel Today joins), US 4 A / 3 B. Directional only.
+Version balance in wave 1N: UK 4 A / 4 B (if Personnel Today joins), US 3 A / 3 B (if TechCrunch is included). Directional only.
 
 ## Gaps: requests for `market-researcher`
 
-The pr-manager can't fill these from memory. Please add to `publications.md`, with source and date:
+The pr-manager can't fill these from memory. Rows marked **Ask market-researcher** stay on hold until research adds them. Raised in `marketing/flags.md` (6 Dec) so the strategist can assign them. Please add to `publications.md`, with source and date:
 
 1. Editorial route for **People Management** (row 1): the strongest UK HR title, currently unusable.
 2. Pitch routes for **HR Brew** (15), **Management Today** (29), **Business Leader** (30), **IOSH Magazine** (37), **Nursing Times** (46), **Fast Company Work Life** (33), **TLNT** (21) full page.

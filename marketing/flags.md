@@ -131,6 +131,14 @@ Priority order only: social handles (press kit, Product Hunt, social calendar); 
 - [ ] The press page is public from 14 Dec. Its press kit link must hold nothing embargoed (no release, no launch date) until 12 Jan; journalists get those privately with the pitch. Agreed? (raised by: brand-reviewer, marketing/reviews/web-landing-press.md)
 - [ ] The science page goes live on 14 Dec, so the full references and links for the ten sources are needed by Thu 10 Dec. If they aren't ready, the line "linked to every source" comes out until they are. (raised by: brand-reviewer, marketing/reviews/web-science.md)
 
+## Raised by pr-manager (6 Dec)
+
+- [ ] Press page address: no press, About or newsroom page is in the brief's key links, and the team doesn't create or change website pages. Where should the release be published at 08:00 GMT on 12 Jan, and where is the press kit hosted? Needed by Tue 15 Dec (the kit link goes in replies to journalists from 16 Dec). (raised by: pr-manager, marketing/press/strategy.md, press-kit.md)
+- [ ] Conflict inside the brief: the Pricing table shows "Free" for places 1 to 25 in the monthly-payment column, but Open questions asks whether the first 25 places are free when paying monthly. Until resolved, press material shows annual payment only and no "Pay annually and save 20%" line. Please settle it in the brief. (raised by: pr-manager, marketing/press/press-kit.md)
+- [ ] First look: offer Personnel Today an embargoed first briefing on Mon 14 Dec (recommended; not a full exclusive)? This needs the release, the first-look pitch, the spokesperson and draft quotes approved by Fri 11 Dec; otherwise wave 0 is skipped. (raised by: pr-manager, marketing/press/strategy.md)
+- [ ] For market-researcher: published editorial routes for People Management, HR Brew, Management Today, Business Leader, IOSH Magazine, Nursing Times, Fast Company Work Life and TLNT (full page); podcast guest routes; a UK compliance trade title; any UK sales title; Raconteur's 2027 report dates; VentureBeat's January 2027 themes. These titles are on hold until then. (raised by: pr-manager, marketing/press/media-list.md)
+- [ ] TechCrunch: include the optional, low-fit wave 1 pitch, or skip it? (raised by: pr-manager, marketing/press/pitches/us-t2-news-fade-B.md)
+
 ## Closed on 6 Dec 2026 (scope change)
 
 - [x] Website copy flags: the website is built in Bubble and approved by Dave. The raised items are kept in `marketing/archive/flags-website-and-outbound.md`. Any that still matter for press or ads (for example the science references, or the press page address) should be raised again here by the teammate who needs them.

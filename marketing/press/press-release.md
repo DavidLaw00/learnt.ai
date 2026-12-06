@@ -1,11 +1,11 @@
 Purpose: The launch press release for Embed by Learnt.ai, sent under embargo to journalists who accept it, and published when the embargo lifts.
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
-Channel / placement: Press: release by email on request (wave 1), release submission routes (wave 2), press page `[HUMAN: where hosted]`
-Brief sections used: Vision, What we believe, Approved vision lines, Our story, The founders, Approved story lines, Embed at a glance, Pricing, The problem Embed solves, The product, Getting started, Proof (Tatel & Ackerman, 2025; Dunlosky and colleagues, 2013), Security and data (short version, not used in body), Calls to action, Names, links and company details
+Channel / placement: Press: release by email on request (wave 1), release submission routes (wave 2), published from L at `[HUMAN: press page address; not in the brief's key links]`
+Brief sections used: Vision, What we believe, Approved vision lines, Our story, The founders, Approved story lines, Embed at a glance, Pricing, The problem Embed solves, The product, Getting started, Proof (Tatel & Ackerman, 2025; Dunlosky and colleagues, 2013), Calls to action, Names, links and company details
 Research used: none (embargo time aligned with `marketing/research/calendar.md` and the launch plan)
 Experiment: none (always-on press links: `BASE`)
 Launch timing: post-launch (sent before launch under embargo)
-Status: draft
+Status: in review
 
 ---
 
@@ -15,7 +15,7 @@ Status: draft
 
 **Built by people-development specialists who created 110 AI tools used by more than 34,000 people, Embed gives people no more than 3 minutes a week of practice on what matters in their role, and gives leaders a living picture of what their people can actually do.**
 
-Solihull, UK `[HUMAN: confirm dateline]`, 12 January 2027. Learnt.ai today launched Embed, a capability reinforcement and assurance tool for organisations that want to know their people can do what matters, not just that they completed a course. Organisations can sign up and start today, self-serve, with the first 25 users free.
+Solihull, UK `[HUMAN: confirm dateline]`, 12 January 2027. Learnt.ai today launched Embed, a capability reinforcement and assurance tool for organisations that want to know their people can do what matters, not just that they completed a course. Organisations can sign up and start today, self-serve. First 25 users free.
 
 ### What Embed does
 
@@ -33,7 +33,7 @@ Embed sits alongside a learning management system, not instead of one. The LMS r
 
 Organisations can't see whether their people can actually do what matters, and what people learn fades without use. A completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday. Capability gaps stay invisible until a mistake, an incident, an audit finding or a lost deal exposes them.
 
-The research on forgetting is clear. "A 2025 review of 457 reports on practical skills estimated that, with no use, half of the accuracy people gained in training was lost after about six and a half months." (Tatel & Ackerman, 2025)
+Research on forgetting puts a number on it. "A 2025 review of 457 reports on practical skills estimated that, with no use, half of the accuracy people gained in training was lost after about six and a half months." (Tatel & Ackerman, 2025)
 
 Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading. "Of ten common learning techniques reviewed, spreading practice over time was one of only two rated high value. Re-reading and highlighting were rated low value." (Dunlosky and colleagues, 2013) This research is about the methods Embed uses; it is not a study of Embed. Every source is listed at https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co
 
@@ -65,7 +65,7 @@ Embed uses AI to strengthen people, not replace them: it drafts, people decide.
 
 ### Who's behind it
 
-Learnt.ai was founded by David Law and Aidan Brooks, who have a combined 35+ years in people development. `[HUMAN: confirm "founded by" wording and add founding year of Learnt.ai if it may be used]`
+Learnt.ai's founders, David Law and Aidan Brooks, have a combined 35+ years in people development. `[HUMAN: founding year of Learnt.ai, only if added to the brief]`
 
 David Law, Founder, is a learning consultant and instructional designer. He spent eight years at Energy & Utility Skills, the sector skills body for energy, utilities and waste, latterly as Head of Quality, assuring learning, assessment and competence schemes against employer-defined standards. He has run Nimbus Learning Ltd since 2017.
 
@@ -100,15 +100,15 @@ Organisations that would like to see Embed first can book a demo at https://app.
 
 **About Learnt.ai**
 
-Learnt.ai helps organisations keep their people getting better at what matters, and prove it, as AI changes the work. Its founders, David Law and Aidan Brooks, have a combined 35+ years in people development. Before Embed, they built 110 AI tools used by more than 34,000 people. Embed is their focus.
+Learnt.ai's vision is a future where human capability grows alongside AI. It helps organisations keep their people getting better at what matters, and prove it, as AI changes the work. Its founders, David Law and Aidan Brooks, have a combined 35+ years in people development. Before Embed, they built 110 AI tools used by more than 34,000 people. Embed is their focus.
 
 Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wales, company number 10708499. Registered office: 203 Tanworth Lane, Shirley, Solihull, B90 4DB. Website: https://learnt.ai/?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_story_site_x_co
 
 `[HUMAN: founding year, team size, funding: not in the brief; leave out unless added to the brief]`
 
-**Science sources:** https://learnt.ai/embed-science (all claims and sources, checked by Learnt.ai on 16 Nov 2026).
+**Science sources:** https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co (all claims and sources).
 
-**Images:** logo, product screenshots and founder photographs `[HUMAN: link to press kit once hosted]`.
+**Images:** logo, product screenshots and founder photographs `[HUMAN: press kit link once hosted; no press page address is in the brief]`.
 
 **Media contact:** hello@learnt.ai `[HUMAN: named media contact?]`
 
@@ -117,8 +117,10 @@ Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wa
 ## Notes for reviewers (not for publication)
 
 - **Two claims only**, both word for word from the brief with source: Tatel & Ackerman, 2025 and Dunlosky and colleagues, 2013. Kerfoot 2010 is kept for the press kit, where there is room to say it was clinicians in a trial, not Embed customers.
-- **Not mentioned, on purpose:** VAT; whether the first 25 are free when paying monthly (so no monthly prices); integrations or how people receive their practice; customers or results; target sectors or size; the walkthrough film; patents; US-dollar prices; the tool library closure ("They have now put their focus on Embed" only); certifications; the AI Community of Practice.
+- **Left out on purpose:** every item in the brief's Open questions (so no tax statement, no monthly prices, nothing on how people receive their practice or what Embed connects to, no customers or results, no target sectors or size, nothing on the walkthrough film, no non-pound prices); the tool library ("They have now put their focus on Embed" only); certifications; the AI Community of Practice.
+- **"First 25 users free"** appears only in the brief's own wording, as its own sentence.
 - **Release headline** uses "launches", which is the news. `[HUMAN: alternative headline if preferred: "Embed by Learnt.ai: practice that keeps what matters fresh, and proof of who can do it"]`
-- **"Learnt.ai was founded by David Law and Aidan Brooks"**: the brief names David as Founder and Aidan as Co-Founder, but doesn't say when Learnt.ai was founded or whether it predates Aidan joining. Flagged for confirmation.
+- **"Learnt.ai's founders"**: follows the titles in the founders table (Founder; Co-Founder and Commercial Lead). The brief gives no founding year.
 - **Words checked against the brief's avoid list:** none used. "learner" appears only in pricing. "users" appears only in "First 25 users free".
-- **Links:** UTMs follow `marketing/growth/taxonomy.md` (`base_press_all`, voice `co`). The sign-up link works only from launch day; this release is sent before launch under embargo, so that is expected.
+- **Links:** only the brief's key links, with UTMs from `marketing/growth/taxonomy.md` (`base_press_all`, voice `co`). The website is live; no other page addresses are used. The sign-up link is the launch-day action; this release goes out before launch under embargo, so that is expected.
+- **US version:** identical except the pricing paragraph, as marked.

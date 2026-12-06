@@ -1,11 +1,11 @@
 Purpose: What the Embed press kit contains, who supplies each part, and the drafted fact sheet.
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
-Channel / placement: Press kit, hosted at `[HUMAN: where: a page on learnt.ai or a shared folder; who uploads]`
+Channel / placement: Press kit, hosted at `[HUMAN: where: a shared folder, or a page whose address Dave supplies; no press page address is in the brief, and the team doesn't create or change website pages]`
 Brief sections used: Embed at a glance, Pricing, The product, Getting started, Proof (all claims, word for word), Rules for evidence, Security and data (short version; hosting and suppliers), Healthcare customers, The founders, Our story, Names, links and company details, Open questions (to avoid)
 Research used: none
 Experiment: none (kit links use `BASE`)
-Launch timing: both (kit link sent under embargo from 16 Dec; public from L)
-Status: draft
+Launch timing: both (kit link sent privately from 16 Dec; anything public holds nothing embargoed until 08:00 GMT on L)
+Status: in review
 
 # Press kit
 
@@ -23,9 +23,12 @@ Status: draft
 | 8 | Security and data, short version | Drafted below, word for word | `pr-manager` | Tue 15 Dec |
 | 9 | Company details | Drafted below | `pr-manager` | Tue 15 Dec |
 | 10 | Walkthrough film | **Not included.** Its length and content are an open question in the brief | Human, once answered in the brief | n/a |
-| 11 | Customer stories or quotes | **None exist.** Not included | n/a | n/a |
+| 11 | Customer stories or quotes | **None in the brief.** Not included | n/a | n/a |
+| 12 | Journalist Q&A | Internal only, in `follow-ups.md`; not part of the published kit | `pr-manager` | Tue 15 Dec |
 
-Request to `creative-director`: a press-image shot list and file specs (formats, sizes, light and dark logo) for items 4 to 6. Text-only kit is the fallback if images aren't ready by Tue 15 Dec.
+Request to `creative-director`: a press-image shot list and file specs (formats, sizes, light and dark logo) for items 4 to 6. Screenshots come from a demo account with fictional people and content, labelled "Illustrative data" (see `marketing/flags.md`, Assets). Text-only kit is the fallback if images aren't ready by Tue 15 Dec.
+
+**Embargo rule for the kit:** if any part of the kit is reachable by a public link before 08:00 GMT on L, it holds no release and no launch date. Journalists who accept the embargo get the release privately (`pitches/launch-day-release-note.md`, part A).
 
 ---
 
@@ -77,7 +80,7 @@ US version of the fact sheet: replace the price row and pricing table with "Firs
 
 **Getting started, in about 20 minutes:** add people (CSV or by hand; it can be just you); generate content from a PDF, PowerPoint, text or your own words; assign a content set to a group; go live.
 
-**Links:** Get started free https://learnt.ai/signup?utm_source=press-kit&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_ease_signup_x_co (from launch day). Book a demo https://app.learnt.ai/book-a-demo?utm_source=press-kit&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_ease_demo_x_co. The science https://learnt.ai/embed-science?utm_source=press-kit&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co
+**Links:** Get started free https://learnt.ai/signup?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_ease_signup_x_co (from launch day). Book a demo https://app.learnt.ai/book-a-demo?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_ease_demo_x_co. The science https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co. Pricing https://learnt.ai/pricing?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_ease_site_x_co (UK version only).
 
 **Company:** Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wales, company number 10708499. Registered office: 203 Tanworth Lane, Shirley, Solihull, B90 4DB. Contact: hello@learnt.ai. `[HUMAN: founding year, team size, funding: not in the brief]`
 
@@ -86,8 +89,8 @@ US version of the fact sheet: replace the price row and pricing table with "Firs
 ### Fact sheet notes for reviewers
 
 - **Monthly payment is left out on purpose.** The brief's pricing table shows "Free" for places 1 to 25 in the monthly-payment column, but the brief's Open questions ask whether the first 25 places are free when paying monthly, and CLAUDE.md says not to say either way. This is a conflict inside the brief, flagged in `marketing/flags.md`. Until it's resolved, the kit shows annual payment only, and no "save 20%" line.
-- **No VAT statement** (open question).
-- `utm_source=press-kit` is a new source value for the kit page; `growth-lead` to confirm or swap for `press-release`.
+- **No tax statement on prices** (open question in the brief).
+- Kit links use `utm_source=press-release`, the taxonomy's source for always-on press links. If `growth-lead` wants kit traffic split out, it can add a `press-kit` source to the taxonomy first.
 
 ---
 
@@ -108,7 +111,9 @@ Not to be used: past clients, any employer not in the founders table, personal c
 This research is about the methods Embed uses. It is not a study of Embed.
 
 **Headline proof (randomised controlled trial):** 40% fewer inappropriate screening tests in the 72 weeks after the programme ended. 95 clinicians were split into two groups. One got short clinical scenarios by email, each with immediate feedback, spaced over 36 weeks. The other got nothing. Afterwards, inappropriate screening was 7.8% in the group that practised and 13.1% in the group that didn't. Source: Kerfoot and colleagues, 2010.
-*These were clinicians in a trial, not Embed customers. "By email" describes the trial, not how Embed delivers practice.*
+*These were clinicians in a trial, not Embed customers.*
+
+(Reviewer note, not for publication: the trial's method is quoted exactly as the brief gives it. Don't use it to describe how Embed reaches people; that is an open question in the brief.)
 
 | Claim | Source |
 |---|---|
@@ -121,7 +126,7 @@ This research is about the methods Embed uses. It is not a study of Embed.
 | A review of 122 experiments with more than 10,000 participants found practice testing also improved answers to new and different questions. | Pan & Rickard, 2018 |
 | A 2024 review of 23 studies with health professionals found that spacing online learning over time improved knowledge more than delivering it all at once, and improved clinical behaviour in the studies that measured it. | Martinengo and colleagues, 2024 |
 
-Full sources: https://learnt.ai/embed-science
+Full sources: https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co
 
 ---
 
@@ -135,4 +140,4 @@ Full sources: https://learnt.ai/embed-science
 
 Embed runs on Bubble's cloud platform on Amazon Web Services; standard hosting is in the US. Certifications such as SOC 2 and ISO/IEC 27001 belong to the suppliers (Bubble, AWS, OpenAI, OpenRouter), not to Learnt.ai. Embed is not intended to store patient records, clinical notes or identifiable health information.
 
-The subprocessor list and data processing agreement on request: `[HUMAN: answer: open question in the brief]`.
+Questions about subprocessors or a data processing agreement: not answered in the kit. Route to hello@learnt.ai `[HUMAN: answer; open question in the brief]`.
