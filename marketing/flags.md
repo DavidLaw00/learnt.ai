@@ -174,6 +174,20 @@ Launch sites and communities:
 - [ ] For market-researcher: published editorial routes for People Management, HR Brew, Management Today, Business Leader, IOSH Magazine, Nursing Times, Fast Company Work Life and TLNT (full page); podcast guest routes; a UK compliance trade title; any UK sales title; Raconteur's 2027 report dates; VentureBeat's January 2027 themes. These titles are on hold until then. (raised by: pr-manager, marketing/press/media-list.md)
 - [ ] TechCrunch: include the optional, low-fit wave 1 pitch, or skip it? (raised by: pr-manager, marketing/press/pitches/us-t2-news-fade-B.md)
 
+## Raised by paid-media-manager (6 Dec)
+
+Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US split, pre-launch demo test, competitor terms, ad accounts, consent and Keyword Planner still stand; these are additions.
+
+- [ ] Ad campaigns are to be built in LinkedIn Campaign Manager and Google Ads as drafts or paused, with start dates set, by **Fri 18 Dec**, and switched on only on Tue 12 Jan after a live test sign-up. Who builds them, and can the accounts and billing exist by Wed 9 Dec? (raised by: paid-media-manager, marketing/paid/plan.md)
+- [ ] Before 12 Jan, does https://learnt.ai/signup load for an ad reviewer? Both platforms check landing pages, and ads pointing to a closed page may be rejected. Needed by Fri 18 Dec. (raised by: paid-media-manager, marketing/paid/tracking-needs.md)
+- [ ] LinkedIn site tag and Google tag on learnt.ai and app.learnt.ai, with confirmation pages after sign-up and booking, by Fri 11 Dec so the retargeting audience builds from December traffic. Dave's site; the team won't touch it. (raised by: paid-media-manager, marketing/paid/tracking-needs.md)
+- [ ] Pre-launch demo ad (5 to 11 Jan): the brief's "Before launch" note allows ads with Book a demo; CLAUDE.md says no public announcement before L. The draft announces nothing (no date, "launch", "free" or price). Confirm that reading if you approve the campaign. (raised by: paid-media-manager, marketing/paid/ads-linkedin.md)
+- [ ] growth-lead: accept a shared control (EXP-R1-21 A) for EXP-R1-22 and EXP-R1-28, so four LinkedIn campaigns answer three tests? The registry asks for at most two LinkedIn tests in Round 1. Fallback: drop the US LinkedIn campaign. Needed by Fri 11 Dec. (raised by: paid-media-manager, marketing/paid/testing.md)
+- [ ] Confirm the optimisation thresholds (working cost-per-sign-up figure £150 from the launch plan's £100–£200 range; pause, scale and budget-move rules) by Fri 8 Jan. (raised by: paid-media-manager, marketing/paid/optimisation.md)
+- [ ] No prices in Round 1 ads until VAT is answered in the brief; "First 25 users free" only. Agreed? (raised by: paid-media-manager, marketing/paid/plan.md)
+- [ ] If a list of existing Create customers exists, should it be uploaded in Campaign Manager as an exclusion (never stored in this repository)? (raised by: paid-media-manager, marketing/paid/plan.md)
+- [ ] market-researcher: ad facts not yet in research, needed by Wed 16 Dec: LinkedIn CTA button labels, company size band and industry names, saved audience templates, audience expansion and Audience Network settings, retargeting audience minimum, ad scheduling, whether a scheduled campaign is reviewed when saved or when it starts, typical review times; Google ad rotation and pinning, ValueTrack `{keyword}`, final URL suffix, match-type behaviour, sitelink and callout limits, location options; cookie consent rules for ad tags (PECR). (raised by: paid-media-manager, marketing/paid/)
+
 ## Closed on 6 Dec 2026 (scope change)
 
 - [x] Website copy flags: the website is built in Bubble and approved by Dave. The raised items are kept in `marketing/archive/flags-website-and-outbound.md`. Any that still matter for press or ads (for example the science references, or the press page address) should be raised again here by the teammate who needs them.
