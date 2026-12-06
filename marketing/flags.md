@@ -142,7 +142,7 @@ Priority order only: social handles (press kit, Product Hunt, social calendar); 
 ## Raised by community-launch-manager (6 Dec)
 
 Product Hunt (needed by Fri 18 Dec unless stated):
-- [ ] Pick the Product Hunt tagline (EXP-R1-26): A "Your people, measurably better at what matters." (recommended), B "Competent, not just trained.", C both lines joined, or D the vision line. See marketing/community/product-hunt/listing.md. (raised by: community-launch-manager, product-hunt/listing.md)
+- [x] ~~Pick the Product Hunt tagline (EXP-R1-26): A "Your people, measurably better at what matters." (recommended), B "Competent, not just trained.", C both lines joined, or D the vision line. See marketing/community/product-hunt/listing.md. (raised by: community-launch-manager, product-hunt/listing.md)~~ Superseded: tagline D withdrawn; see the brand-reviewer entry "choose A, B or C".
 - [ ] Hunter: research says Product Hunt sees no advantage in a third-party hunter. Agree that David hunts it himself, with Aidan as a maker, and that David posts the maker comment? (raised by: community-launch-manager, product-hunt/prep-checklist.md)
 - [ ] David and Aidan to approve the maker comment as their words, and decide whether to add one personal line of their own. (raised by: community-launch-manager, product-hunt/maker-comment.md)
 - [ ] Is a scheduled Product Hunt launch publicly visible before its day? If yes, don't schedule until it can't break "no public announcement before L". [VERIFY on producthunt.com] (raised by: community-launch-manager, product-hunt/prep-checklist.md)
@@ -239,3 +239,11 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] CO-15 (launch pricing post): keep "Self-serve: sign up and start, no sales call needed." alongside "First 25 users free"? Currently dropped. (social/linkedin-posts.md)
 - [ ] For growth-lead: reword EXP-R1-24's hypothesis as a comparison of angle families. (growth/experiments.md)
 - [ ] Who swaps the pre-launch press fact sheet for the launch one at 08:00 GMT on 12 Jan? (pr-manager, press/press-kit.md)
+
+## Raised by brand-reviewer on the Product Hunt re-review (6 Dec)
+
+- [ ] r/humanresources: a human sends the draft to the moderators, or uses a designated vendor thread, before posting. (community/communities/r-humanresources.md)
+- [ ] Reply guide: an answer for "How much is it paid monthly?" (linked to the monthly free-25 question in the brief). (community/product-hunt/reply-guide.md)
+- [ ] Approve linking to the Product Hunt listing from social posts (CO-10, DL-05, AB-05) and from the launch-day runbook's announcement lines, and supply the URL. (social/, community/product-hunt/launch-day-runbook.md)
+- [x] Ruling: the gallery's closing image may not use the vision or story line as its headline (it's part of the listing). It becomes "Get started free." or is dropped. (brand-reviewer)
+

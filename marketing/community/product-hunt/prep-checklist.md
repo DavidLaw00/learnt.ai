@@ -5,7 +5,7 @@ Brief sections used: Our story (founders), Calls to action (including "Before la
 Research used: marketing/research/launch-sites.md, marketing/research/calendar.md (both checked 2026-12-05); marketing/seo/tracking-plan.md; marketing/growth/taxonomy.md; marketing/social/founder-profiles.md; marketing/creative/briefs/product-hunt-gallery.md
 Experiment: EXP-R1-26 (tagline decision)
 Launch timing: pre-launch (preparation for launch day)
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: ready for human
 
 # Product Hunt: preparation checklist
 
