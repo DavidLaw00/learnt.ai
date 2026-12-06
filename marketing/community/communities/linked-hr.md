@@ -1,5 +1,5 @@
 Purpose: A prepared, value-first question for the Linked:HR LinkedIn group, on hold until a human reads the group's rules.
-Audience: CEO, MD or senior leader (primary); Head of L&D (primary); HR leaders who report to them
+Audience: CEO, MD or senior leader (primary); Head of L&D (primary)
 Channel / placement: LinkedIn group, Linked:HR (`COMM`, proposed slug `linked-hr`)
 Brief sections used: The problem Embed solves, Hopes and fears (Head of L&D row), Proof (Tatel & Ackerman, 2025), Voice and style
 Research used: marketing/research/communities.md (checked 2026-12-05): Linked:HR row; platform-wide rules for LinkedIn groups

@@ -1,5 +1,5 @@
 Purpose: Plan for Hacking HR: on hold until a human reads its rules, with a prepared question on people's capability as AI changes the work.
-Audience: CEO, MD or senior leader; Head of L&D (HR, talent and HR tech community)
+Audience: CEO, MD or senior leader (primary); Head of L&D (primary)
 Channel / placement: Hacking HR community (`COMM`, proposed slug `hacking-hr`)
 Brief sections used: Vision (What we believe, approved lines), Hopes and fears (CEO and Head of L&D rows; rules), Voice and style
 Research used: marketing/research/communities.md (checked 2026-12-05), Hacking HR row

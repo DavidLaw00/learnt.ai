@@ -1,5 +1,5 @@
 Purpose: Plan for the SHRM online community (SHRM Labs): low priority and on hold until a human reads its promotion rules.
-Audience: Head of L&D; HR leaders (US)
+Audience: Head of L&D (primary)
 Channel / placement: SHRM community / SHRM Labs community (`COMM`, proposed slug `shrm`)
 Brief sections used: The problem Embed solves, Voice and style, Open questions (US prices and spelling)
 Research used: marketing/research/communities.md (checked 2026-12-05), SHRM row

@@ -1,5 +1,5 @@
 Purpose: Ready answers for likely Product Hunt questions, taken only from the brief, plus holding replies for everything the brief doesn't answer and a way to handle criticism calmly.
-Audience: Internal (whoever is on the reply rota); the answers are written for Product Hunt commenters, who may be makers, a CEO, MD or senior leader, a Head of L&D, or a risk, compliance or assurance lead
+Audience: Internal (the reply rota). Replies written for: CEO, MD or senior leader (primary); Head of L&D (primary); Risk, compliance or assurance lead
 Channel / placement: Product Hunt comments (also usable for launch-site and community replies, within each place's rules)
 Brief sections used: Embed at a glance, Pricing, The problem Embed solves, The product, Getting started, Proof (all claims and rules for evidence), Security and data (all), Healthcare customers, Vision and What we believe, Hopes and fears, Our story, Audience ("Who it suits best right now"), Calls to action, Guardrails, Voice and style, Open questions
 Research used: marketing/research/launch-sites.md (checked 2026-12-05): Product Hunt's rules on spam and self-promotion in comments

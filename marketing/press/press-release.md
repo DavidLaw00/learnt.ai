@@ -2,7 +2,7 @@ Purpose: The launch press release for Embed by Learnt.ai, sent under embargo to 
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
 Channel / placement: Press: release by email on request (wave 1), release submission routes (wave 2), published from L at `[HUMAN: press page address; not in the brief's key links]`
 Brief sections used: Vision, What we believe, Approved vision lines, Our story, The founders, Approved story lines, Embed at a glance, Pricing, The problem Embed solves, The product, Getting started, Proof (Tatel & Ackerman, 2025; Dunlosky and colleagues, 2013), Calls to action, Names, links and company details
-Research used: none (embargo time aligned with `marketing/research/calendar.md` and the launch plan)
+Research used: `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion; `[VERIFY]` there), `marketing/research/calendar.md`, both checked 2026-12-05.
 Experiment: none (always-on press links: `BASE`)
 Launch timing: post-launch (sent before launch under embargo)
 Status: in review
@@ -35,7 +35,7 @@ Organisations can't see whether their people can actually do what matters, and w
 
 Research on forgetting puts a number on it. "A 2025 review of 457 reports on practical skills estimated that, with no use, half of the accuracy people gained in training was lost after about six and a half months." (Tatel & Ackerman, 2025)
 
-Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading. "Of ten common learning techniques reviewed, spreading practice over time was one of only two rated high value. Re-reading and highlighting were rated low value." (Dunlosky and colleagues, 2013) This research is about the methods Embed uses; it is not a study of Embed. Every source is listed at https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co
+Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading. "Of ten common learning techniques reviewed, spreading practice over time was one of only two rated high value. Re-reading and highlighting were rated low value." (Dunlosky and colleagues, 2013) This research is about the methods Embed uses; it is not a study of Embed. Every source is listed at https://learnt.ai/embed-science?utm_source=press-release&utm_medium=press&utm_campaign=base_press_all&utm_content=all_gen_proof_science_x_co `[VERIFY: the live science page lists every source, before the release is sent on 14 or 16 Dec. If it does not, use "The research is summarised at ..." instead.]`
 
 ### Why now
 
