@@ -1,7 +1,7 @@
 Purpose: Brief for the Product Hunt thumbnail and gallery: the order of the images, the single message of each, on-image text, layout, specs and alt text.
 Audience: Mixed (Product Hunt's makers and early adopters), written so a CEO, MD or senior leader or a Head of L&D who clicks through also gets it
 Channel / placement: Product Hunt launch page: thumbnail, gallery, video slot
-Brief sections used: Vision (approved lines), Our story (approved lines), Embed at a glance, The problem Embed solves, The product, Getting started, Proof (Tatel & Ackerman, 2025; science intro), Messaging (approved lines, message by job), Calls to action, Voice and style, Guardrails, Open questions
+Brief sections used: Embed at a glance, The problem Embed solves, The product, Getting started, Proof (Tatel & Ackerman, 2025; science intro), Messaging (approved lines, message by job), Calls to action, Voice and style, Guardrails, Open questions. Vision ("Using the vision in copy") and Our story ("How to tell it") are used only for the rule that keeps them off the gallery; no vision or story line appears on any image
 Research used: marketing/research/launch-sites.md (checked 2026-12-05): thumbnail, gallery and video specs, all [VERIFY]
 Experiment: none for the gallery. Sits beside EXP-R1-26 (Product Hunt tagline, `community-launch-manager`); the gallery stays the same whichever tagline is chosen
 Launch timing: post-launch (live from Tuesday 12 January 2027, 08:01 UK / 12:01 am PST `[VERIFY: launch-sites.md]`)
