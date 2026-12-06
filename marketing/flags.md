@@ -232,3 +232,9 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] Test rules: confirm the winner thresholds (20% gap, 20% guardrail, significance check?), click-through as the Round 1 decision measure, and the switch of EXP-R1-21 variant B to the shorter "B-alt". (paid/testing.md; growth-lead)
 - [ ] Who applies the weekly optimisation rules once ads are live? (paid/optimisation.md)
 - [ ] For market-researcher: LinkedIn frequency reporting and auction behaviour for same-audience campaigns; TidyCal redirect after booking; conversion counting and attribution windows on both platforms; LinkedIn and Google tag set-up; URL rules for retargeting audiences. (paid/tracking-needs.md)
+
+## Raised by social-media-manager after review fixes (6 Dec)
+
+- [ ] Founder-post test (EXP-R1-24): if both founders' profiles aren't live by Tue 15 Dec, the whole test moves to January. Agreed? (social/calendar.md)
+- [ ] CO-15 (launch pricing post): keep "Self-serve: sign up and start, no sales call needed." alongside "First 25 users free"? Currently dropped. (social/linkedin-posts.md)
+- [ ] For growth-lead: reword EXP-R1-24's hypothesis as a comparison of angle families. (growth/experiments.md)

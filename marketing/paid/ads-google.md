@@ -50,7 +50,7 @@ Used across ad groups. Each is the brief's wording or a direct excerpt of it.
 | SD2 | About 20 minutes to set up. First 25 users free. Get started free. | 66 | Message by job, "Remove friction" and "Close" |
 | SD3 | A few minutes a week of practice on what matters, timed so it sticks. | 69 | Message by job, "Explain how" |
 | SD4 | Built from what you already have: PDF, PowerPoint, text or your own words. | 74 | Embed at a glance, Content |
-| SD5 | Backed by spacing and recall research, linked to every source. | 62 | Message by job, "Prove it" `[VERIFY: the live science page links every source; brand-reviewer raised this on 5 Dec]` |
+| SD5 | Backed by spacing and recall research, linked to every source. | 62 | Message by job, "Prove it" `[VERIFY: by Fri 18 Dec, https://learnt.ai/embed-science links every source; if not, use the fallback in section 6]` |
 | SD6 | Capability reinforcement and assurance, working alongside your LMS. | 67 | Guardrails ("Instead" wording) |
 | SD7 | AI drafts, a person approves every question. | 44 | Guardrails |
 
@@ -70,7 +70,7 @@ Campaign `EXP-R1-23_G-PAID_UK`, ad group `RISK_COMP`. Landing page https://learn
 |---|---|---|---|---|
 | Headline 1 (pinned) | Backed by science | 17 | About 20 minutes to set up | 26 |
 | Headline 2 (pinned) | Spacing and recall research | 27 | First 25 users free | 19 |
-| Description 1 (pinned) | Backed by spacing and recall research, linked to every source. | 62 | About 20 minutes to set up. First 25 users free. Get started free. | 66 |
+| Description 1 (pinned) | Backed by spacing and recall research, linked to every source. (fallback: "Backed by science." 17; section 6) | 62 | About 20 minutes to set up. First 25 users free. Get started free. | 66 |
 
 Brief sources: A, Messaging approved line 8 and Message by job "Prove it" (H2 is an excerpt of it). B, Message by job "Remove friction" and "Close"; Embed at a glance.
 
@@ -161,7 +161,7 @@ Landing page: https://learnt.ai/embed-cyber-security. Paths: `cyber` (5) / `awar
 
 | Type | Line | Chars | Source |
 |---|---|---|---|
-| Headline | Annual awareness doesn't last | 29 | Use cases, Cyber angle ("Once-a-year awareness doesn't last."), shortened to fit 30: **brand-reviewer to confirm "Annual" for "Once-a-year"** |
+| Headline | Annual awareness doesn't last | 29 | Use cases, Cyber angle ("Once-a-year awareness doesn't last."), shortened to fit 30; "Annual" approved by `brand-reviewer` (`reviews/paid-pack.md`, Ruling 2) |
 | Headline | Short, regular scenarios | 24 | Same angle |
 | Headline | Keep people sharp | 17 | Same angle |
 | Headline | No more than 3 minutes a week | 29 | S7 |
@@ -265,7 +265,7 @@ Landing page: https://learnt.ai/embed-culture-and-values. Paths: `values` (6). D
 | Description | A few minutes a week of practice on what matters, timed so it sticks. | 69 | SD3 |
 | Description | About 20 minutes to set up. First 25 users free. Get started free. | 66 | SD2 |
 
-Ad name `COMPL_SIGNUP_X` (closest angle code: knowing the values vs living them `[growth-lead: confirm the code]`). Final URL: https://learnt.ai/embed-culture-and-values?utm_source=google&utm_medium=cpc&utm_campaign=base_g-paid_uk&utm_content=ceo_cult_compl_signup_x_co&utm_term={keyword}
+Ad name `COMPL_SIGNUP_X` (closest angle code: knowing the values vs living them `[VERIFY: growth-lead to confirm angle code for CEO_CULT]`). Final URL: https://learnt.ai/embed-culture-and-values?utm_source=google&utm_medium=cpc&utm_campaign=base_g-paid_uk&utm_content=ceo_cult_compl_signup_x_co&utm_term={keyword}
 
 ---
 
@@ -282,21 +282,29 @@ Copy is the same as the UK ads: British English and no prices, as the brief requ
 
 ## 4. Assets (sitelinks and callouts)
 
-Asset text limits are **not in research** `[VERIFY: sitelink and callout limits, Google Ads Help]`. Proposed, from the brief's link table and approved wording, for every campaign:
+Asset text limits are **not in research** `[VERIFY: sitelink and callout limits, Google Ads Help]`. Proposed, from the brief's link table and approved wording:
 
-| Asset | Text | Chars | Links to |
-|---|---|---|---|
-| Sitelink | See the science | 15 | https://learnt.ai/embed-science |
-| Sitelink | How it works | 12 | https://learnt.ai/embed-how-it-works |
-| Sitelink | Getting started | 15 | https://learnt.ai/embed-getting-started |
-| Sitelink | Pricing | 7 | https://learnt.ai/pricing |
-| Sitelink (secondary) | Book a demo | 11 | https://app.learnt.ai/book-a-demo |
-| Callout | First 25 users free | 19 | |
-| Callout | Self-serve | 10 | |
-| Callout | No sales call needed | 20 | |
-| Callout | Built from what you have | 24 | |
+| Asset | Text | Chars | Links to | Campaigns |
+|---|---|---|---|---|
+| Sitelink | See the science | 15 | https://learnt.ai/embed-science | All |
+| Sitelink | How it works | 12 | https://learnt.ai/embed-how-it-works | All |
+| Sitelink | Getting started | 15 | https://learnt.ai/embed-getting-started | All |
+| Sitelink | Pricing | 7 | https://learnt.ai/pricing | **UK only, and only if VAT is answered in the brief by Tue 12 Jan** (see below). Never in `BASE_G-PAID_US`. |
+| Sitelink (secondary) | Book a demo | 11 | https://app.learnt.ai/book-a-demo | All |
+| Callout | First 25 users free | 19 | | All (subject to the free-offer gate, section 6) |
+| Callout | Self-serve | 10 | | All |
+| Callout | No sales call needed | 20 | | All |
+| Callout | Built from what you have | 24 | | All |
 
-Sitelinks carry the same UTMs as their campaign, with the offer slot set to `science`, `site` or `demo` as fits, and the ad group's other slots (for example `risk_comp_proof_science_a_co`) `[VERIFY with seo-conversion-specialist: sitelink-level tagging]`.
+**Pricing sitelink.** The pricing page shows prices in pounds while two of the brief's open questions are unanswered. So:
+- **US (`BASE_G-PAID_US`, G9 and G10):** no Pricing sitelink until the brief answers whether US audiences see pounds or US dollars.
+- **UK:** the Pricing sitelink is added only if VAT is answered in the brief by Tue 12 Jan. If it isn't, the UK campaigns launch without it. `[HUMAN: Dave, VAT answer in the brief before the Pricing sitelink goes on]` (flags.md, brand-reviewer paid pack, "Google Pricing sitelink").
+
+**Sitelink tagging: variant-neutral, never `_a_` or `_b_`.** Sitelinks are campaign- or ad-group-level assets, shared by every ad in the ad group, so in G1 they're shown with both EXP-R1-23 ads. A sitelink tagged with one variant's slots would credit the other variant's sitelink clicks to it. Two options, in order of preference:
+1. **Final URL suffix:** leave sitelink URLs untagged and set each ad's UTMs through a final URL suffix, so a sitelink click carries the tags of the ad it was shown with `[VERIFY: Google Ads Help, whether an ad-level final URL suffix applies to sitelink clicks]`.
+2. **Variant-neutral tags** if option 1 doesn't work: the angle and variant slots take a shared value (never `proof` or `ease`, never `a` or `b`), with the exact codes set by `seo-conversion-specialist` and `growth-lead` `[VERIFY: seo-conversion-specialist / growth-lead to set the angle and variant slots for shared assets]`. Sitelink clicks are then reported for the ad group as a whole, not by variant.
+
+Either way, auto-tagging stays on, and sitelink clicks in G1 are reported as shared, not as A or B.
 
 ---
 
@@ -311,17 +319,29 @@ Sitelinks carry the same UTMs as their campaign, with the offer slot set to `sci
 | Ad rotation (G1) | Rotate evenly `[VERIFY]` | Needed for EXP-R1-23 |
 | Auto-tagging | On, as well as UTMs | Taxonomy rule 5 |
 | Conversions | `account_created` primary; `demo_booked` secondary (`tracking-needs.md`) | |
-| Schedule | UK: on from 08:00 UK on 12 Jan (brand) and about 09:00 (non-brand). US: 08:00 Eastern. | `plan.md` section 8 |
+| Status until switch-on | **Paused**, not enabled with a future start date. A human switches each campaign on at the time in `plan.md` section 8. | Stops anything serving before the embargo lifts or before sign-up is tested |
+| Schedule | UK: brand (G5) and non-brand switched on together, about 09:00 UK on 12 Jan, **only after** a human has completed a test sign-up on the live route. US: about 13:00 UK (08:00 Eastern). | `plan.md` section 8 |
 | Shared negative list | `keywords.md` section 3, applied to every campaign | |
 
 ---
 
-## 6. Checks before submitting to `brand-reviewer`
+## 6. Gates before the build (Fri 18 Dec)
+
+| Gate | Check | If it fails |
+|---|---|---|
+| **Science page (SD5)** | Confirm by Fri 18 Dec, before the build, that https://learnt.ai/embed-science links every source `[VERIFY: web owner or seo-conversion-specialist, on the live page]`. | Replace SD5 with "Backed by science." (17 characters; Messaging, approved line 8) in the description pool, EXP-R1-23 variant A's pinned description 1 and G9 (which reuses A's copy), **before the test starts**. Never change it mid-test. Variant A's headline 1 is then the same words without the full stop; that's acceptable, as A's other pinned lines still differ from B's. |
+| **Free offer** | Dave confirms "First 25 users free" has no condition a reader would need to know (`reviews/paid-pack.md`, Ruling 3) `[HUMAN: Dave, free-offer condition]`. | Add the condition in the brief's words once it's in the brief, or remove S4, SD2's "First 25 users free.", the callout and EXP-R1-23 B's headline 2 and description 1. If B loses its pinned lines, EXP-R1-23 needs a new B from `growth-lead` before it starts. |
+| **Pricing sitelink** | VAT answered in the brief (UK); US prices answered in the brief (US). | Leave the Pricing sitelink out (section 4). |
+
+## 7. Checks before submitting to `brand-reviewer`
 
 - [x] Every headline 30 characters or fewer, every description 90 or fewer, every path 15 or fewer
-- [x] Every line traced to the brief; excerpts noted; one shortening flagged (G4 "Annual")
+- [x] Every line traced to the brief; excerpts noted; one shortening (G4 "Annual"), approved in Ruling 2
 - [x] No prices, VAT, monthly terms, customers, percentages, "proven", competitors, integrations or dates
 - [x] Problem lines pinned to description 1 where the answer must follow
 - [x] Book a demo only as a sitelink, never in a headline
 - [x] Experiment ID or `BASE` on every ad; full taxonomy UTMs
+- [x] Sitelinks tagged variant-neutral or through a final URL suffix, never `_a_` or `_b_`
+- [x] Pricing sitelink never in US campaigns; in UK only if VAT is answered in the brief
+- [x] Fallback for SD5 set, to apply before EXP-R1-23 starts
 - [ ] Pinning, rotation and ValueTrack confirmed in Google Ads Help `[VERIFY]`

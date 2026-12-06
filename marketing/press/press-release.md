@@ -5,7 +5,7 @@ Brief sections used: Vision, What we believe, Approved vision lines, Our story, 
 Research used: `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion; `[VERIFY]` there), `marketing/research/calendar.md`, both checked 2026-12-05.
 Experiment: none (always-on press links: `BASE`)
 Launch timing: post-launch (sent before launch under embargo)
-Status: in review
+Status: in review (resubmitted 6 Dec after first review: Research used corrected; `[VERIFY]` added to "Every source is listed")
 
 ---
 

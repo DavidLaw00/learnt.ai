@@ -42,3 +42,43 @@ Checks that passed (no action): every post is value-first with no Embed name, no
 1. **"1. A human reads the community's current rules first, ... If the rules forbid it, or are unclear, don't post."**
    - It doesn't cover communities where the rules require moderator approval for business or solicitation posts (see above).
    - Fix: add "Where the rules require moderator or admin approval for business posts, the poster sends the draft to the mods first and posts only with their agreement."
+
+---
+
+## Re-review, 6 Dec
+
+Reviewed again from the start, against the brief, `CLAUDE.md` (Rule 4), `marketing/research/communities.md` (checked 2026-12-05) and the current `marketing/flags.md`.
+
+| File | Verdict | Status |
+|---|---|---|
+| `README.md` | **Ready** | set to `ready for human` |
+| `ld-shakers.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `r-instructionaldesign.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `r-humanresources.md` | **Not ready** (blocked: rules not recorded, plus one edit) | stays `in review` (on hold) |
+| `linked-hr.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `learning-education-training-professionals.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `cipd-community.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `hacking-hr.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+| `shrm-community.md` | **Not ready** (blocked: rules not recorded) | stays `in review` (on hold) |
+
+**Headers confirmed.** All eight community files have:
+- an audience from the brief's table
+- "Experiment: none (`BASE`)"
+- "Launch timing: post-launch", with a date after L and "only once rules are confirmed" where the rules weren't found
+- a status that says the file is on hold until the rules are read.
+
+**Mods-first steps confirmed.**
+- `README.md` rule 1 adds the moderator or admin approval step, and a designated vendor thread where one exists.
+- `r-instructionaldesign.md` asks the mods first, posts only with a yes, and messages them by Fri 15 Jan. Its status line says so.
+- `r-humanresources.md` asks the mods first, or uses a designated vendor thread, and skips if vendor posts are banned.
+- All three keep "We don't ask to promote Embed."
+
+**The blocking issue still stands** for all eight posts. No community's rules are recorded from the community itself yet. Re-review each post once market-researcher records the rules in `marketing/research/communities.md`.
+
+### r-humanresources.md: fix when resubmitting
+
+1. **"Disclosure: I work at Learnt.ai. No product, no links, just interested in how others handle this."**
+   - The disclosure is misleading. Learnt.ai has a product that addresses this exact question, and "No product" can be read as saying it doesn't. Rule 4 requires honest disclosure.
+   - Fix: use the same wording as `r-instructionaldesign.md`: "Disclosure: I work at Learnt.ai, so I have an interest in this. Not selling anything here, no links."
+
+New flag needed (not yet in `marketing/flags.md`): the r/humanresources mods-first step needs a human, like the existing r/instructionaldesign flag under "Raised by brand-reviewer on the Product Hunt and community pack".

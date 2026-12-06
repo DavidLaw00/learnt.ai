@@ -1,6 +1,6 @@
 Purpose: Wave 3 post-launch sector pitch to UK health and safety, cyber security and healthcare workforce titles: competent, not just trained, from David's competence-assurance background.
 Audience: Risk, compliance or assurance lead; Operations leader (through sector titles' readers)
-Channel / placement: Press: email per published route in `media-list.md` (wave 3: SHP, a Computer Weekly reporter on the security beat, Infosecurity Magazine op-ed route, HSJ news team)
+Channel / placement: Press: email per published route in `media-list.md` (wave 3: SHP, a Computer Weekly reporter on the security beat, HSJ news team; wave 3B from Thu 21 Jan: Infosecurity Magazine op-ed route)
 Brief sections used: The founders (David Law), approved story line 4, The problem ("Completion isn't capability"), Use cases (Health and safety, Cyber security), The product (Scenarios, Drift and risk, Evidence trail), Guardrails (support audits and assurance; no compliance promises), Proof (Martinengo and colleagues, 2024, word for word), Healthcare customers, Embed at a glance
 Research used: `marketing/research/publications.md` rows 28, 36, 39, 45 (checked 2026-12-05)
 Experiment: none (sector pitches are outside EXP-R1-25; links use `BASE`)

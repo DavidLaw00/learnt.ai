@@ -5,7 +5,7 @@ Brief sections used: Our story, The problem Embed solves, Audience, Use cases (a
 Research used: `marketing/research/publications.md` (checked 2026-12-05 by market-researcher; re-read by pr-manager on Sun 6 Dec 2026, 54 rows, unchanged; re-check the file before sending in case rows are added), `marketing/research/calendar.md` (checked 2026-12-05)
 Experiment: EXP-R1-25 (version A `STORY` / B `FADE` assigned per row for wave 1 news pitches)
 Launch timing: both
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 # Media list
 
@@ -19,7 +19,7 @@ Status: in review
 
 ## Key
 
-- **Wave:** 0 = first look (Mon 14 Dec); 1N = embargoed news pitch (Wed 16 Dec); 1C = comment or byline pitch (Wed 16 Dec, no embargo, no launch news); 2 = release to a submission route on L (Tue 12 Jan); 3 = sector pitch (L+1 to L+3); 3B = byline offer after L, only if the December news pitch drew no interest; H = hold (no route, or no fit).
+- **Wave:** 0 = first look (Mon 14 Dec); 1N = embargoed news pitch (Wed 16 Dec); 1C = comment or byline pitch (Wed 16 Dec, no embargo, no launch news); 2 = release to a submission route on L (Tue 12 Jan); 3 = sector pitch (L+1 to L+3); 3B = byline offer after L, only if the earlier news approach (the December pitch, or for Infosecurity Magazine the wave 2 release) drew no interest; H = hold (no route, or no fit).
 - **One approach per title at a time.** No title gets a news pitch and a byline offer in the same week.
 - **Ver.:** EXP-R1-25 version for wave 1 news pitches. A = `STORY`, B = `FADE`. "–" = not in the test.
 - **Slug:** `utm_source` for links given to this outlet (taxonomy: `{outlet-slug}`).
@@ -73,12 +73,12 @@ Status: in review
 
 | # (pubs) | Publication | Mkt | Use case | Slug | Wave | Angle | Beat or section | Route (as published) | Lead time and watch-outs | Byline | Named | Conf. | Source (checked 2026-12-05) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 34 | Compliance Week | US | Compliance | `compliance-week` | 3 | 3 | Compliance, ethics | editor@complianceweek.com (outside contributions from in-house practitioners) | Bylines from in-house executives only, "no vendors" (Cision `[VERIFY]`). No "blatant promotional content". **Pitch news, not a byline** | – | Not listed | A | https://www.complianceweek.com/editorial-submissions-media-inquiries/ |
+| 34 | Compliance Week | US | Compliance | `compliance-week` | **H** (wave 3 only once a news route is confirmed) | 3 | Compliance, ethics | editor@complianceweek.com (outside contributions from in-house practitioners) `[VERIFY: Compliance Week's route for vendor news, on complianceweek.com]` | **No confirmed route for vendor news: hold the wave 3 send until confirmed.** Bylines from in-house executives only, "no vendors" (Cision `[VERIFY]`). No "blatant promotional content". If confirmed, pitch news, not a byline. **Ask market-researcher** | – | Not listed | A | https://www.complianceweek.com/editorial-submissions-media-inquiries/ |
 | 35 | Corporate Compliance Insights | US | Compliance | `cci` | 2 (with byline offer) | 3 | **Vendor news section**; opinion | Invites GRC vendors to submit news for the vendor news section; vendor authors stay neutral. Writer guidelines PDF (May 2026) | One of few explicit vendor-news routes. The B4 opinion offer goes as one line in the wave 2 note; no separate wave 3 pitch | B4 | Not listed | A | https://www.corporatecomplianceinsights.com/vendor-authors/ |
 | 36 | SHP | UK | Health and safety | `shp` | 3 | 3 | Features, news | Contributor page: synopsis plus bullet points. Editor address uses an old domain `[VERIFY]` | Embargo not stated | B4 | Not listed | B | https://www.shponline.co.uk/shp-contributors-we-need-you |
 | 37 | IOSH Magazine | UK | Health and safety | `iosh-magazine` | H | 3 | Features, news | **Not found** for the magazine. IOSH press team is for IOSH itself | Bimonthly, published by Redactive. `[VERIFY]` | B4 | Not confirmed | C | https://iosh.com/press-contacts **Ask market-researcher** |
-| 38 | EHS Today | US | Health and safety | `ehs-today` | 3 (byline only) | 3 | Safety, training | Contributor guidelines: abstract first, exclusive, "not created by AI" | News route not found `[VERIFY]`. **Byline must be written by the founder, not drafted by AI** (see bylines.md) | B4 | Row 38 | A | https://www.ehstoday.com/EHSToday-Contributor-Guidelines |
-| 39 | Infosecurity Magazine | UK (global) | Cyber | `infosecurity-magazine` | 2 and 3 | 3 | News, op-eds | Releases: infosecurity.press@reedexpo.co.uk. Guest articles exclusive, 800 to 1,000 words, reviewed within a week | Domains differ between pages `[VERIFY]` | B6 | Row 39 | A | https://www.infosecurity-magazine.com/contact-us/; https://www.infosecurity-magazine.com/op-ed/ |
+| 38 | EHS Today | US | Health and safety | `ehs-today` | **H** (no team-drafted copy) | 3 | Safety, training | Contributor guidelines: abstract first, exclusive, "not created by AI" | News route not found `[VERIFY]`. **Requires copy not created by AI, so the team sends it nothing: no pitch, abstract or article.** David may send his own abstract through the guidelines `[HUMAN: decide]` | B4 (idea only; David writes it himself) | Row 38 | A | https://www.ehstoday.com/EHSToday-Contributor-Guidelines |
+| 39 | Infosecurity Magazine | UK (global) | Cyber | `infosecurity-magazine` | 2, then 3B from Thu 21 Jan | 3 | News, op-eds | Releases: infosecurity.press@reedexpo.co.uk. Guest articles exclusive, 800 to 1,000 words, reviewed within a week | Domains differ between pages `[VERIFY]`. **One approach at a time:** release on L only; the op-ed offer (B6) from Thu 21 Jan, only if the release drew no interest. It replaces the wave 2 follow-up; no follow-up to the op-ed offer | B6 | Row 39 | A | https://www.infosecurity-magazine.com/contact-us/; https://www.infosecurity-magazine.com/op-ed/ |
 | 40 | Dark Reading | US | Cyber | `dark-reading` | 2 | 3 | Products & Releases; Commentary | New-product releases to the editorial address; release embedded in the email, not attached | Commentary exclusive and unpaid. Address not seen `[VERIFY]` | B6 | Not listed | A | https://www.darkreading.com/cyberattacks-data-breaches/how-to-submit-a-column-to-dark-reading |
 | 41 | Cybersecurity Dive | US | Cyber | `cybersecurity-dive` | 3 | 3 | News, opinion | "Submit a tip", "Pitch a story"; opinion exclusive | Embargo not stated | B6 | Not listed | A | https://www.cybersecuritydive.com/feedback/ |
 | 42 | Selling Power | US | Sales | `selling-power` | H (Round 2) | 2 | Sales enablement | Email query, subject "Query for Selling Power Editors". No reply in 14 business days means no | Doesn't cover industry news. Feature or comment only. No follow-up | – | Not listed | A | https://sellingpower.com/submissions |
@@ -108,9 +108,9 @@ Status: in review
 | 1N embargoed news (EXP-R1-25) | 7 to 8 (A: HRreview, UKTN, BusinessCloud, plus Personnel Today if no first look; B: Learning News, HR Grapevine, Sifted, Startups.co.uk) | 5 to 6 (A: SHRM, HR Dive, VentureBeat; B: HR Executive, Training magazine, TechCrunch optional) | 0 | 12 to 14 |
 | 1C comment and byline | 5 (HR magazine, Training Journal, TrainingZone, HRZone, CMI) | 2 (Chief Learning Officer, Training Industry web) | 1 (UNLEASH) | 8 |
 | 2 release on L | 1 (Infosecurity) | 2 (CCI vendor news with byline line, Dark Reading) | 0 | 3 |
-| 3 sector | 4 (Computer Weekly, SHP, Infosecurity op-ed, HSJ) | 3 (Compliance Week, EHS Today byline abstract, Cybersecurity Dive) | 0 | 7 |
-| 3B byline after L (only if no news interest) | 1 (Sifted op-ed) | 2 (HR Executive, HR Dive opinion) | 0 | 3 |
-| H hold | 11 | 10 | 0 | 21 (incl. podcasts) |
+| 3 sector | 3 (Computer Weekly, SHP, HSJ) | 1 (Cybersecurity Dive) | 0 | 4 |
+| 3B byline after L (only if no news interest) | 2 (Sifted op-ed; Infosecurity op-ed from Thu 21 Jan) | 2 (HR Executive, HR Dive opinion) | 0 | 4 |
+| H hold | 11 | 12 (incl. Compliance Week until its route is confirmed; EHS Today) | 0 | 23 (incl. podcasts) |
 
 Version balance in wave 1N: UK 4 A / 4 B (if Personnel Today joins), US 3 A / 3 B (if TechCrunch is included). Directional only.
 
@@ -121,8 +121,9 @@ The pr-manager can't fill these from memory. Rows marked **Ask market-researcher
 1. Editorial route for **People Management** (row 1): the strongest UK HR title, currently unusable.
 2. Pitch routes for **HR Brew** (15), **Management Today** (29), **Business Leader** (30), **IOSH Magazine** (37), **Nursing Times** (46), **Fast Company Work Life** (33), **TLNT** (21) full page.
 3. Guest or pitch routes for the four podcasts (49 to 52).
-4. A **UK compliance trade title** with a confirmed route (research's gap: International Compliance Association, Thomson Reuters Regulatory Intelligence, Risk.net).
-5. A **UK sales** title, if any (none found).
-6. **Raconteur** 2027 Future of Work and HR special-report dates.
-7. Christmas closure and return dates for priority desks (none published; ask in pitches instead).
-8. VentureBeat's 2027 editorial calendar themes for January.
+4. **Compliance Week** (row 34): is there a published route for vendor news on complianceweek.com? The wave 3 send is held until confirmed.
+5. A **UK compliance trade title** with a confirmed route (research's gap: International Compliance Association, Thomson Reuters Regulatory Intelligence, Risk.net).
+6. A **UK sales** title, if any (none found).
+7. **Raconteur** 2027 Future of Work and HR special-report dates.
+8. Christmas closure and return dates for priority desks (none published; ask in pitches instead).
+9. VentureBeat's 2027 editorial calendar themes for January.

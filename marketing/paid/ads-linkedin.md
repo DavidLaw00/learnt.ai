@@ -1,9 +1,9 @@
 Purpose: LinkedIn ad copy for every campaign in `plan.md`: Round 1 test ads (EXP-R1-21, -22, -28), the optional pre-launch demo ad, retargeting, the aggressive-scenario Risk ad, and Round 2 drafts, with character counts, hypotheses, UTMs and creative concepts.
 Audience: Head of L&D (primary); CEO, MD or senior leader (primary); Risk, compliance or assurance lead; Operations leader
 Channel / placement: LinkedIn Sponsored Content, single image (desktop and mobile feed); LinkedIn website retargeting
-Brief sections used: Messaging (approved lines, Message by job), The problem Embed solves, Hopes and fears, Embed at a glance, Proof (Tatel & Ackerman, 2025; Roediger & Karpicke, 2006), Audience ("What to tell them"), Use cases, The product, Calls to action (including "Before launch"), Guardrails, Voice and style
+Brief sections used: Messaging (approved lines, Message by job), The problem Embed solves, Hopes and fears, Embed at a glance, Proof (Roediger & Karpicke, 2006), Audience ("What to tell them"), Use cases, The product, Calls to action (including "Before launch"), Guardrails, Voice and style
 Research used: `marketing/research/ad-platforms.md` (checked 2026-12-05): text limits, policies, CAP Code 3.7
-Experiment: EXP-R1-21 (variants A and B; variable: message); EXP-R1-22 (variant B; variable: audience; control shared with EXP-R1-21 A); EXP-R1-28 (variant B; variable: market; control shared with EXP-R1-21 A); `BASE` for pre-launch, retargeting and Risk; Round 2 IDs to be allocated by `growth-lead`
+Experiment: EXP-R1-21 (variants A and B, B being "B-alt"; variable: message); EXP-R1-22 (variant B; variable: audience; control shared with EXP-R1-21 A); EXP-R1-28 (variant B; variable: market; control shared with EXP-R1-21 A); `BASE` for pre-launch, retargeting and Risk; Round 2 IDs to be allocated by `growth-lead`
 Launch timing: both (section 3 is pre-launch; everything else post-launch)
 Status: in review
 
@@ -16,6 +16,8 @@ Status: in review
 **Character counts** include spaces and punctuation. "£" counts as one. Intro text is written as one paragraph, with no line breaks, so the count is exact.
 
 **CTA button.** LinkedIn offers a fixed list of button labels; the brief's "Get started free" isn't likely to be one. Use **Sign Up** for sign-up ads and **Request Demo** for the demo ad, or the nearest label `[VERIFY: button list in Campaign Manager; not in research]`. The brief's wording carries the action in the copy and on the landing page.
+
+**Go-live gate on "First 25 users free"** (`marketing/reviews/paid-pack.md`, Ruling 3; flags.md, brand-reviewer paid pack). The line is the brief's own wording and stays as written. It runs only once Dave confirms, before the build on Fri 18 Dec, that the free 25 has no condition a reader would need to know (such as a time limit or a payment-plan condition) `[HUMAN: Dave to confirm the free 25 has no significant condition]`. If a condition exists, it goes into the brief and the ads add it in the brief's words, or the line comes out.
 
 **Every line comes from the brief.** The source of each is named. Nothing in this file says "proven", gives a percentage about Embed, names a customer, sector, size, competitor, price, date, integration or delivery route, or promises compliance. No exclamation marks, no emoji, British English.
 
@@ -43,18 +45,19 @@ All four campaigns use the same headline and the same CTA button. Only the state
 | Field | Copy | Chars | Brief source |
 |---|---|---|---|
 | Ad name | `EXP-R1-21_LI-PAID_UK_LND_GEN_FADE_SIGNUP_B_CO` | | |
-| Introductory text | What people learn fades without use. Embed keeps what matters fresh. A 2025 review of 457 reports on practical skills estimated that, with no use, half of the accuracy people gained in training was lost after about six and a half months. Source: Tatel & Ackerman, 2025. | 269 (68 + 1 + 168 + 32) | The problem Embed solves (opening line); Voice and style "Do" example; Proof table, Tatel & Ackerman, 2025, word for word |
+| Introductory text | What people learn fades without use. Embed keeps what matters fresh. Backed by science. | 87 (36 + 1 + 31 + 1 + 18) | The problem Embed solves (opening line); Voice and style "Do" example; Messaging, approved line 8 |
 | Headline | First 25 users free. Up and running in about 20 minutes. | 56 | as A |
 | CTA button | Sign Up `[VERIFY]` | 7 | |
 | Image | Set 1, variant B: "What people learn fades without use. / Embed keeps what matters fresh." (LI-2) | | |
 | Landing page | https://learnt.ai/signup?utm_source=linkedin&utm_medium=paid-social&utm_campaign=exp-r1-21_li-paid_uk&utm_content=lnd_gen_fade_signup_b_co | | |
 
-**Hypothesis (EXP-R1-21, from the registry):** a completion-versus-capability message (A) earns more sign-ups per £100 from UK heads of L&D than a knowing-fades message backed by research (B). Problem framed as proof of impact vs problem framed as decay plus science.
+**Hypothesis (EXP-R1-21):** a completion-versus-capability message (A) earns more sign-ups per £100 from UK heads of L&D than a knowing-fades message, backed by science (B). Problem framed as proof of impact vs problem framed as decay.
 
-**Notes for `brand-reviewer` on B:**
-- B's intro is over the 150-character display guide. The first 150 characters show the angle and the start of the claim, and LinkedIn hides the rest behind "see more". The claim and its source sit together in one unbroken run, so nobody sees the source without the claim, but a reader might see part of the claim before expanding. If that isn't acceptable, use **B-alt**: "What people learn fades without use. Embed keeps what matters fresh. Backed by science." (87 characters: 36 + 1 + 31 + 1 + 18). B-alt drops the claim the registry asks for, so `growth-lead` must update EXP-R1-21's variant wording if B-alt is chosen.
-- Named confounder: B is longer than A because the claim must carry its source. Length can't be held equal without cutting approved wording.
-- The claim is about skills in general, from a review of other studies. It isn't presented as an Embed result.
+**Notes on B (B-alt, adopted per `marketing/reviews/paid-pack.md`, Ruling 1):**
+- Variant B is **B-alt**. Both intros (A 133, B 87) sit inside the 150-character display guide, so each shows in full with no "see more" fold, and length and truncation are not part of the test.
+- B no longer carries the Tatel & Ackerman, 2025 claim. The registry's EXP-R1-21 entry still asks for it: `growth-lead` to update variant B in `experiments.md` to B-alt (flags.md, brand-reviewer paid pack, "Test rules").
+- The Tatel & Ackerman, 2025 claim stays available for formats where it can be shown whole, with its source, inside the visible text (for example a document ad or a longer placement in Round 2).
+- "Backed by science." is the brief's approved line. It makes no claim about Embed's results.
 
 ### Variant B for EXP-R1-22: audience (CEO)
 
@@ -65,7 +68,7 @@ Same ad as variant A, word for word and image for image, shown to `ROLE_CEO` ins
 | Ad name | `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP_B_CO` | |
 | Introductory text | as variant A | 133 |
 | Headline | as variant A | 56 |
-| Image | LI-1 unchanged, renamed (LI-3) | |
+| Image | Asset LI-3 (LI-1 artwork unchanged). Upload files: `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP_B_CO_1200x628.png` and `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP_B_CO_1080x1350.png` | |
 | Landing page | https://learnt.ai/signup?utm_source=linkedin&utm_medium=paid-social&utm_campaign=exp-r1-22_li-paid_uk&utm_content=ceo_gen_compl_signup_b_co | |
 
 **Hypothesis (registry):** CEOs and MDs sign up at a lower cost than heads of L&D for the same ad, because the brief names the CEO as a primary buyer. Control: L1 (variant A of EXP-R1-21).
@@ -79,10 +82,12 @@ Same ad as variant A, shown to `ROLE_LND` in the US. British English and no pric
 | Ad name | `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP_B_CO` | |
 | Introductory text | as variant A | 133 |
 | Headline | as variant A | 56 |
-| Image | LI-1 unchanged, renamed (LI-3) | |
+| Image | Asset LI-3 (LI-1 artwork unchanged). Upload files: `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP_B_CO_1200x628.png` and `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP_B_CO_1080x1350.png` | |
 | Landing page | https://learnt.ai/signup?utm_source=linkedin&utm_medium=paid-social&utm_campaign=exp-r1-28_li-paid_us&utm_content=lnd_gen_compl_signup_b_co | |
 
 **Hypothesis (registry):** the same ad costs less per sign-up in the UK than in the US, because prices are in pounds and copy is in British English. Control: L1. Results are evidence for Dave's open question, never a reason to change prices or spelling without the brief.
+
+**One asset, distinct uploads.** L3 and L4 both use asset LI-3, the LI-1 artwork unchanged (`creative/asset-list.md`; `creative/briefs/linkedin-ads-set-1.md`, "Variants and file names"). Each upload is named from its own ad name, as above, so the build sheet can tell the two placements apart. The pixels are identical to LI-1; only the file name differs.
 
 ### Backup ad (all four hub campaigns)
 
@@ -109,7 +114,7 @@ Visitors to Embed pages in the last 30 days who didn't reach the sign-up confirm
 | R-B (Round 2) | Introductory text | Your people, measurably better at what matters. Up and running in about 20 minutes. First 25 users free. | 104 | Messaging, approved line 1; approved line 6; Embed at a glance |
 | | Headline | See what stuck, what slipped and what it did for the business. | 62 | Messaging, approved line 4 |
 
-**Hypothesis for Round 2:** for people who have already visited, a pure ease reminder (R-A) earns more sign-ups per £100 than an outcome-led reminder (R-B). Ease-led vs outcome-led. `[growth-lead: allocate a Round 2 ID]`
+**Hypothesis for Round 2:** for people who have already visited, a pure ease reminder (R-A) earns more sign-ups per £100 than an outcome-led reminder (R-B). Ease-led vs outcome-led. `[VERIFY: growth-lead to allocate the Round 2 ID in experiments.md]`
 
 ---
 
@@ -175,7 +180,7 @@ Audience `ROLE_LND`. Headline: "First 25 users free. Up and running in about 20 
 | L-C | `FEAR-AI` | AI is changing the work. Make sure your people change with it, and prove it. See what stuck, what slipped and what it did for the business. | 139 | Hopes and fears, L&D line; Messaging, approved line 4 | /signup |
 | L-D | `PROOF` | Being tested on material produced better long-term retention than studying it again. Source: Roediger & Karpicke, 2006. No more than 3 minutes a week. | 150 (84 + 35 + 1 + 30) | Proof table, Roediger & Karpicke, 2006, word for word; Messaging, approved line 7 | /signup (A) vs /embed-science (B) |
 
-**Hypotheses:** L-C vs the Round 1 winner (`COMPL` or `FADE`) tests whether L&D leaders respond to the AI framing. L-D is the ad for **EXP-R1-27** (offer: Get started free vs See the science as the destination, same copy). The registry lists EXP-R1-27 as a Round 2 candidate; `growth-lead` decides its ID. The science link for variant B would be https://learnt.ai/embed-science?utm_source=linkedin&utm_medium=paid-social&utm_campaign=exp-r1-27_li-paid_uk&utm_content=lnd_gen_proof_science_b_co `[growth-lead: confirm ID for Round 2]`.
+**Hypotheses:** L-C vs the Round 1 winner (`COMPL` or `FADE`) tests whether L&D leaders respond to the AI framing. L-D is the ad for **EXP-R1-27** (offer: Get started free vs See the science as the destination, same copy). The registry lists EXP-R1-27 as a Round 2 candidate. The taxonomy builds IDs as `EXP-R{round}-{nn}`, so running it in Round 2 under `exp-r1-27` would break the round slot; `growth-lead` decides whether it keeps that ID or gets a Round 2 one. The science link for variant B, shown with the current ID, would be https://learnt.ai/embed-science?utm_source=linkedin&utm_medium=paid-social&utm_campaign=exp-r1-27_li-paid_uk&utm_content=lnd_gen_proof_science_b_co `[VERIFY: growth-lead to allocate the Round 2 ID in experiments.md; update the campaign slot of this link to match]`.
 
 ### 5c. Operations leader: health and safety (consideration)
 
@@ -200,5 +205,8 @@ Audience `ROLE_OPS`. Landing page https://learnt.ai/embed-health-and-safety. Hea
 - [x] Fear lines always followed by hope and an action
 - [x] British English; no exclamation marks, emoji or banned words
 - [x] Every ad has an experiment ID or `BASE`, and a full taxonomy UTM
+- [x] EXP-R1-21 B is B-alt (87 characters); every intro in a test is within 150 characters
+- [x] L3 and L4 uploads have distinct file names built from their ad names
+- [ ] "First 25 users free" gate cleared by Dave before the Fri 18 Dec build `[HUMAN: Dave, free-offer condition]`
 - [ ] Intro and headline maximums confirmed in Campaign Manager `[VERIFY]`
 - [ ] CTA button labels confirmed `[VERIFY]`

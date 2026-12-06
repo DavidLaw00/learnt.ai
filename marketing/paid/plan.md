@@ -17,10 +17,10 @@ Owner: `paid-media-manager`. Written Sunday 6 December 2026. Copy: `ads-linkedin
 
 ## 1. The short version
 
-- **Recommended: the standard scenario.** £6,250 of the £10,000 on paid media `[HUMAN: budget]`: LinkedIn 56%, Google Search 32%, LinkedIn retargeting 12%. About 80% UK and 20% US.
+- **Recommended: the standard scenario.** £6,250 of the £10,000 on paid media `[HUMAN: budget]`: LinkedIn 56%, Google Search 32%, LinkedIn retargeting 12%. By market: UK 67.4%, US 20.6%, retargeting (UK and US together) 12%. On LinkedIn, 75/25 UK/US across the four hub campaigns, 77.5/22.5 with the pre-launch campaign (section 6).
 - **One LinkedIn test design, three answers.** A single control campaign (heads of L&D, UK, `COMPL` angle) is shared by three one-change campaigns: a different message (EXP-R1-21), a different audience (EXP-R1-22, CEOs) and a different market (EXP-R1-28, US). Four campaigns answer three questions. This needs `growth-lead` to accept a shared control (section 4).
 - **Google tests one thing:** `PROOF` vs `EASE` headlines for compliance searches (EXP-R1-23). Other use-case ad groups run as `BASE` to learn search terms.
-- **Everything is built before the break and switched on Tue 12 Jan,** after a human has made a test sign-up on the live route. The optional pre-launch demo campaign (5 to 11 Jan) is Dave's call.
+- **Everything is built paused before the break, and a human switches each campaign on by hand on Tue 12 Jan,** after a test sign-up on the live route. That includes brand search. The optional pre-launch demo campaign (5 to 11 Jan) is Dave's call.
 - **Be honest about sample size.** At published click costs, each LinkedIn campaign buys roughly 80 to 110 clicks in Round 1. That is enough for click-level reads, not for calling winners on sign-ups. Round 1 gives directional results. The reserve pays to confirm them in Round 2.
 
 ---
@@ -79,7 +79,7 @@ Names follow `marketing/growth/taxonomy.md` section 4 exactly. Every link carrie
 | # | Campaign (taxonomy name) | Audience | What it changes from the control | Angle and stage | Landing page | Timing | Runs in |
 |---|---|---|---|---|---|---|---|
 | L1 | `EXP-R1-21_LI-PAID_UK_LND_GEN_COMPL_SIGNUP` (**shared control, variant A**) | `ROLE_LND` + `FOCUS_SIZE` + `GEO_UK` | none: this is the control | `COMPL`, consideration | https://learnt.ai/signup | 12 to 22 Jan | All three scenarios |
-| L2 | `EXP-R1-21_LI-PAID_UK_LND_GEN_FADE_SIGNUP` (B) | same as L1 | message | `FADE` (with Tatel & Ackerman, 2025), awareness | https://learnt.ai/signup | 12 to 22 Jan | All three |
+| L2 | `EXP-R1-21_LI-PAID_UK_LND_GEN_FADE_SIGNUP` (B) | same as L1 | message | `FADE` ("B-alt": fades without use, "Backed by science."), awareness | https://learnt.ai/signup | 12 to 22 Jan | All three |
 | L3 | `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP` (B) | `ROLE_CEO` + `FOCUS_SIZE` + `GEO_UK` | audience (role) | `COMPL`, consideration | https://learnt.ai/signup | 12 to 22 Jan | Standard, aggressive |
 | L4 | `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP` (B) | `ROLE_LND` + `FOCUS_SIZE` + `GEO_US` | market | `COMPL`, consideration | https://learnt.ai/signup | 12 to 22 Jan, US working hours | Standard, aggressive |
 | L5 | `BASE_LI-PAID_UK_LND_GEN_COMPL_DEMO` | `ROLE_LND` + `FOCUS_SIZE` + `GEO_UK` | n/a, not a test | `COMPL`, conversion (demo) | https://app.learnt.ai/book-a-demo | **Pre-launch:** Tue 5 to Mon 11 Jan only | Standard, aggressive, if Dave approves |
@@ -128,7 +128,7 @@ Each ad uses one approved line from the brief and one claim at most (`launch-pla
 
 | Stage | What the ad says | Brief lines | Where it runs |
 |---|---|---|---|
-| **Awareness:** the problem and the science | Knowing fades; you can't see capability until it goes wrong; the AI question answered with hope | "What people learn fades without use." (The problem); Tatel & Ackerman, 2025, word for word with source; Roediger & Karpicke, 2006; Hopes and fears lines ("You know what your AI can do. Do you know what your people can do?"), always followed by the hope and an action | L2; Round 2 CEO and L&D `FEAR-AI` and `PROOF` ads; G8 |
+| **Awareness:** the problem and the science | Knowing fades; you can't see capability until it goes wrong; the AI question answered with hope | "What people learn fades without use." (The problem) with "Backed by science." (L2); Roediger & Karpicke, 2006, word for word with source (Round 2); Tatel & Ackerman, 2025 only in formats where the whole claim and its source show without a "see more" fold; Hopes and fears lines ("You know what your AI can do. Do you know what your people can do?"), always followed by the hope and an action | L2; Round 2 CEO and L&D `FEAR-AI` and `PROOF` ads; G8 |
 | **Consideration:** how it works, 20 minutes, 3 minutes a week | Completion isn't capability; see what stuck; built from what you have; about 20 minutes; no more than 3 minutes a week | "Your LMS records that training happened. Embed shows whether it stuck."; "Competent, not just trained."; "Up and running in about 20 minutes."; "No more than 3 minutes a week."; use-case angles | L1, L3, L4, L7; Google G1 to G4, G6, G7, G9, G10 |
 | **Conversion:** 25 free users, pricing | First 25 users free; self-serve; Get started free | "First 25 users free."; "About 20 minutes to set up."; "Get started free." | L6 retargeting; G5 brand; L5 pre-launch (Book a demo) |
 

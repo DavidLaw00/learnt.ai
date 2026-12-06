@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Messaging, Guardrails, Open questions
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), SaaSHub row; marketing/seo/tracking-plan.md
 Experiment: none (`BASE`)
 Launch timing: post-launch
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-launch-sites.md)
+Status: ready for human
 
 # SaaSHub
 

@@ -79,12 +79,13 @@ Each cell is one pitch file in `pitches/`. Every pitch is under 150 words includ
 | 1C comment | T1, leadership | 1, 2, 3 (by byline) | `uk-comment-byline.md` | `us-comment-byline.md` |
 | A reply | accepters | release | `launch-day-release-note.md` part A | same |
 | 2 release on L | T3 | 3 `COMPL` (+ 4 facts) | `launch-day-release-note.md` part B | same |
-| 3 sector | T3 | 3 `COMPL` | `uk-t3-sector-compl.md` | `us-t3-sector-compl.md` |
+| 3 sector | T3 | 3 `COMPL` | `uk-t3-sector-compl.md` (SHP, Computer Weekly, HSJ) | `us-t3-sector-compl.md` (Cybersecurity Dive; Compliance Week held) |
+| 3B byline after L | T3 | 3 `COMPL` | `uk-t3-sector-compl.md`, Infosecurity Magazine op-ed route, from Thu 21 Jan | none |
 | Follow-ups | all | as sent | `follow-ups.md` | same |
 
 ## 5. Embargo approach
 
-- **Proposed embargo lift: 08:00 GMT, Tuesday 12 January 2027** (03:00 ET, 00:00 PT). This matches Product Hunt going live at 08:01 UK. `[HUMAN: confirm the date may be shared under embargo]` and `[HUMAN: confirm lift time; the alternative, 00:01 GMT for UK morning editions, means everything else must be ready overnight]`.
+- **Proposed embargo lift: 08:00 GMT, Tuesday 12 January 2027** (03:00 ET, 00:00 PT). This matches Product Hunt going live at 08:01 UK `[VERIFY: Product Hunt start time, launch-sites.md]`. `[HUMAN: confirm the date may be shared under embargo]` and `[HUMAN: confirm lift time; the alternative, 00:01 GMT for UK morning editions, means everything else must be ready overnight]`.
 - **Two steps, so the date goes only to people who accept the embargo.** The December pitch tells the story and says the release is embargoed, without giving the date. A journalist who replies and accepts the embargo gets the release, with date and time, as a reply (`launch-day-release-note.md`, part A). That reply is not a follow-up.
 - None of the researched titles publishes an embargo policy, and embargoes aren't legally binding (`publications.md`). Every pitch asks the journalist to confirm they accept the embargo before we send anything dated `[VERIFY: ask the desk whether it honours embargoes]`.
 - Embargo stated in the subject line and first line of the release email, and at the top of the release.
@@ -107,9 +108,10 @@ Dead zone: Sat 19 Dec 2026 to Mon 4 Jan 2027 (`calendar.md`; `[HUMAN: confirm 19
 | **Tue 5 Jan** | **L-7** | **One polite follow-up** to wave 1N and 1C non-responders, then stop (`follow-ups.md`). CES runs 6 to 9 Jan, so US tech desks are busy that week | `[HUMAN: sender]` | Fri 18 Dec, or by Mon 4 Jan |
 | Mon 11 Jan | L-1 | Embargo reminder, only to journalists holding the release | `[HUMAN: sender]` | Fri 8 Jan |
 | **Tue 12 Jan, 08:00 GMT** | **L** | Embargo lifts. "Embargo lifted" note to holders. Release published where Dave decides `[HUMAN: press page address; not in the brief]`. **Wave 2: release to submission routes** not pitched in December (Corporate Compliance Insights vendor news, Dark Reading Products & Releases, Infosecurity Magazine press address) | `[HUMAN: sender]` | Fri 8 Jan |
-| Wed 13 to Fri 15 Jan | L+1 to L+3 | **Wave 3: sector pitches** (UK and US T3, angle 3), bylines offered. Byline offers to titles that ignored a December news pitch (HR Executive, HR Dive opinion form, Sifted op-ed) | `[HUMAN: sender]` | Fri 8 Jan |
+| Wed 13 to Fri 15 Jan | L+1 to L+3 | **Wave 3: sector pitches** (UK: SHP, Computer Weekly, HSJ; US: Cybersecurity Dive; Compliance Week only if its route is confirmed `[VERIFY]`), bylines offered. Byline offers to titles that ignored a December news pitch (HR Executive, HR Dive opinion form, Sifted op-ed). Not Infosecurity Magazine (see Thu 21 Jan) | `[HUMAN: sender]` | Fri 8 Jan |
 | Mon 18 Jan | L+6 | US holiday (MLK Day): no US sends. Davos (18 to 22 Jan) crowds business press but may help a "people still matter" comment | | |
-| Wed 20 Jan (UK), Thu 21 Jan (US) | L+8, L+9 | One follow-up to wave 2 and 3 non-responders, then stop. None to titles that say no reply means no (Selling Power) or that reply only if interested (Personnel Today) | `[HUMAN: sender]` | Fri 8 Jan |
+| Wed 20 Jan (UK), Thu 21 Jan (US) | L+8, L+9 | One follow-up to wave 2 and 3 non-responders, then stop. None to titles that say no reply means no (Selling Power) or that reply only if interested (Personnel Today), and none to Infosecurity Magazine | `[HUMAN: sender]` | Fri 8 Jan |
+| Thu 21 Jan | L+9 | **Wave 3B: Infosecurity Magazine op-ed offer** (B6, op-ed route), only if the wave 2 release drew no interest. Its second and last approach; no follow-up | `[HUMAN: sender]` | Fri 8 Jan |
 | Tue 26 Jan | L+14 | Press results into the Round 1 review | `growth-lead` | |
 | Thu 28 Jan | L+16 | Data Protection Day: optional hook for cyber and compliance bylines already accepted | | |
 
@@ -129,7 +131,7 @@ Dead zone: Sat 19 Dec 2026 to Mon 4 Jan 2027 (`calendar.md`; `[HUMAN: confirm 19
 | | UK | US |
 |---|---|---|
 | Lead angle | 1, with David's competence-assurance thread | 1, framed on the CEO line and "AI drafts, people decide" |
-| Prices | Brief's approved lines: "First 25 users free. From £4 per learner a month, paid annually." (release and kit only) | **No prices.** "First 25 users free" only. US pricing is an open question in the brief. US release and fact sheet drop the £ paragraph |
+| Prices | Brief's approved lines: "First 25 users free. From £4 per learner a month, paid annually." Annual payment only. In the release and both kit fact sheets as price facts; never in pre-launch pitches, and never as an action before L (section 2) | **No prices.** "First 25 users free" only. US pricing is an open question in the brief. US release and fact sheet drop the £ paragraph |
 | Spelling | British English | British English (open question; no switch) |
 | Embargo time | 08:00 GMT | 03:00 ET / 00:00 PT, same moment |
 | Timing hazards | Scotland back 5 Jan | CES 6 to 9 Jan (tech desks); MLK Day 18 Jan |
@@ -185,7 +187,7 @@ Coverage that drives no visits still counts as credibility, but the commercial m
 | `press-release.md` | Embargoed release with draft quotes for David and Aidan; UK and US pricing paragraphs |
 | `media-list.md` | All titles from research, with tier, angle, wave, A/B version, route, source and slugs |
 | `pitches/` | See the pitch matrix, section 4 |
-| `press-kit.md` | Kit contents and fact sheet |
+| `press-kit.md` | Kit contents; pre-launch fact sheet (from 14 Dec, Book a demo only) and launch fact sheet (from 08:00 GMT on L) |
 | `bylines.md` | Six byline proposals |
 | `follow-ups.md` | Follow-up templates, schedule, journalist Q&A |
 

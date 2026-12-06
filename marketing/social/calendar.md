@@ -2,7 +2,7 @@ Purpose: The Buffer posting calendar for the Learnt.ai company page, David Law a
 Audience: internal (Dave, launch-strategist, the founders, whoever runs Buffer and the company page)
 Channel / placement: Organic LinkedIn (`LI-ORG`): company page `[HUMAN: official handle]`, David Law's profile, Aidan Brooks's profile
 Brief sections used: Calls to action (including "Before launch"); Vision; Our story; Hopes and fears; The problem Embed solves; Proof; Use cases; Audience; Guardrails
-Research used: `marketing/research/calendar.md` (dead zone 19 Dec to 4 Jan; UK and US holidays; Mon 18 Jan US holiday; CES 6 to 9 Jan); `marketing/research/launch-sites.md` (Product Hunt day starts 12:01 am PT = 08:01 UK, `[VERIFY]` there)
+Research used: `marketing/research/calendar.md` (dead zone 19 Dec to 4 Jan; UK and US holidays; Mon 18 Jan US holiday, `[VERIFY on opm.gov]`; CES 6 to 9 Jan); `marketing/research/launch-sites.md` (Product Hunt day starts 12:01 am PT = 08:01 UK, `[VERIFY]` there)
 Experiment: EXP-R1-24 (founder post angle, pre-launch: `STORY` vs `FEAR-AI`), eight founder posts. Everything else: none (`BASE`)
 Launch timing: both
 Status: in review
@@ -13,7 +13,7 @@ Posts: `marketing/social/founder-posts.md` (DL-, AB-) and `marketing/social/link
 
 **Dates.** The launch date (Tue 12 January 2027, "L") is set by Dave in `CLAUDE.md`, so the calendar uses real dates with L-offsets beside them. If L moves, every slot moves with its offset, and the experiment pairs keep their weekdays. No post mentions the date in public before L, and launch-day posts say only "from today".
 
-**Times** are UK time (Europe/London). They're a proposal: founders at 08:30, company page at 12:00, with two extra US-morning slots in launch week at 15:00 UK (10:00 US Eastern). No research on LinkedIn posting times exists `[VERIFY: market-researcher, if Dave wants times based on evidence]`.
+**Times** are UK time (Europe/London). They're a proposal: founders at 08:30, company page at 12:00, with two extra US-morning slots in launch week at 15:00 UK (10:00 US Eastern). No research on LinkedIn posting times exists `[VERIFY: market-researcher, if Dave wants times based on evidence]`. Post lengths (all under about 900 characters) also need a check `[VERIFY: market-researcher, LinkedIn organic post character limit and "see more" cut-off]`.
 
 ## What lines up with what
 
@@ -60,7 +60,7 @@ Status for every slot: `in review`. Audience codes from the taxonomy: CEO, LND (
 | Wed 9 Dec (L-34) | 12:00 | CO-01 | Company | LND | General | Problem: knowing fades (Tatel & Ackerman, 2025) | See the science | none |
 | Fri 11 Dec (L-32) | 12:00 | CO-02 | Company | ALL | General | Science: forgetting curve (Murre & Dros, 2015) | See the science | none |
 
-Founders don't post this week: profiles first, and the test needs Dave's approval. CO-01 and CO-02 need approval in the Tue 8 Dec review; if they miss it, they're dropped, not moved.
+Founders don't post this week: profiles first, and the test needs Dave's approval. CO-01 and CO-02 need approval in the Tue 8 Dec review; if they miss it, they're dropped, not moved. **Go / no-go for both:** posts only if https://learnt.ai/embed-science is live and shows the claim quoted, `[HUMAN: Dave to confirm by Tue 8 Dec]`; otherwise dropped.
 
 ### Week 2: Mon 14 to Sun 20 Dec (L-29 to L-23), pre-launch
 
@@ -104,7 +104,7 @@ No posts (recommended). OPT-01 optional, not queued.
 | Wed 13 Jan (L+1) | 12:00 | CO-13 | Company | OPS | General | No more than 3 minutes a week | Get started free | none |
 | Wed 13 Jan (L+1) | 15:00 | CO-14 | Company | CEO | General | Fear answered: investing in AI, and in people (US morning) | Get started free | none |
 | Thu 14 Jan (L+2) | 08:30 | DL-06 | David Law | RISK | Compliance | Competent, not just trained: evidence trail | Get started free | none |
-| Thu 14 Jan (L+2) | 12:00 | CO-15 | Company | CEO, LND | General | Pricing and First 25 users free | Get started free | none |
+| Thu 14 Jan (L+2) | 12:00 | CO-15 | Company | CEO, LND | General | First 25 users free; custom price over 1,000 (no prices until VAT is answered) | Get started free | none |
 | Fri 15 Jan (L+3) | 08:30 | AB-07 | Aidan Brooks | CEO, LND | General | AI drafts, people decide | Get started free | none |
 | Fri 15 Jan (L+3) | 12:00 | CO-16 | Company | RISK | General | Security, in short | Get started free | none |
 
@@ -116,7 +116,7 @@ No posts (recommended). OPT-01 optional, not queued.
 | Tue 19 Jan (L+7) | 08:30 | DL-07 | David Law | RISK | General | Capability state: four measures, dated evidence | Get started free | none |
 | Tue 19 Jan (L+7) | 12:00 | CO-18 | Company | OPS | Health and safety | Use case: health and safety | Get started free | none |
 | Wed 20 Jan (L+8) | 12:00 | CO-19 | Company | RISK | Cyber security | Use case: cyber security | Get started free | none |
-| Thu 21 Jan (L+9) | 08:30 | AB-08 | Aidan Brooks | CEO, LND | General | Fear answered: "Will I be replaced, or left behind?" | Get started free | none |
+| Thu 21 Jan (L+9) | 08:30 | AB-08 | Aidan Brooks | LND | General | Fear answered: L&D sidelined → lead the human side of AI, with evidence | Get started free | none |
 | Thu 21 Jan (L+9) | 12:00 | CO-20 | Company | CEO | Sales and product | Use case: sales and product | Get started free | none |
 | Fri 22 Jan (L+10) | 12:00 | CO-21 | Company | LND | Leadership | Use case: leadership | Get started free | none |
 
@@ -168,7 +168,7 @@ Launch-day posts invite people to "take a look and share feedback" on Product Hu
 
 | Rows | Approve by | Why |
 |---|---|---|
-| CO-01, CO-02 | Tue 8 Dec | Otherwise dropped |
+| CO-01, CO-02 | Tue 8 Dec | Otherwise dropped. Also needs the science page confirmed live, the company handle and Dave's yes to pre-launch company posts |
 | EXP-R1-24 (the test itself), DL-01, AB-01, DL-02, AB-02, CO-03, CO-04, CO-05 | Mon 14 Dec | First slot Tue 15 Dec 08:30 |
 | DL-03, AB-03, DL-04, AB-04, CO-06 to CO-09 | Fri 18 Dec | Playbook: January approved before the break |
 | Launch day and after: CO-10 to CO-23, DL-05 to DL-08, AB-05 to AB-09 | Fri 18 Dec (or Fri 8 Jan at the latest, with Product Hunt URL and blog slug filled) | Queue before the break; fill the two URLs on return |
@@ -177,6 +177,8 @@ Launch-day posts invite people to "take a look and share feedback" on Product Hu
 
 - One row per scheduled post (40 rows). OPT-01 isn't included.
 - Columns, in order: `date`, `time` (UK), `channel`, `account`, `text`, `link`, `image_ref`, `experiment_id`, `launch_timing`, `review_status`, `approved`, then four the growth taxonomy asks for: `post_id`, `variant`, `voice`, `buffer_tag` (taxonomy section 4: tag = `EXP_VAR_VOICE`, `BASE_X_CO` for always-on posts).
+- `experiment_id` is `EXP-R1-24` for the eight test rows and `BASE` for every always-on row (taxonomy), so results join on experiment ID. `variant` stays `X` for `BASE` rows.
+- Founder opinion lines not yet approved carry a `[HUMAN: founder to supply or approve ...]` marker inside the row's `text` (AB-01, AB-05, DL-04), so the "no `[HUMAN`" check below stops them.
 - `approved` is blank in every row. Only a human sets it; the Zapier flow sends only rows marked `approved` to Buffer. `review_status` is `in review` until `brand-reviewer` returns Ready.
 - `text` holds `{link}` where the row's `link` goes. `[HUMAN: automation-architect to confirm whether the flow substitutes it, or Buffer takes the link separately]`
 
