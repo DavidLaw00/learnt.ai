@@ -1,5 +1,5 @@
 Purpose: The Product Hunt listing for Embed by Learnt.ai: name, tagline options, description, topics, links and first comment, each counted against the limits in research.
-Audience: Mixed. Product Hunt's makers and early adopters, written so a CEO, MD or senior leader or a Head of L&D who clicks through from press or posts also gets it.
+Audience: CEO, MD or senior leader (primary); Head of L&D (primary). Taxonomy code ALL (Product Hunt).
 Channel / placement: Product Hunt launch page (listing fields)
 Brief sections used: Embed at a glance, Messaging (approved lines, message by job), Vision (approved lines), Pricing (approved lines), Calls to action (including "Before launch"), Names, links and company details, Voice and style, Guardrails, Open questions (to avoid)
 Research used: marketing/research/launch-sites.md (checked 2026-12-05); marketing/seo/tracking-plan.md (Product Hunt links); marketing/growth/taxonomy.md

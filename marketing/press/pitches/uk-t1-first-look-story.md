@@ -5,7 +5,7 @@ Brief sections used: Our story (approved story lines 2 and 3), Vision, Embed at 
 Research used: `marketing/research/publications.md` row 3 (checked 2026-12-05)
 Experiment: none (single-outlet first look; outside EXP-R1-25; no link in the pitch; the release carries the `BASE` links)
 Launch timing: pre-launch
-Status: in review
+Status: ready for human
 
 Send: Mon 14 Dec 2026 (L-29), only if Dave approves the first look, the release and this pitch by Fri 11 Dec. Answer requested by Tue 15 Dec 12:00. Silence means no, and Personnel Today then receives `uk-t1-news-story-A.md` on Wed 16 Dec. No follow-up: Personnel Today replies only if interested.
 
