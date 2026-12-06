@@ -78,3 +78,50 @@ I've set the **Ready** files to `ready for human`. The 1N set is still complete 
 - Part A of the release note and the embargo reminder carry the date. They go only to journalists who have accepted the embargo, and only after Dave answers the flag on naming the date.
 - Wave 3 "this week" / "launched" lines depend on the flag "When can the launch date be mentioned in public?".
 - **Strategist: add to `marketing/flags.md`:** the byline author choice (both comment pitches), and Compliance Week's news route (for market-researcher). I haven't written to flags.md, because teammates are editing it at the same time.
+
+---
+
+# Re-review, 6 Dec
+
+Round: second review of the five resubmitted pitches. I re-checked each one from the start, against all 17 checks.
+
+| File | Wave | Needed | Verdict |
+|---|---|---|---|
+| `uk-t2-news-story-A.md` | 1N | With Dave by Mon 14 Dec | **Ready** |
+| `us-t2-news-story-A.md` | 1N | With Dave by Mon 14 Dec | **Ready** |
+| `launch-day-release-note.md` | A reply, 2 | Part A by Tue 15 Dec; part B by Fri 8 Jan | **Ready** |
+| `us-t3-sector-compl.md` | 3 | Fri 8 Jan | **Ready** |
+| `uk-t3-sector-compl.md` | 3, 3B | Fri 8 Jan | **Ready with edits** (issue R1) |
+
+I've set the four **Ready** files to `ready for human`. With the two T2 A pitches Ready, all 12 to 14 wave 1N pitches for EXP-R1-25 are now Ready.
+
+**Round-1 fixes confirmed.**
+- Issue 1: the US T2 A pitch now uses the brief's "uses AI to strengthen people, not replace them: it drafts, people decide".
+- Issue 2: the UK T2 A pitch now says "a UK company whose founders know AI from the inside".
+- Issue 3: the spokesperson is `[HUMAN]` in the copy of all three files.
+- Issue 4: part B now names the UK and US release versions.
+- Issue 5: the HSJ swap-in opens with "Research on the method behind it:".
+- Issue 6: Infosecurity Magazine gets the release on L, then the op-ed offer from Thu 21 Jan only.
+- Issue 7: EHS Today is out of the template.
+- Issue 8: Compliance Week is held, with its `[VERIFY]`.
+
+**Checked again in all five.**
+- The story numbers, founders-table facts and use-case angles are exact, and the Martinengo claim is word for word.
+- No pre-launch pitch has a price, date, sign-up link or "Get started free".
+- Every word count is under 150 (`strategy.md` section 4).
+- The UTMs fit the taxonomy.
+- Each pitch discloses Learnt.ai.
+- No personal data appears, and no fear is left unanswered.
+- The US T3 opening uses the Risk row's fear and hope, then what Embed does.
+
+## Issue
+
+### R1. `uk-t3-sector-compl.md`: the Infosecurity Magazine version isn't drafted (check 17; CLAUDE.md, Daily review: Dave approves all content)
+- Text: the notes "For Infosecurity Magazine (sent from Thu 21 Jan), change 'This week' to 'Last week'" and "This pitch goes to its op-ed route only, offering B6 ... Say in the email that the release was sent on 12 January."
+- Problem: the body has no line that offers B6 and none that mentions the release. The sender would have to write both, so copy Dave hasn't approved would reach a journalist.
+- Fix: add an "Infosecurity Magazine (3B) version" under the swap-in table. It needs "Last week" in place of "This week", plus two drafted lines: "We sent your press address our release on 12 January." and "`[HUMAN: byline author]` could write an exclusive op-ed for you: '{B6 title from `bylines.md`}'." The second line replaces "`[HUMAN: spokesperson]` can brief you or write for your readers."
+
+## Conditions (no change needed)
+- **`launch-day-release-note.md` part B** pastes the UK release for Infosecurity Magazine. That copy is submitted for publication, so it follows the VAT gate now required in the release (`press-release.md` review, "Re-review, 6 Dec", issue 1). If the brief hasn't answered VAT, use the release's gated pricing paragraph.
+- **`us-t3-sector-compl.md`** says "a UK sector skills body". The brief describes Energy & Utility Skills as "the sector skills body for energy, utilities and waste", without saying it is in the UK. That is an outside fact, so market-researcher should confirm it with a source before Fri 8 Jan. If it can't be confirmed, use "a sector skills body for energy, utilities and waste". `us-comment-byline.md` (already `ready for human`) uses the same phrase, and the same condition applies.
+- The conditions from round 1 still apply: personalisation from published work only, routes checked by a person, the date only to embargo holders, and "this week" depending on the public-date flag.

@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Use cases (Compliance, Cyber security an
 Research used: `marketing/research/publications.md` rows 35, 39, 40; `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion behind the 08:00 GMT embargo lift; `[VERIFY]` there); both checked 2026-12-05
 Experiment: none (links use `BASE`)
 Launch timing: post-launch (part A is sent before launch, under embargo)
-Status: in review (resubmitted 6 Dec after first review)
+Status: ready for human (brand-reviewer re-review, 6 Dec: Ready; part B pastes the release's VAT-gated pricing paragraph if VAT isn't answered in the brief)
 
 ---
 

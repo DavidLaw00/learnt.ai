@@ -5,7 +5,7 @@ Brief sections used: Our story ("What we built first", "Why we changed course", 
 Research used: `marketing/research/publications.md` rows 22, 24 (checked 2026-12-05)
 Experiment: EXP-R1-25, variant A (`STORY`), message (pitch angle)
 Launch timing: pre-launch
-Status: in review (resubmitted 6 Dec after first review)
+Status: ready for human (brand-reviewer re-review, 6 Dec: Ready)
 
 Send: Wed 16 Dec 2026 (L-27). Replace `{publication}` and `{outlet-slug}` from `media-list.md`.
 

@@ -5,7 +5,7 @@ Brief sections used: Our story, The problem Embed solves, Audience, Use cases (a
 Research used: `marketing/research/publications.md` (checked 2026-12-05 by market-researcher; re-read by pr-manager on Sun 6 Dec 2026, 54 rows, unchanged; re-check the file before sending in case rows are added), `marketing/research/calendar.md` (checked 2026-12-05)
 Experiment: EXP-R1-25 (version A `STORY` / B `FADE` assigned per row for wave 1 news pitches)
 Launch timing: both
-Status: in review (resubmitted 6 Dec after first review)
+Status: ready for human (brand-reviewer re-review, 6 Dec: Ready)
 
 # Media list
 

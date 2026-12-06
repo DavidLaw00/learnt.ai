@@ -5,7 +5,7 @@ Brief sections used: Our story (110 AI tools, more than 34,000 people), What we 
 Research used: `marketing/research/publications.md` row 32 (checked 2026-12-05)
 Experiment: EXP-R1-25, variant A (`STORY`), message (pitch angle)
 Launch timing: pre-launch
-Status: in review (resubmitted 6 Dec after first review)
+Status: ready for human (brand-reviewer re-review, 6 Dec: Ready)
 
 Send: Wed 16 Dec 2026 (L-27), US morning. `{outlet-slug}` = `venturebeat`. British English and no prices.
 

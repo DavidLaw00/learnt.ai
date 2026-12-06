@@ -23,3 +23,22 @@ Every row traces to `publications.md` with its source and date, and every route 
 ## Condition
 
 The researcher's 54 rows were last checked 2026-12-05 from search extracts only. If `publications.md` changes before 16 Dec, re-copy any changed rows. Copy nothing from memory.
+
+---
+
+# Re-review, 6 Dec
+
+Round: second review (resubmission of 6 Dec).
+
+## Verdict: Ready
+
+Both round-1 fixes are in. Row 34 (Compliance Week) carries the `[VERIFY]`, is on hold, and is in the requests for market-researcher. Row 39 (Infosecurity Magazine) now reads "2, then 3B from Thu 21 Jan", with no follow-up to the op-ed offer.
+
+I re-checked the whole list from the start. Every row has a source and the 2026-12-05 date, and every route is `[VERIFY]`. I recounted the waves: 1N is UK 4 A / 4 B (with Personnel Today) and US 3 A / 3 B (with TechCrunch). 1C is 8, wave 2 is 3, wave 3 is 4, 3B is 4, and holds are 11 UK and 12 US. All the counts match the rows. EHS Today gets no team-drafted copy. Titles that refuse launches or vendor promotion are held or get comment only, and paid placements aren't recommended. Slugs fit the taxonomy. No prospect data and no personal addresses appear.
+
+Status set to `ready for human`.
+
+### Conditions (no change needed)
+- A person checks every route before Wed 16 Dec (`[HUMAN: who checks, by Mon 14 Dec]`, already flagged).
+- Row 11's source is a UNLEASH author page whose URL contains a journalist's name. It's a published byline page, which Rule 4 allows as a source. Don't copy the name into any other column or file.
+- If `publications.md` changes before 16 Dec, re-copy the changed rows.

@@ -5,7 +5,7 @@ Brief sections used: The founders (David Law), The problem ("Completion isn't ca
 Research used: `marketing/research/publications.md` rows 34, 38, 41 (checked 2026-12-05)
 Experiment: none (sector pitches are outside EXP-R1-25; links use `BASE`)
 Launch timing: post-launch
-Status: in review (resubmitted 6 Dec after first review)
+Status: ready for human (brand-reviewer re-review, 6 Dec: Ready; condition: "a UK sector skills body" confirmed by market-researcher before Fri 8 Jan, otherwise "a sector skills body for energy, utilities and waste")
 
 Send: Wed 13 to Fri 15 Jan 2027 (L+1 to L+3), not Mon 18 Jan (MLK Day). One follow-up on Thu 21 Jan (L+9), then stop. British English and no prices.
 
