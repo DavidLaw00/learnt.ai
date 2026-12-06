@@ -27,13 +27,15 @@ Rules come from `marketing/growth/experiments.md` and are restated here so the a
 | Campaign | Experiment and variant | Audience | Market | Message | Changes from the control |
 |---|---|---|---|---|---|
 | L1 | EXP-R1-21 A (**shared control** for -21, -22, -28) | Head of L&D | UK | `COMPL` | none |
-| L2 | EXP-R1-21 B | Head of L&D | UK | `FADE` | message |
+| L2 | EXP-R1-21 B ("B-alt") | Head of L&D | UK | `FADE` | message |
 | L3 | EXP-R1-22 B | CEO, MD | UK | `COMPL` | audience |
 | L4 | EXP-R1-28 B | Head of L&D | US | `COMPL` | market |
 
 Equal daily budgets; same headline, button, objective, bid strategy and landing page (https://learnt.ai/signup); same image except L2's on-image line, which is part of its message.
 
-**Why a shared control.** `experiments.md` allows at most two LinkedIn tests in Round 1, in separate campaigns, to protect the budget. Two separate tests need four campaigns; this design answers three questions with the same four. **Risks, named:** (a) L1's result decides three tests, so a fluke there affects all three; (b) L1 and L2 target the same people and compete in the same auction, as they would in any message test on LinkedIn. **`growth-lead` to accept or reject by Fri 11 Dec.** Fallback: drop L4 and run EXP-R1-28 in Round 2.
+**EXP-R1-21 variant B is "B-alt"** (`reviews/paid-pack.md`, Ruling 1): "What people learn fades without use. Embed keeps what matters fresh. Backed by science." (87 characters). A's intro is 133 characters. Both sit inside LinkedIn's 150-character display guide (`ad-platforms.md`), so both show in full and neither hides text behind "see more". Length and truncation are therefore not confounders, and the only change is the message. The registry still describes B with the Tatel & Ackerman, 2025 claim; `growth-lead` to update it (flags.md, brand-reviewer paid pack, "Test rules").
+
+**Why a shared control.** `experiments.md` allows at most two LinkedIn tests in Round 1, in separate campaigns, to protect the budget. Two separate tests need four campaigns; this design answers three questions with the same four. **Risks, named:** (a) L1's result decides three tests, so a fluke there affects all three; (b) L1 and L2 are shown to the same audience at the same time. How LinkedIn handles two campaigns from one advertiser aimed at the same audience isn't in research, so this plan makes no assumption about it `[VERIFY: LinkedIn auction behaviour for campaigns with the same audience; market-researcher]`. **`growth-lead` to accept or reject by Fri 11 Dec.** Fallback: drop L4 and run EXP-R1-28 in Round 2.
 
 **Market confounder (EXP-R1-28):** time zones. Both run in local working hours as far as LinkedIn allows `[VERIFY: LinkedIn scheduling options]`; US starts 13:00 UK on 12 Jan.
 
@@ -45,6 +47,8 @@ Equal daily budgets; same headline, button, objective, bid strategy and landing 
 |---|---|---|---|
 | G1 `RISK_COMP`, UK | EXP-R1-23 A (control) | `PROOF`: "Backed by science" / "Spacing and recall research" / "Backed by spacing and recall research, linked to every source." | Identical unpinned lines, keywords, landing page (/embed-compliance), budget; rotate evenly |
 | | EXP-R1-23 B | `EASE`: "About 20 minutes to set up" / "First 25 users free" / "About 20 minutes to set up. First 25 users free. Get started free." | |
+
+If the science page doesn't link every source by Fri 18 Dec, A's pinned description becomes "Backed by science." before the test starts, never during it (`ads-google.md` section 6).
 
 Confounder (registry): RSAs mix lines themselves. Pinning the angle lines limits that, but unpinned headlines still rotate, equally in both variants.
 
@@ -79,7 +83,7 @@ How many impressions 100 clicks needs: at the published LinkedIn click-through o
 
 ## 4. What counts as a winner
 
-Proposed thresholds; all `[HUMAN: confirm]` with `growth-lead`.
+Proposed thresholds; all `[HUMAN: confirm]` with `growth-lead`. These are in `flags.md` (brand-reviewer paid pack, "Test rules"): the 20% relative gap, the 20% guardrail, whether to require a significance check, and click-through as the Round 1 decision measure in place of the registry's sign-ups per £100.
 
 | Situation | Call |
 |---|---|

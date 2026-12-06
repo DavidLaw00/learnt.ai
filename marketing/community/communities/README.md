@@ -5,7 +5,7 @@ Brief sections used: Our story (AI Community of Practice), Proof (science claims
 Research used: marketing/research/communities.md (checked 2026-12-05); marketing/seo/tracking-plan.md (community links)
 Experiment: none (`BASE`)
 Launch timing: post-launch (listening from Mon 4 Jan; contributions from Wed 13 Jan)
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-communities.md)
+Status: ready for human
 
 # Communities: in, on hold, and out
 

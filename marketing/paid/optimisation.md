@@ -9,7 +9,7 @@ Status: in review
 
 # Optimisation rulebook
 
-**Who applies it:** the ad account owner `[HUMAN: name the role]`, every Monday (weekly rules) and every weekday morning in launch week (daily checks). **Who approves changes:** Dave approves any budget move between campaigns and any new ad (`optimisation` doesn't bypass the daily review). The team drafts the weekly note; a human makes every change in the tools.
+**Who applies it:** the ad account owner `[HUMAN: name the role that applies these rules once ads are live; flags.md, brand-reviewer paid pack]`, every Monday (weekly rules) and every weekday morning in launch week (daily checks). **Who approves changes:** Dave approves any budget move between campaigns and any new ad (`optimisation` doesn't bypass the daily review). The team drafts the weekly note; a human makes every change in the tools.
 
 **Every threshold below is a proposal marked `[HUMAN: confirm]`.** Dave confirms them by Fri 8 Jan. They're recalibrated after Round 1 with real numbers. The launch plan's cost-per-sign-up ceiling to test against is **£100 to £200** (`launch-plan.md`, section 1); this rulebook uses **£150** as the working figure until Dave confirms one.
 
@@ -26,7 +26,7 @@ Status: in review
 | **Cost per team going live** | spend ÷ `went_live` | HubSpot by first-touch experiment | The quality number. A team of 100 on annual payment is £3,600 a year (brief, Pricing), so a team going live is worth far more than a click. |
 | **Share of sign-ups from the primary audiences** | sign-ups whose job title matches the brief's audience rows ÷ all sign-ups | HubSpot (job title), checked by hand, counts only | Launch plan target at least 50% `[HUMAN: confirm]` |
 | **Cost per demo booked** (secondary) | spend ÷ `demo_booked` | TidyCal, HubSpot | Pre-launch main action; after launch, secondary |
-| **Frequency** (LinkedIn) | average times each person saw the ad | Campaign Manager `[VERIFY: where reported]` | Fatigue |
+| **Frequency** (LinkedIn) | average times each person saw the ad | Campaign Manager `[VERIFY: where LinkedIn reports frequency; market-researcher, flags.md]` | Fatigue |
 | **Search terms** (Google) | what people actually typed | Google Ads search terms report, counts only | Wasted spend and new negatives |
 | **Spend vs plan** | spend to date ÷ planned spend to date | Platform | Pacing |
 
@@ -60,7 +60,7 @@ No other changes in the first 7 days. Launch day mixes press, Product Hunt and p
 | P3 Keyword waste | A Google keyword | Spend at least **£50** with **0 sign-ups** and CTR under **2%** after 7 days | Pause the keyword. (EXP-R1-23 keywords: wait for the test to end unless P2 applies.) |
 | P4 Informational leash | A Google keyword with intent I (`keywords.md`) | Spend at least **£30** with 0 sign-ups | Pause the keyword |
 | P5 Low attention | A LinkedIn ad not in a test | CTR below **0.3%** after at least **10,000 impressions** (published medians are about 0.4 to 0.5%, `[VERIFY]`) | Pause and ask `creative-director` and the team for a new variant from the brief |
-| P6 Fatigue | Any LinkedIn ad | Frequency above **4** in 7 days `[VERIFY: frequency reporting]`, and CTR down by a third from its first week | Refresh (new image or approved line) at the next round, or widen the audience |
+| P6 Fatigue | Any LinkedIn ad | Frequency above **4** in 7 days `[VERIFY: LinkedIn frequency reporting; market-researcher, flags.md]`, and CTR down by a third from its first week | Refresh (new image or approved line) at the next round, or widen the audience |
 | P7 Wrong people | Any campaign | Share of sign-ups from the primary audiences under **30%** with at least 10 sign-ups | Check targeting (titles, size, exclusions); tighten before adding budget |
 | P8 Policy or brand | Any ad | Rejected, or flagged by `brand-reviewer` or Dave | Pause at once; replace only with a reviewed, approved ad |
 

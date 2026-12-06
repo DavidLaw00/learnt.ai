@@ -2,7 +2,7 @@ Purpose: What paid media needs from `seo-conversion-specialist` (and, through th
 Audience: internal (`seo-conversion-specialist`, `growth-lead`, `automation-architect`, Dave as web and ad account owner). Campaigns target the brief's CEO, Head of L&D, Risk and Operations rows.
 Channel / placement: LinkedIn Ads, Google Ads; learnt.ai, app.learnt.ai, TidyCal, Bubble sign-up (Dave's), HubSpot
 Brief sections used: Calls to action (including "Before launch"), Key links, Use cases, Getting started (four steps)
-Research used: `marketing/research/ad-platforms.md` (checked 2026-12-05). Tag names, consent rules and platform conversion settings aren't in research, so they're `[VERIFY]`.
+Research used: `marketing/research/ad-platforms.md` (checked 2026-12-05). Tag names, consent rules and platform conversion settings aren't in research, so they're `[VERIFY]`; all are in `flags.md` (brand-reviewer paid pack, items for `market-researcher`): TidyCal redirect, conversion counting, attribution windows, tag names and install method, retargeting URL rules.
 Experiment: measurement for EXP-R1-21, -22, -23, -28 and `BASE` paid placements
 Launch timing: both
 Status: in review
@@ -42,9 +42,10 @@ Exactly `marketing/growth/taxonomy.md` sections 3 and 4. Every ad link is writte
 - **Retargeting:** this plan follows your proposal 5 (`tracking-plan.md` section 9): `BASE` with audience `ALL`, market `ALL` (`base_li-paid_all`, `all_gen_ease_signup_x_co`). `growth-lead` to accept into the taxonomy.
 - **Shared control:** EXP-R1-22 and EXP-R1-28 use EXP-R1-21 A (L1) as their control (`testing.md`). Reports need to show L1's numbers alongside each of the three tests. `growth-lead` to accept.
 - **Google:** UTMs in each ad's final URL (they differ by variant), auto-tagging on as well. Confirm whether the final URL suffix should be used instead, and that `{keyword}` is the right ValueTrack parameter `[VERIFY]`.
-- **Sitelinks:** tagging scheme for sitelinks (`ads-google.md` section 4) `[VERIFY]`.
+- **Sitelinks:** sitelinks are shared by both EXP-R1-23 ads in G1, so they must never carry a variant's tags (`_a_` or `_b_`). Preferred: untagged sitelink URLs, with each ad's UTMs passed through a final URL suffix `[VERIFY: Google Ads Help, whether an ad-level final URL suffix applies to sitelink clicks]`. Otherwise: variant-neutral angle and variant slots for shared assets `[VERIFY: seo-conversion-specialist / growth-lead to set the angle and variant slots for shared assets]` (`ads-google.md` section 4).
+- **Pricing sitelink:** never in US campaigns; in UK campaigns only if VAT is answered in the brief by 12 Jan (`ads-google.md` section 4).
 - **Brand ad group** uses offer `site` (https://learnt.ai/). Confirm.
-- **Culture ad group** angle code `compl` (closest fit). `growth-lead` to confirm.
+- **Culture ad group** angle code `compl` (closest fit) `[VERIFY: growth-lead to confirm angle code for CEO_CULT]`.
 - **`utm_term` to HubSpot** (gap G12): useful but optional. Without it, keyword-level results come from Google Ads only.
 
 ## 3. Pixels and tags (Dave's site; requests only)
@@ -61,7 +62,7 @@ Exactly `marketing/growth/taxonomy.md` sections 3 and 4. Every ad link is writte
 | Audience | Rule | Used by |
 |---|---|---|
 | `RT_EMBED_30D` | Visited any Embed page (/, /embed-*, /pricing, /signup) in the last 30 days `[VERIFY: URL rule options]` | L6 |
-| `RT_SIGNEDUP` (exclusion) | Reached the sign-up confirmation page | Excluded from L6 and, if possible, from L1 to L4 |
+| `RT_SIGNEDUP` (exclusion) | Reached the sign-up confirmation page | Excluded from L6. **Excluded from all of L1 to L4 or from none of them**, never from some, because L1 is the shared control and the audience must stay the same across control and variants. If it can't be applied to all four before they start, it's applied to none, and it isn't added or removed while the tests run. |
 | `RT_DEMO` (exclusion) | Reached the booking confirmed page | Excluded from L5 |
 
 LinkedIn's minimum size for a retargeting audience is not in research `[VERIFY]`. If `RT_EMBED_30D` is too small on 12 Jan, L6 waits and its budget is held (`optimisation.md`, B5).
@@ -89,4 +90,5 @@ Add these to `tracking-plan.md` section 8:
 | Fri 18 Dec | Test sign-up fires `account_created` in analytics, HubSpot and, once installed, both ad platforms |
 | Fri 18 Dec | **Does https://learnt.ai/signup load for an ad reviewer before 12 Jan?** If not, LinkedIn and Google may reject ads pointing there `[HUMAN: web owner]` |
 | Mon 11 Jan | Click every ad link once (from inside each platform's preview, if available); UTMs survive to the page |
-| Tue 12 Jan, before switching ads on | One live sign-up from an ad link; it appears in HubSpot with the right experiment and variant; then delete the test records |
+| Tue 12 Jan, before switching ads on | One live sign-up from an ad link; it appears in HubSpot with the right experiment and variant; then delete the test records. **No campaign, brand search (G5) included, is switched on until this passes** (`plan.md` section 8). |
+| Fri 18 Dec, at build | Every campaign is saved **paused**, not active with a future start date |

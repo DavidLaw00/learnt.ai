@@ -36,7 +36,7 @@ Owner: `paid-media-manager`. Written Sunday 6 December 2026. Copy: `ads-linkedin
 | **Optional: LinkedIn pre-launch demo campaign** | Book demos, 5 to 11 Jan only, following the brief's "Before launch" note | Conversion (demo) | Head of L&D, UK | Only if Dave approves it (`flags.md`, Budget) and the demo-booking tracking test has passed. |
 
 **Not used in Round 1:**
-- **LinkedIn Lead Gen Forms.** `automation-architect` has no Zapier route from LinkedIn forms to HubSpot or TidyCal (none in `marketing/automation/`) `[VERIFY with automation-architect]`. The main action is self-serve sign-up, and lead forms collect personal data that someone then has to handle. Reconsider in Round 2 only if a route exists.
+- **LinkedIn Lead Gen Forms.** `automation-architect` has no Zapier route from LinkedIn forms to HubSpot or TidyCal (none in `marketing/automation/`) `[VERIFY: automation-architect to confirm whether a Zapier route from LinkedIn Lead Gen Forms to HubSpot and TidyCal exists]`. The main action is self-serve sign-up, and lead forms collect personal data that someone then has to handle. Reconsider in Round 2 only if a route exists.
 - **Video, document, message and Thought Leader ads.** Specs are incomplete in research. Video and document ads are candidates for Round 2 (assets LI-5 and LI-7).
 - **Google Demand Gen and Display.** Not in the plan (assets G-2 and G-3 "not planned").
 - **Competitor brand terms.** None, in keywords or targeting. This is Dave's decision (`flags.md`, Budget: "Should the ads bid on or target competitor brand names? The default is no.").
@@ -252,13 +252,13 @@ L = Tuesday 12 January 2027. Times are UK. Dates checked against `calendar.md` a
 | Fri 11 Dec | | Demo-booking tracking test (`tracking-plan.md` section 8) | Required before L5 can run |
 | Wed 16 Dec | `growth-lead` confirms "same visual, angle text changes" for creative set 1 (paid-media-manager agrees; see `ads-linkedin.md`) | | |
 | Thu 17 Dec | Final copy after review; `creative-director` artwork for LI-1 to LI-4 | | |
-| **Fri 18 Dec** | Daily review: ads, keywords and plan to Dave | **Dave approves the ads. The account owner builds every campaign as a draft or paused, with start dates set (L5: 5 Jan; launch campaigns: 12 Jan), and does not switch anything on.** | Last working day before the break |
+| **Fri 18 Dec** | Daily review: ads, keywords and plan to Dave | **Dave approves the ads. The account owner builds every campaign as a draft or paused, with start dates set (L5: 5 Jan; launch campaigns: 12 Jan), and does not switch anything on. Campaigns stay paused (not active with a future start date) until a human switches each one on at the times in this table.** A campaign left active with a 12 Jan start date would start serving at 00:00, before the embargo lifts and before the sign-up test. | Last working day before the break. Gates for Dave: free-offer condition, science page (SD5), VAT for the Pricing sitelink (`ads-google.md` section 6) |
 | Sat 19 Dec to Sun 3 Jan | Nothing | Nothing goes live. Whether a scheduled LinkedIn campaign enters ad review when saved or when it starts is `[VERIFY: LinkedIn Help]`. | |
 | Mon 4 Jan | Restart; check builds against this plan | Check every campaign, audience size, link and UTM. Scotland is on holiday (`calendar.md`). | |
-| Tue 5 Jan | | **L5 pre-launch demo campaign on**, if approved | Demo tracking passed |
+| Tue 5 Jan | | **A human switches L5 on by hand**, if approved | Demo tracking passed |
 | Wed 6 to Thu 7 Jan | Rewrite any rejected ad from approved lines | Make sure every launch ad has passed platform review; use backup ad A0 where needed (`launch-plan.md` risk table) | **Ad review risk:** both platforms check landing pages. If https://learnt.ai/signup isn't reachable before 12 Jan, ads pointing to it may be rejected `[HUMAN: web owner to confirm how /signup behaves before L]`. |
 | Mon 11 Jan | Check links | Click every ad link once (UTMs survive). Confirm conversions are active in both platforms. **L5 off at 23:59.** | `tracking-plan.md` 11 Jan checklist |
-| **Tue 12 Jan (L)** | On call to draft replies to ad comments | **08:00** embargo lifts; **08:01** Product Hunt. **Brand search (G5) on at 08:00.** **About 09:00:** once a human has completed a test sign-up on the live route, switch on L1 to L3, L6, G1 to G4. **13:00 UK (08:00 Eastern):** L4, G9, G10 `[VERIFY: US time zones; LinkedIn has no researched ad-scheduling option]`. | Ads never go live before the embargo lifts or before sign-up works |
+| **Tue 12 Jan (L)** | On call to draft replies to ad comments | **08:00** embargo lifts; **08:01** Product Hunt. Every campaign is still paused. **About 09:00:** once a human has completed a test sign-up on the live route and the launch-day go / no-go check confirms sign-up is open, a human switches on brand search (G5) together with L1 to L3, L6 and G1 to G4. **13:00 UK (08:00 Eastern):** L4, G9, G10 `[VERIFY: US time zones; LinkedIn has no researched ad-scheduling option]`. Each campaign is switched on by hand; none starts on a schedule. | Ads never go live before the embargo lifts or before sign-up works. Brand search is no exception: it says "Get started free", so it waits for the same live test sign-up. |
 | Wed 13 to Fri 15 Jan | Daily numbers by experiment ID; search terms review | Apply the daily checks in `optimisation.md` | |
 | Mon 18 Jan | Mid-round check | Half-budget rule; first weekly rules. MLK Day: US quieter (`calendar.md`). | |
 | Fri 22 Jan | Round 1 closes | Export counts by experiment ID (`funnel.md` format) | |
@@ -273,7 +273,7 @@ L = Tuesday 12 January 2027. Times are UK. Dates checked against `calendar.md` a
 | Concept | Used by | Brief | Status |
 |---|---|---|---|
 | "Real work, kept fresh", set 1: A (`COMPL` text), B (`FADE` text), A0 (no text) | L1 to L5; L6 uses A0 | `marketing/creative/briefs/linkedin-ads-set-1.md` (LI-1 to LI-4) | Brief: draft. Artwork: not started. |
-| Retargeting image | L6 | Asset LI-6. Proposal: A0 unchanged, or a new brief "Start with one team" `[creative-director to decide]` | Not started |
+| Retargeting image | L6 | Asset LI-6. Proposal: A0 unchanged, or a new brief "Start with one team" `[VERIFY: creative-director to decide in creative/asset-list.md]` | Not started |
 | "The evidence trail" (Risk) | L7, Round 2 Risk | New brief requested from `creative-director` | Not started |
 | "Two questions" (CEO hopes and fears) | Round 2 CEO test | New brief requested | Not started |
 | "On the job" (Operations, health and safety) | Round 2 Operations | New brief requested | Not started |
@@ -287,7 +287,7 @@ L = Tuesday 12 January 2027. Times are UK. Dates checked against `calendar.md` a
 |---|---|---|
 | 1 | Budget scenario (standard recommended) | Mon 14 Dec |
 | 2 | Pre-launch demo campaign L5, 5 to 11 Jan: yes or no | Fri 18 Dec |
-| 3 | UK/US split about 80/20 overall | Fri 18 Dec |
+| 3 | UK/US split, one decision: standard scenario is 75/25 on the LinkedIn hub (77.5/22.5 with L5) and about 77/23 across paid media excluding shared retargeting, against the strategist's 70/30 for LinkedIn (section 6) | Fri 18 Dec |
 | 4 | Competitor brand terms: default no (`keywords.md`) | Fri 18 Dec |
 | 5 | Confirm or change the targeting focus (size and sectors) | Fri 11 Dec (before audience checks) |
 | 6 | Ad accounts and billing; who builds and switches on | Wed 9 Dec |
@@ -295,5 +295,7 @@ L = Tuesday 12 January 2027. Times are UK. Dates checked against `calendar.md` a
 | 8 | Keyword Planner run, UK and US | Fri 11 Dec |
 | 9 | How /signup behaves before 12 Jan (ad review) | Fri 18 Dec |
 | 10 | Thresholds in `optimisation.md` | Fri 8 Jan |
-| 11 | Campaigns built, not live | **Fri 18 Dec** |
-| 12 | Switch on | Tue 12 Jan, after a live test sign-up |
+| 11 | Campaigns built and **paused** (not active with a future start date) | **Fri 18 Dec** |
+| 12 | Switch on, each campaign by hand, brand search included | Tue 12 Jan, after a live test sign-up and the go / no-go check |
+| 13 | Gates: "First 25 users free" has no condition a reader needs to know; the science page links every source; VAT answered before any Pricing sitelink (UK only) | Fri 18 Dec (VAT: Tue 12 Jan) |
+| 14 | Pre-launch demo ad: `pr-manager` confirms it doesn't weaken the embargoed press story (flags.md) | Fri 18 Dec |

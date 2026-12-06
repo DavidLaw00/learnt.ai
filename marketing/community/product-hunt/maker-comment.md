@@ -5,7 +5,7 @@ Brief sections used: Vision (approved lines, What we believe), Our story (Who we
 Research used: marketing/research/launch-sites.md (checked 2026-12-05: asking for upvotes is against Product Hunt's rules; ask for feedback instead)
 Experiment: EXP-R1-26 (context only; the comment is the same whichever tagline is chosen)
 Launch timing: post-launch (posted about 08:05 UK / 00:05 PST on Tuesday 12 January 2027)
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: ready for human
 
 # Maker comment
 

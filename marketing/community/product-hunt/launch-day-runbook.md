@@ -5,7 +5,7 @@ Brief sections used: Calls to action (from launch day: Get started free first), 
 Research used: marketing/research/launch-sites.md, marketing/research/calendar.md (both checked 2026-12-05); marketing/launch-plan.md (timeline for L); marketing/social/founder-profiles.md (switch-over); marketing/seo/tracking-plan.md (section 8 tests)
 Experiment: EXP-R1-26 (tagline; measured on the day)
 Launch timing: post-launch (Mon 11 to Wed 13 January 2027)
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: ready for human
 
 # Launch-day runbook: Product Hunt
 

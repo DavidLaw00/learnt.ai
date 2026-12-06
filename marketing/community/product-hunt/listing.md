@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Messaging (approved lines, message by jo
 Research used: marketing/research/launch-sites.md (checked 2026-12-05); marketing/seo/tracking-plan.md (Product Hunt links); marketing/growth/taxonomy.md
 Experiment: EXP-R1-26, variable: tagline (creative). A one-off decision measured on the day, not a split test; variant `a` throughout.
 Launch timing: post-launch (live from Tuesday 12 January 2027, 08:01 UK / 00:01 PST `[VERIFY: launch-sites.md]`)
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: ready for human
 
 # Product Hunt listing
 
