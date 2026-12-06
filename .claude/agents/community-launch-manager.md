@@ -26,7 +26,7 @@ Save everything in `marketing/community/`.
    - an "upcoming" or teaser page if the site offers one
    - assets ready
    - who covers replies for each block of the day `[HUMAN: rota]`
-   - the landing page ready, with Product Hunt UTM tracking from `seo-conversion-specialist`.
+   - Product Hunt UTM links from `seo-conversion-specialist`, pointing to the live website pages (built in Bubble; don't propose page changes, only questions for Dave).
 5. **`launch-day-runbook.md`.** An hour-by-hour plan for launch day: when the listing goes live, the first comment, announcements on other channels (pointing to the listing, never asking for upvotes), the reply rota, and an end-of-day thank-you.
 6. **`reply-guide.md`.** Answers to likely questions, taken only from the brief: pricing, security, how it differs from an LMS, the science, AI and human review. Include how to handle criticism calmly. Anything the brief doesn't answer is `[HUMAN: answer]`; never improvise a claim.
 

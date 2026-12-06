@@ -1,3 +1,5 @@
+> **Scope change, 6 Dec 2026:** the website is built in Bubble and approved, and outbound runs in Waalaxy; both are Dave's and off limits. `copywriter` and `outbound-sdr` are retired. The website rows in this plan no longer apply, and EXP-R1-20 (the launch-page headline test) is parked. The strategist will refresh this plan on its next run. Until then, `docs/team-playbook.md` has the current workstreams and calendar.
+
 Purpose: The launch plan for Embed by Learnt.ai: goal, funnel, message house, story angles, channels, dated timeline, budget, deliverables and risks. Every teammate builds from this.
 Audience: internal (the team and Dave)
 Channel / placement: internal plan

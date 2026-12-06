@@ -14,9 +14,20 @@ This repository holds the marketing work for a major, multi-channel launch of **
 | **Budget** | £10,000 maximum in total, covering paid media plus any PR tools or agency. Plan a lean split and show what each pound buys. |
 | **Markets** | UK and US. Research, press tiers, ad targeting and timing cover both. US launch-site timing (for example Product Hunt's Pacific-time day) needs planning. US prices and US spelling are open questions in the brief, so don't show US-dollar prices or switch spelling. |
 | **Sign-off** | Dave approves all content personally. See "Daily review" below. |
-| **Scope of this team** | PR and marketing around the 12 January launch: press, website and launch pages, content, Product Hunt and launch sites, organic social, paid media and creative. **Outbound (LinkedIn and email) is run by Dave outside this team.** Don't write outreach sequences; the demo and booking specs already in `marketing/automation/` stand. |
+| **Scope of this team (updated 6 Dec 2026)** | Marketing around the 12 January launch, **excluding the website and outbound**: PR, the Buffer social campaign (company and founder posts), paid ads (LinkedIn and Google), Product Hunt and launch sites, communities, content (blog, one-pager, founders' note, customer kit) and creative. **The website is built in Bubble and approved by Dave:** the team doesn't write or change website copy, and links point to the live pages. **Outbound (Waalaxy research, LinkedIn and email) is set up and running, owned by Dave:** the team doesn't touch it. |
 
 Public copy must not announce the launch date until Dave approves the announcement; the brief bans promising future dates.
+
+## Connected tools: what the team may touch
+
+| Tool | Rule |
+|---|---|
+| **Bubble** (the website and app) | **Off limits.** Never read, use or change it. |
+| **Waalaxy** (outbound) | **Off limits.** Never read, use or change it. |
+| **HubSpot** | Allowed, carefully. **Before any change, read the current set-up** (properties, pipelines, reports, lists) and compare it with what's planned. Describe the exact change in the daily review and make it only after Dave approves. Never send emails, publish pages or posts, or import contacts from HubSpot. |
+| **Buffer, Zapier, TidyCal, email tools** | Plan and write for them; humans set them up and switch anything on (Rule 3). |
+
+Only the main session holds these connections; teammates work in files. If a task needs a tool action, it goes to the main session.
 
 ## Daily review
 
@@ -105,29 +116,28 @@ Search for both before anything goes live.
 
 ## The team
 
-Teammate definitions live in `.claude/agents/` (fourteen in all). Each teammate owns one folder and doesn't write in anyone else's folder.
+Teammate definitions live in `.claude/agents/` (twelve in all; `copywriter` and `outbound-sdr` were retired on 6 Dec 2026). Each teammate owns one folder and doesn't write in anyone else's folder.
 
 | Teammate | Owns | Folder |
 |---|---|---|
 | `launch-strategist` (lead) | Launch plan, phases, KPIs, budget proposal, assigning work, consistency, final hand-off | `marketing/launch-plan.md` |
 | `market-researcher` | Facts about the outside world: publications, communities, launch sites, keywords, platform rules and specs, launch timing | `marketing/research/` |
-| `copywriter` | Website, landing pages, use-case pages, pricing page | `marketing/web/` |
 | `content-marketer` | Launch blog post, email sequences, bylined articles, sales one-pager, newsletter | `marketing/content/` |
 | `pr-manager` | Press strategy, media list, press release, pitches, press kit, embargo plan | `marketing/press/` |
 | `paid-media-manager` | Paid campaigns: structure, audiences, ad copy, budget split, testing, optimisation | `marketing/paid/` |
-| `seo-conversion-specialist` | Keywords, on-page SEO, landing-page conversion, tracking and UTM plan, reporting | `marketing/seo/` |
+| `seo-conversion-specialist` | Tracking and UTM plan, launch reporting and dashboard spec, keyword research for paid search. No website work | `marketing/seo/` |
 | `social-media-manager` | Organic social from the company and founders, posting calendar | `marketing/social/` |
 | `community-launch-manager` | Product Hunt and other launch sites, groups and communities, launch-day runbook | `marketing/community/` |
 | `creative-director` | Visual and video briefs for every channel, ad creative specs, Product Hunt gallery, demo video script | `marketing/creative/` |
 | `growth-lead` | Experiment system: taxonomy, registry, funnel, rounds, analysis, learnings | `marketing/growth/` |
-| `outbound-sdr` | Target criteria, Waalaxy LinkedIn sequences, reply handling, demo playbook, follow-ups (no cold email for now) | `marketing/outbound/` |
-| `automation-architect` | CRM design and Zapier specs connecting HubSpot, TidyCal, Waalaxy, Buffer, email, Microsoft Teams and the Bubble app | `marketing/automation/` |
+| `automation-architect` | HubSpot reporting and fields (check the live set-up first), Zapier specs for Buffer and launch tracking. Never Bubble or Waalaxy | `marketing/automation/` |
 | `brand-reviewer` | Checks every draft against the brief, these rules, ad rules and platform rules | `marketing/reviews/` |
 
 Shared files:
 - `marketing/flags.md`: the single list of everything that needs a human. Anyone adds; the strategist tidies; only a human resolves.
 - `marketing/research/`: the single source for outside facts. Ask the researcher rather than searching separately.
 - `marketing/growth/taxonomy.md`: the codes and naming rules every teammate uses for experiment IDs, UTMs, Waalaxy campaigns, Buffer posts and CRM sources.
+- `marketing/archive/`: superseded work (including the early website drafts). Never use it as current.
 - `marketing/growth/learnings.md`: what previous rounds taught. Read it before drafting anything for a new round.
 
 ## How work flows

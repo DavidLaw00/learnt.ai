@@ -1,3 +1,5 @@
+> **6 Dec 2026:** EXP-R1-20 (the launch-page headline test) is parked, because the website is built in Bubble and off limits to the team. Outbound experiments (01–19) belong to Dave's Waalaxy set-up and are outside this team.
+
 Purpose: The experiment registry and the scored Round 1 backlog for the PR and marketing team.
 Audience: Internal (Dave and the team)
 Channel / placement: All PR and marketing channels

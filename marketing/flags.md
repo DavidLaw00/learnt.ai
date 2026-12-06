@@ -23,18 +23,6 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [ ] Product Hunt's featuring guidelines reportedly feature only products that are "currently available". Will sign-up at https://learnt.ai/signup be open from 00:01 PT (08:01 GMT) on Tue 12 Jan? If not, the launch may not be featured. [VERIFY on help.producthunt.com] (raised by: market-researcher, marketing/research/launch-sites.md)
 - [ ] Research could not read producthunt.com, help.producthunt.com, news.ycombinator.com, linkedin.com or reddit.com directly (blocked by the session's network settings). Rules and specs from those sites are marked [VERIFY]. Allow these domains, or have a human check the marked items, before anything is drafted against them. (raised by: market-researcher, marketing/research/)
 
-## Website copy (raised by copywriter, 5 Dec 2026)
-
-- [ ] What happens in a pre-launch demo: what it covers, how long it is and who runs it? The brief only says a demo is the way to see Embed before launch. The pre-launch home, press and About pages have a proposed outline built from the brief's product description, marked `[HUMAN]`. Needed by Thu 10 Dec for the pages to be approved Fri 11 Dec. (raised by: copywriter, marketing/web/home-pre-launch.md)
-- [ ] Press page address: the brief's key links table has no press page. New page (add its address to the brief), or point press links at https://learnt.ai/embed-why-embed or https://learnt.ai/? Needed by Fri 11 Dec, before pitch links are built. (raised by: copywriter, marketing/web/landing-press.md)
-- [ ] About page address: the key links table has no About page. New page (add it to the brief), or use the About copy on Why Embed (https://learnt.ai/embed-why-embed)? (raised by: copywriter, marketing/web/about.md)
-- [ ] Security page address: the key links table has none. The brief's two short-version security lines that say "learner" are held for it. New page? (raised by: copywriter, marketing/web/home-pre-launch.md)
-- [ ] The brief contradicts itself on monthly pricing. Its pricing table and monthly worked examples assume the first 25 places are free when paying monthly, but Open questions asks whether they are. The pricing page shows annual payment only until you answer this in the brief. (raised by: copywriter, marketing/web/pricing.md)
-- [ ] Science sources: the brief promises research "linked to every source" but gives author and year only. Please add the full reference and a link for each of the ten sources to the brief. Needed before the science page goes live. (raised by: copywriter, marketing/web/science.md)
-- [ ] Headline test EXP-R1-20, variant C ("As AI changes work, keep your people growing with it.") is a vision line. The brief says product pages lead with outcomes. Keep C on the launch home page, or test A against B only? (raised by: copywriter, marketing/web/home-launch.md)
-- [ ] The site's own "Book a demo" buttons are untagged, following taxonomy rule 6 (tagging them would overwrite the visitor's real source). Should the site pass incoming UTMs through to https://app.learnt.ai/book-a-demo instead? For seo-conversion-specialist and the web owner. (raised by: copywriter, marketing/web/home-pre-launch.md)
-- [ ] May "First 25 users free" appear on pre-launch pages? It's left off for now, because before launch there's no way to sign up, and the taxonomy treats it as post-launch only. (raised by: copywriter, marketing/web/home-pre-launch.md)
-
 ## Budget
 
 - [ ] Should any of the £10,000 be kept back for Round 2 (from Mon 25 Jan)? The lean and standard scenarios hold a reserve. (raised by: set-up; launch-strategist, launch-plan.md)
@@ -113,15 +101,6 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [x] Chat alerts: Microsoft Teams. (Dave, 23 Nov 2026)
 - [x] Bubble can send events to Zapier. Set-up in marketing/automation/bubble-to-zapier.md. (set-up)
 
-## Outbound (Dave's, outside this team; kept so nothing is lost)
-
-- [ ] Which priority prospects does the private phase start with? Criteria only; names stay in Waalaxy or HubSpot. (raised by: set-up)
-- [ ] Which LinkedIn accounts run Waalaxy, free or premium, and do you accept the account-restriction risk of automating LinkedIn on the founders' accounts? (raised by: set-up)
-- [ ] Have you recorded a legitimate-interests assessment for B2B outreach under UK GDPR? (raised by: set-up)
-- [ ] What can be offered at a pre-launch demo (early access, help at launch, anything else)? The website's demo pages need the same answer. (raised by: set-up)
-- [ ] How should marketing and outbound avoid contacting the same person twice (for example a HubSpot suppression rule)? (raised by: launch-strategist, launch-plan.md)
-- [x] Cold email: parked for now. LinkedIn outreach only. (Dave, 23 Nov 2026)
-
 ## Facts to verify (for market-researcher; a human is needed only if research can't confirm)
 
 - [ ] Does https://app.learnt.ai/book-a-demo pass UTM tags to TidyCal, and does TidyCal keep them and send them to Zapier? Test with ?utm_campaign=exp-r0-00; the "How did you hear about us?" booking question is the fallback. Needs a human to test. (raised by: growth-lead, marketing/growth/taxonomy.md; automation, hubspot-properties.md)
@@ -151,3 +130,8 @@ Priority order only: social handles (press kit, Product Hunt, social calendar); 
 - [ ] VAT is a go-live gate for 12 January. A public price list with unclear VAT treatment is a UK advertising-rules risk. Please answer the VAT open question in the brief before launch day. (raised by: brand-reviewer, marketing/reviews/web-pricing.md)
 - [ ] The press page is public from 14 Dec. Its press kit link must hold nothing embargoed (no release, no launch date) until 12 Jan; journalists get those privately with the pitch. Agreed? (raised by: brand-reviewer, marketing/reviews/web-landing-press.md)
 - [ ] The science page goes live on 14 Dec, so the full references and links for the ten sources are needed by Thu 10 Dec. If they aren't ready, the line "linked to every source" comes out until they are. (raised by: brand-reviewer, marketing/reviews/web-science.md)
+
+## Closed on 6 Dec 2026 (scope change)
+
+- [x] Website copy flags: the website is built in Bubble and approved by Dave. The raised items are kept in `marketing/archive/flags-website-and-outbound.md`. Any that still matter for press or ads (for example the science references, or the press page address) should be raised again here by the teammate who needs them.
+- [x] Outbound flags: Waalaxy outreach is set up and running, owned by Dave. Archived in the same file.
