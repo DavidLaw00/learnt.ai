@@ -5,11 +5,11 @@ Brief sections used: Our story, The founders, Embed at a glance, The product, Ge
 Research used: none with image specs (press image requirements not in marketing/research/; marked [VERIFY])
 Experiment: none
 Launch timing: both (sent under embargo before launch; used from launch day)
-Status: draft
+Status: in review (updated 6 Dec 2026: PR-6 fact sheet layouts added for `marketing/press/press-kit.md` sections 2a and 2b)
 
 # Brief: press kit images
 
-Assets PR-1 to PR-5 in `marketing/creative/asset-list.md`. Read `marketing/creative/visual-direction.md` first.
+Assets PR-1 to PR-6 in `marketing/creative/asset-list.md`. Read `marketing/creative/visual-direction.md` first.
 
 ## Job and audience
 
@@ -102,6 +102,26 @@ Check every screenshot before use:
 - **Contrast:** text at WCAG AA (visual direction, section 7).
 - **Caption:** "Getting started with Embed, in about 20 minutes."
 - **Alt text:** "Four steps to get started with Embed in about 20 minutes: add your people, generate content, assign it, go live."
+
+## PR-6: Fact sheet layouts (two fact sheets, UK and US versions)
+
+Added 6 Dec 2026 for the two fact sheets in `marketing/press/press-kit.md` (2a pre-launch, 2b launch). `pr-manager` owns the words; this brief covers the layout and the images they use. The designer sets the approved text exactly as written in `press-kit.md` once Dave approves it, and adds nothing.
+
+| # | File | Text source | When it's used |
+|---|---|---|---|
+| PR-6a | Pre-launch fact sheet, UK | `press-kit.md` section 2a | Kit link and any press page, from Mon 14 Dec until 08:00 GMT on L `[VERIFY: launch-sites.md]` |
+| PR-6b | Pre-launch fact sheet, US | 2a, US version (no price row or pricing table, no pricing link; `[HUMAN: US pricing, once the brief settles it]` stays out of the layout until answered) | as PR-6a |
+| PR-6c | Launch fact sheet, UK | `press-kit.md` section 2b | With the embargoed release; public from 08:00 GMT on L, replacing PR-6a `[HUMAN: who swaps it]` |
+| PR-6d | Launch fact sheet, US | 2b, US version (as PR-6b) | as PR-6c |
+
+- **Images used:** the "Embed by Learnt.ai" lockup (PR-1) top left, and nothing else is required. Optional: one real screenshot, PR-3a, with its "Illustrative data" label and caption, if Dave approves it for this use. No key visual, no founder photos (bios sit elsewhere in the kit), no diagram on the pre-launch sheets (their set-up line is headed "Setting up" and stays as text). The launch sheets may use PR-5 beside "Getting started, in about 20 minutes" if space allows.
+- **Layout:** text-led, two pages at most, one column for the opening lines, then the "What it does" table as three columns, then key facts and (UK only) the pricing table. Company details and media contact in the footer. Links printed in full as in `press-kit.md` and live in the PDF.
+- **Must not appear:** "Get started free", a sign-up link or "sign up and start" on PR-6a and PR-6b; a launch date on any sheet; US-dollar prices; anything about VAT or monthly payment; certification badges; the Kerfoot trial (it isn't in the fact sheets, and stays off public material until Dave decides flag CO-09).
+- **Format:** PDF, A4 for UK and US Letter for US `[HUMAN: confirm both sizes]`, with real, selectable text (not flattened images) so screen readers and copy-paste work. Tagged PDF with a logical reading order; tables marked as tables; document title set; links with descriptive text where the layout allows.
+- **File names:** `embed_fact-sheet_pre-launch_uk.pdf`, `…_pre-launch_us.pdf`, `embed_fact-sheet_launch_uk.pdf`, `…_launch_us.pdf`.
+- **Contrast:** body text and table text at WCAG AA (visual direction, section 7); minimum 10 pt body.
+- **Remove** every `[HUMAN` and `[VERIFY` marker and the reviewer notes before export.
+- **Due:** layout draft Fri 11 Dec (with the kit draft); Dave approves Tue 15 Dec, with `pr-manager`'s text.
 
 ---
 

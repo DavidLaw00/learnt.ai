@@ -1,11 +1,11 @@
 Purpose: Creative brief for the first LinkedIn ad set: single-image ads for EXP-R1-21 (ad angle for heads of L&D, `COMPL` vs `FADE`), reused unchanged for EXP-R1-22 (CEO vs L&D) and EXP-R1-28 (UK vs US).
 Audience: Head of L&D (primary). The same creative is later shown to CEO, MD or senior leader (EXP-R1-22)
 Channel / placement: LinkedIn Sponsored Content, single image, desktop and mobile feed
-Brief sections used: The problem Embed solves (Knowing fades; Completion isn't capability), Messaging (approved lines), Voice and style (before and after), Proof (Tatel & Ackerman, 2025), Calls to action (including "Before launch"), Guardrails, Open questions
+Brief sections used: The problem Embed solves (Knowing fades; Completion isn't capability), Messaging (approved lines, including "Backed by science."), Voice and style (before and after), Calls to action (including "Before launch"), Guardrails, Open questions
 Research used: marketing/research/ad-platforms.md (checked 2026-12-05): single-image specs, text limits, policies, CAP Code 3.7
 Experiment: EXP-R1-21, variant A (`COMPL`, control) and variant B (`FADE`); variable: message. Creative then reused as-is for EXP-R1-22 (variable: audience) and EXP-R1-28 (variable: market)
 Launch timing: post-launch (live from Tuesday 12 January 2027; Get started free)
-Status: draft
+Status: in review (updated 6 Dec 2026: variant B follows B-alt in `marketing/paid/ads-linkedin.md`; LI-3 upload file names for EXP-R1-22 and EXP-R1-28 added)
 
 # Brief: LinkedIn ad set 1 (EXP-R1-21)
 
@@ -23,14 +23,16 @@ EXP-R1-21 tests **message only**. The registry fixes audience, format, image, bu
 
 - **Identical in A and B:** the photograph, layout, colours, freshness line, lockup, sizes, file type, and the position and size of the text.
 - **Different in A and B:** only the two lines of on-image text, which carry the angle. The introductory text and headline written by `paid-media-manager` carry the same angle.
-- **Note for `growth-lead` and `paid-media-manager`:** I've read "image stays the same" as "same visual, angle text changes". If you meant a fully identical image, use the text-free version (A0, below) for both and let the ad copy carry the angle. Tell me which by Wed 16 Dec.
+- **Note for `growth-lead` and `paid-media-manager`:** I've read "image stays the same" as "same visual, angle text changes". `paid-media-manager` agrees (`ads-linkedin.md`, "Answer to creative-director"); `growth-lead` to confirm by Wed 16 Dec. If a fully identical image is wanted instead, use the text-free version (A0, below) for both and let the ad copy carry the angle.
 
 ## Single message per variant
 
 | Variant | Angle code | Single message (brief wording) |
 |---|---|---|
 | A (control) | `COMPL` | Your LMS records that training happened. Embed shows whether it stuck. |
-| B | `FADE` | What people learn fades without use. Embed keeps what matters fresh. |
+| B | `FADE` | What people learn fades without use. Embed keeps what matters fresh. Backed by science. |
+
+Variant B is **B-alt** (`marketing/paid/ads-linkedin.md`; `marketing/reviews/paid-pack.md`, Ruling 1). Its introductory text, written by `paid-media-manager`, is "What people learn fades without use. Embed keeps what matters fresh. Backed by science." (87 characters). The image carries the first two sentences; "Backed by science." stays in the introductory text, so A and B images keep the same length and layout.
 
 ## On-image text
 
@@ -42,7 +44,7 @@ EXP-R1-21 tests **message only**. The registry fixes audience, format, image, bu
 
 Checks on this wording:
 - A has 12 words; B has 12 words. Balanced, so length isn't a second variable.
-- No statistic on the image. Variant B's science claim (Tatel & Ackerman, 2025) goes in `paid-media-manager`'s introductory text, word for word with its source. If they want a stat on the image, it must be the full Proof wording with its source, which won't fit legibly: don't do it.
+- No statistic on the image, and none in variant B's ad copy either: B-alt dropped the Tatel & Ackerman, 2025 claim and uses the brief's approved line "Backed by science." in the introductory text instead. "Backed by science." makes no claim about Embed's results. If a statistic is ever wanted on an image, it must be the full Proof wording with its source, which won't fit legibly here: don't do it. The Kerfoot trial is not used in any ad.
 - No "Get started free", "First 25 users free" or prices on the image. They stay identical in both variants through the CTA button and copy, and keep the image free of open-question risks (VAT, monthly payment, US prices).
 - No hype, no exclamation marks, no "AI-powered", no "learners", British English. No competitor names; "your LMS" is the brief's approved contrast.
 - CAP Code 3.7 (`ad-platforms.md`): both lines are the brief's approved claims, which are the evidence. Nothing else is claimed.
@@ -88,11 +90,16 @@ Names follow `marketing/growth/taxonomy.md` (full ad name, then size):
 | `EXP-R1-21_LI-PAID_UK_LND_GEN_COMPL_SIGNUP_A_CO_1080x1350.png` | A, vertical |
 | `EXP-R1-21_LI-PAID_UK_LND_GEN_FADE_SIGNUP_B_CO_1200x628.png` | B, landscape |
 | `EXP-R1-21_LI-PAID_UK_LND_GEN_FADE_SIGNUP_B_CO_1080x1350.png` | B, vertical |
+| `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP_B_CO_1200x628.png` | LI-3, EXP-R1-22 (CEO), landscape: LI-1 artwork unchanged |
+| `EXP-R1-22_LI-PAID_UK_CEO_GEN_COMPL_SIGNUP_B_CO_1080x1350.png` | LI-3, EXP-R1-22 (CEO), vertical: LI-1 artwork unchanged |
+| `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP_B_CO_1200x628.png` | LI-3, EXP-R1-28 (US), landscape: LI-1 artwork unchanged |
+| `EXP-R1-28_LI-PAID_US_LND_GEN_COMPL_SIGNUP_B_CO_1080x1350.png` | LI-3, EXP-R1-28 (US), vertical: LI-1 artwork unchanged |
 | `embed_li-ad-set-1_A0_1200x628.png`, `…_1080x1350.png` | Text-free fallback |
 
-- **EXP-R1-22 (CEO vs L&D) and EXP-R1-28 (UK vs US):** reuse the control (or winning) image unchanged, renamed by `paid-media-manager` with that experiment's full name. Don't edit the image between audiences or markets.
+- **EXP-R1-22 (CEO vs L&D) and EXP-R1-28 (UK vs US):** both placements use asset LI-3, which is the LI-1 (variant A) artwork with identical pixels. Each upload is named from its own ad name, as in `marketing/paid/ads-linkedin.md`, so the build sheet can tell the two placements apart. Export LI-1 once and save it under all three sets of names; don't re-export or edit the image between audiences or markets.
+- **Backup (A0) for any hub campaign:** the same ad name with `_A0` added to the file name only, as in `ads-linkedin.md`.
 - **US:** same image. British English, no prices on the image, so nothing changes.
-- **Backup ad:** the launch plan asks for a backup per set in case of rejection. Use A0 with the control copy.
+- **Backup ad:** the launch plan asks for a backup per set in case of rejection. Use A0 with the same intro and headline as the rejected ad (`ads-linkedin.md`), and record the swap in the build sheet.
 - **Pre-launch demo ad (LI-4):** only if Dave approves the 5 to 11 January test. It would need its own experiment ID from `growth-lead` and "Book a demo" in the copy; the image can be variant A unchanged. `[HUMAN: decide]`
 
 ## Accessibility

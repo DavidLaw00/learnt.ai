@@ -228,7 +228,7 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] "First 25 users free" in ads: confirm by Fri 18 Dec there's no condition a reader would need to know, such as a time limit or monthly vs annual payment. If there is one, add it to the brief, or the line comes out of the ads (UK advertising rules on free offers). (paid/ads-*.md)
 - [ ] Pre-launch "Book a demo" ad (5–11 Jan): pr-manager to confirm it doesn't weaken the embargoed press story; Dave decides. (paid/plan.md)
 - [ ] Google "Pricing" sitelink: left out of US campaigns until the brief answers US prices; in UK campaigns only if VAT is answered in the brief by 12 Jan. (paid/ads-google.md)
-- [ ] UK/US split: one decision. Earlier flag says 70/30; the paid plan proposes about 80/20. (paid/plan.md)
+- [ ] UK/US split: one decision. The standard paid plan is 75/25 across the four LinkedIn test campaigns, 77.5/22.5 including the pre-launch campaign, and about 77/23 across all paid media; 80/20 is the aggressive scenario. An earlier flag said 70/30. (paid/plan.md)
 - [ ] Test rules: confirm the winner thresholds (20% gap, 20% guardrail, significance check?), click-through as the Round 1 decision measure, and the switch of EXP-R1-21 variant B to the shorter "B-alt". (paid/testing.md; growth-lead)
 - [ ] Who applies the weekly optimisation rules once ads are live? (paid/optimisation.md)
 - [ ] For market-researcher: LinkedIn frequency reporting and auction behaviour for same-audience campaigns; TidyCal redirect after booking; conversion counting and attribution windows on both platforms; LinkedIn and Google tag set-up; URL rules for retargeting audiences. (paid/tracking-needs.md)
@@ -253,4 +253,13 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] For market-researcher: LinkedIn organic post character limit and "see more" cut-off for company pages and personal profiles, by Fri 18 Dec. (social/calendar.md)
 - [ ] For growth-lead: EXP-R1-24's hypothesis measures demo bookings per 1,000 impressions but its primary measure is link clicks per 1,000 impressions; align them. (growth/experiments.md)
 - [ ] Note before agreeing the 15 Dec fallback: if the founder-post test moves to January, it can't keep same-founder, same-weekday pairs (5–11 Jan has one of each weekday), so it becomes a weaker test. (social/founder-posts.md)
+
+## Raised by brand-reviewer on the paid re-review (6 Dec)
+
+- [ ] Build rule: every campaign is built **paused**, not active with a future start date, so nothing serves before a human switches it on. (paid/plan.md)
+- [ ] Google: the maximum cost-per-click cap for Round 1. (paid/ads-google.md)
+- [ ] Round 2 window: Mon 25 Jan to Fri 5 Feb? Decide with the £1,750 reserve. (paid/testing.md)
+- [ ] For market-researcher: LinkedIn ad intro and headline maximums; Google's minimum conversions before automated bidding; whether LinkedIn's "website visits" or "website conversions" objective works before the tag has data. (paid/)
+- [ ] For growth-lead: Round 2 IDs for retargeting variants and L-D; the angle code for CEO_CULT; confirm the pre-launch ad (LI-4) runs as BASE. With seo-conversion-specialist: variant-neutral sitelink codes. (paid/)
+- [ ] For creative-director: retargeting image LI-6, reuse A0 or a new brief; match the LI-4 note in linkedin-ads-set-1.md to BASE. (paid/plan.md)
 

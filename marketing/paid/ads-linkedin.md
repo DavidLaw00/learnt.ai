@@ -5,7 +5,7 @@ Brief sections used: Messaging (approved lines, Message by job), The problem Emb
 Research used: `marketing/research/ad-platforms.md` (checked 2026-12-05): text limits, policies, CAP Code 3.7
 Experiment: EXP-R1-21 (variants A and B, B being "B-alt"; variable: message); EXP-R1-22 (variant B; variable: audience; control shared with EXP-R1-21 A); EXP-R1-28 (variant B; variable: market; control shared with EXP-R1-21 A); `BASE` for pre-launch, retargeting and Risk; Round 2 IDs to be allocated by `growth-lead`
 Launch timing: both (section 3 is pre-launch; everything else post-launch)
-Status: in review
+Status: ready for human
 
 # LinkedIn ads
 

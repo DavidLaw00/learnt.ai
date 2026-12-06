@@ -5,7 +5,7 @@ Brief sections used: Calls to action (including "Before launch"), Key links, Use
 Research used: `marketing/research/ad-platforms.md` (checked 2026-12-05). Tag names, consent rules and platform conversion settings aren't in research, so they're `[VERIFY]`; all are in `flags.md` (brand-reviewer paid pack, items for `market-researcher`): TidyCal redirect, conversion counting, attribution windows, tag names and install method, retargeting URL rules.
 Experiment: measurement for EXP-R1-21, -22, -23, -28 and `BASE` paid placements
 Launch timing: both
-Status: in review
+Status: ready for human
 
 # Tracking needs: paid media
 

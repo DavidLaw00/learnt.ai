@@ -5,7 +5,7 @@ Brief sections used: Messaging, Hopes and fears, Proof, Embed at a glance, Calls
 Research used: `marketing/research/ad-platforms.md` (cost and click-through benchmarks, planning only, all `[VERIFY]`)
 Experiment: EXP-R1-21, EXP-R1-22, EXP-R1-23, EXP-R1-28 (Round 1); EXP-R1-27 and new Round 2 IDs from `growth-lead`
 Launch timing: post-launch (all Round 1 tests run 12 to 22 Jan 2027)
-Status: in review
+Status: ready for human
 
 # Paid media testing plan
 

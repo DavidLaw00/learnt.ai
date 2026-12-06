@@ -28,3 +28,31 @@ The plan follows Rule 3: every send is `[HUMAN: sender]`, and spend is a recomme
 ## Ruling recorded for the strategist
 
 Monthly payment and the free 25: see `press-release.md` review. Press copy uses "First 25 users free" exactly as written and annual payment only. It has no monthly figures and no "Pay annually and save 20%" until the brief answers the open question.
+
+---
+
+# Re-review, 6 Dec
+
+Round: second review (resubmission of 6 Dec).
+
+## Verdict: Ready with edits
+
+All three round-1 issues are fixed. The header lists `launch-sites.md` and the Product Hunt time carries its `[VERIFY]`. Infosecurity Magazine gets the release on L, then the op-ed offer from Thu 21 Jan only, and the sector pitch and media list match. Section 2 now sets one price rule for the strategy and the kit.
+
+I re-checked the whole plan from the start. Every send, check and spend is assigned to `[HUMAN]` or Dave (Rule 3). The story numbers are exact. Only founders-table employers are named. The target focus is internal and `[HUMAN: confirm]`. Each outside date (CES, MLK Day, Davos, Data Protection Day, the dead zone) is in `calendar.md` with its source. No personal data appears. EHS Today gets no team-drafted copy, and Compliance Week is held pending `[VERIFY]`.
+
+## Ruling: prices in press before launch (the pr-manager's three-part rule)
+
+**Confirmed:**
+1. Before L, UK prices and "First 25 users free" may appear as price facts, never as a headline or action, and only at annual payment. That means no monthly figures and no "Pay annually and save 20%".
+2. Before L, no press material carries a sign-up link, "Get started free", "sign up and start" or "Self-serve" as an action. Book a demo is the only action. "Self-serve, about 20 minutes to set up", stated as a fact inside an embargoed pitch, stays allowed (pitches ruling, 6 Dec).
+3. No prices in December pitches. This is stricter than the one-pager ruling, which is fine.
+
+**Corrected (one addition): the VAT gate applies to anything we place publicly.** The one-pager ruling covered a document handed over in a demo. Press material we publish, or submit for publication, is a public price list. That covers the pre-launch fact sheet on a press page or open kit link, the release and launch fact sheet as published from L, and the wave 2 submissions. Ads, CO-15, the launch-site listings and the Product Hunt replies all hold prices until the brief answers VAT (`marketing/flags.md`, brand review 5 Dec). Press has to do the same. Until VAT is answered in the brief, the public copies use "First 25 users free." and "Over 1,000 learners? Talk to us about a custom price." only, with no £ figures, worked examples or pricing link. Copies sent privately to journalists, and spoken or written answers to journalists, may keep the annual prices.
+
+## Issue
+
+### 1. The price rule doesn't yet include the VAT gate for public copies (consistency; checks 6 and 11)
+- Text: section 2, "before L, UK prices and 'First 25 users free' may appear as price facts (the embargoed release, and the pre-launch fact sheet in `press-kit.md`)". Section 7, Prices, UK: "In the release and both kit fact sheets as price facts".
+- Problem: as written, the public copies would show £ prices while VAT is open. See the ruling above.
+- Fix: add to the section 2 paragraph and the section 7 UK cell: "Copies we publish or submit for publication (press page, open kit link, the release from L, wave 2) show £ prices only once the brief answers VAT. Until then, they show 'First 25 users free' and the custom-price line only. Private copies to journalists keep the annual prices." The `flags.md` item "One rule on prices before launch" can then go to Dave as this rule for confirmation.

@@ -37,3 +37,31 @@ It may **not** use the monthly column (£5.00, £4.375, £3.75), the monthly wor
 - Remove "Notes for reviewers" and every `[HUMAN` / `[VERIFY` marker before sending.
 
 No other issues.
+
+---
+
+# Re-review, 6 Dec
+
+Round: second review (resubmission of 6 Dec). Reviewed first in the queue, because the release goes to Dave by Wed 9 Dec.
+
+## Verdict: Ready with edits
+
+Both round-1 fixes are in. The header now lists `launch-sites.md` and `calendar.md` with the `[VERIFY]`. "Every source is listed" carries the `[VERIFY]` in the body and in Notes to editors.
+
+I re-checked every line from the start. These all match the brief exactly: the headline and standfirst, "capability reinforcement and assurance", the two jobs, the four measures, the human-review line, the LMS line, the problem paragraph, both science claims with sources, "This research is about the methods Embed uses; it is not a study of Embed", the vision and "What we believe" lines, both draft quotes (approved lines, word for word, labelled), the founders-table backgrounds, "a combined 35+ years in people development", "110 AI tools", "more than 34,000 people", "They have now put their focus on Embed", the annual price line, the custom-price line, the four set-up steps and the company details.
+
+There is no monthly price, "Pay annually and save 20%", VAT statement, US-dollar price, delivery route, integration, customer, sector, patent, certification or tool-library closure. Every link is from the brief's key links, with taxonomy UTMs. Get started free comes before Book a demo. The voice checks pass: British English, no avoided words, no exclamation marks, and "learner" and "users" appear only in pricing.
+
+### 1. The published release shows £ prices while VAT is open (checks 6 and 11; brand review VAT gate, `marketing/flags.md`, 5 Dec)
+- Text: "First 25 users free. From £4 per learner a month, paid annually (£48 a year), cheaper with volume. Over 1,000 learners? Talk to us about a custom price. Full pricing: https://learnt.ai/pricing?..."
+- Problem: the release is published from L at the press page. Its UK version is also pasted into wave 2 submissions (Infosecurity Magazine) for publication. That makes it a public price list we place ourselves. Every other public placement holds prices until the brief answers VAT: ads, CO-15, the launch-site listings and the Product Hunt replies. Embargoed copies sent privately to journalists are not affected.
+- Fix: directly under the UK pricing paragraph, add: `[HUMAN: VAT gate. Copy published or submitted for publication from 12 Jan (press page, wave 2) keeps the £ sentence and the pricing link only if the brief has answered VAT. If it hasn't, the paragraph ends: "First 25 users free. Over 1,000 learners? Talk to us about a custom price."]` Private embargoed copies keep the paragraph as it is.
+
+### Conditions carried forward (no change needed)
+- The date, the embargo line and the dateline stay conditional on Dave's flags (naming the date under embargo, the lift time and the dateline). The optional first-person quote needs Dave's approval of the wording itself (already in `marketing/flags.md`).
+- Remove "Notes for reviewers" and every `[HUMAN` / `[VERIFY` marker before sending.
+
+### Price ruling for press
+Confirmed, with one correction for public placements. The full text is in `marketing/reviews/press-strategy.md`, "Re-review, 6 Dec".
+
+**Turnaround:** this is a one-line fix. If it comes back by Tue 8 Dec, I'll re-review the same day, so the release still reaches Dave by Wed 9 Dec.

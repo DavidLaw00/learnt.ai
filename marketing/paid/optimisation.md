@@ -5,7 +5,7 @@ Brief sections used: Pricing (worked examples, for judging cost per team), Calls
 Research used: `marketing/research/ad-platforms.md` (benchmarks for planning only, `[VERIFY]`)
 Experiment: applies to EXP-R1-21, -22, -23, -28 and all `BASE` paid placements
 Launch timing: post-launch (from Tue 12 Jan 2027), plus the pre-launch campaign if it runs
-Status: in review
+Status: ready for human
 
 # Optimisation rulebook
 

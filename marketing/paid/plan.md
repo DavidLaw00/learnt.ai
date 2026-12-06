@@ -5,7 +5,7 @@ Brief sections used: Audience, Use cases, Hopes and fears, Embed at a glance, Pr
 Research used: `marketing/research/ad-platforms.md`, `keywords.md`, `calendar.md` (all checked 2026-12-05)
 Experiment: EXP-R1-21 (message), EXP-R1-22 (audience), EXP-R1-23 (message), EXP-R1-28 (market); `BASE` for always-on placements. EXP-R1-27 held for Round 2.
 Launch timing: both (optional pre-launch demo campaign 5 to 11 Jan; everything else from Tue 12 Jan 2027)
-Status: in review
+Status: ready for human
 
 # Paid media plan
 

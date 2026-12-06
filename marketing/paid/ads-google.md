@@ -5,7 +5,7 @@ Brief sections used: Messaging (approved lines, Message by job), Use cases (angl
 Research used: `marketing/research/ad-platforms.md` (RSA limits, policies, checked 2026-12-05); `marketing/research/keywords.md`; `marketing/seo/keyword-map.md`
 Experiment: EXP-R1-23 (variants A and B; variable: message, headlines 1 and 2 and description 1 pinned); `BASE` for all other ad groups
 Launch timing: post-launch (from Tue 12 Jan 2027)
-Status: in review
+Status: ready for human
 
 # Google Search ads
 

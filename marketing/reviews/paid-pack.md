@@ -127,3 +127,115 @@ The other items were checked. Every action is taken by a human, and Dave approve
 ## Queue note for the strategist
 
 The paid copy is on time for the Fri 18 Dec build if the writer's fixes come back by Thu 10 Dec. I can turn the re-review around the same day. The only paid items that depend on Dave are F1 (free offer) and the existing VAT and science-page gates. Together, those three decide whether "First 25 users free", the Pricing sitelink and SD5 can run.
+
+---
+
+## Re-review, 6 Dec
+
+Reviewer: brand-reviewer. Date: Sun 6 Dec 2026. Each of the six resubmitted files was reviewed again from the start against all 17 checks, not only against the earlier edits. Sources were the same as in the first review, plus `marketing/flags.md` as it stands after the main session added F1 to F6 (section "Raised by brand-reviewer on the paid pack (6 Dec)"), `marketing/creative/asset-list.md` and `marketing/creative/briefs/linkedin-ads-set-1.md`.
+
+| File | Verdict |
+|---|---|
+| `marketing/paid/ads-linkedin.md` | **Ready** |
+| `marketing/paid/ads-google.md` | **Ready** |
+| `marketing/paid/plan.md` | **Ready** |
+| `marketing/paid/testing.md` | **Ready** |
+| `marketing/paid/optimisation.md` | **Ready** |
+| `marketing/paid/tracking-needs.md` | **Ready** |
+
+**Ready does not clear the gates.** The copy is approved as written, but three lines still run only when Dave clears their gates before the Fri 18 Dec build:
+- "First 25 users free" (F1, Ruling 3)
+- SD5, "linked to every source" (science page)
+- the UK Pricing sitelink (VAT).
+
+The fallbacks for each are written into `ads-google.md` section 6 and `ads-linkedin.md`, so no further review is needed if a gate fails, **as long as the fallback is applied exactly as written**. Any other change comes back here.
+
+### Earlier issues: all resolved
+
+**ads-linkedin.md**
+- Variant B is now B-alt. "What people learn fades without use. Embed keeps what matters fresh. Backed by science." recounts at 87. The hypothesis wording, notes and header are all updated, and the registry change is flagged (flags.md, "Test rules").
+- The Round 2 placeholders now use `[VERIFY: …]`, and the round-slot point is left to `growth-lead`.
+- L3 and L4 keep asset LI-3, and each upload has a distinct file name built from its ad name. This is consistent with `linkedin-ads-set-1.md` ("renamed by `paid-media-manager` with that experiment's full name").
+- The free-offer gate is stated and marked `[HUMAN]`.
+
+**ads-google.md**
+- Sitelinks are now variant-neutral or tagged through a final URL suffix, never `_a_` or `_b_`.
+- The Pricing sitelink never runs in US campaigns, and runs in UK campaigns only if VAT is answered in the brief.
+- The SD5 gate and its pre-test fallback are in section 6, and also cover G9.
+- The CEO_CULT placeholder is now `[VERIFY: …]`.
+- New and correct: campaigns stay paused, not active with a future start date, and G5 is switched on with the non-brand ads, after the live test sign-up.
+
+**plan.md**
+- G5 now waits for the live test sign-up and the go / no-go check.
+- The paused-not-scheduled rule is in section 8 and decision 11.
+- Aggressive is now 56.25% (£4,500) and 31.25% (£2,500).
+- The split is stated as 75/25 across the four hub campaigns, or 77.5/22.5 with L5, and is now one decision for Dave.
+- The note about £286 a day is addressed to the strategist.
+- Every percentage and pound figure in all three scenarios was recalculated, by campaign, by stage, by market and by LinkedIn split. All match, each column totals £4,000, £6,250 and £8,000, and the subtotals match `launch-plan.md` section 8.
+
+**testing.md**
+- B-alt is recorded and the length confounder is removed.
+- The auction claim is replaced with a `[VERIFY]` and no assumption.
+- The thresholds point to flags.md "Test rules".
+
+**optimisation.md**
+- The role placeholder and the frequency `[VERIFY]` items both point to flags.md entries that exist.
+
+**tracking-needs.md**
+- `RT_SIGNEDUP` is now excluded from all of L1 to L4 or from none of them, and is never changed mid-test.
+- The header lists the `[VERIFY]` items, and flags.md now holds them.
+
+### Full re-check: no new issues in the drafts
+
+- **Facts and numbers (rule 1).** Checked against the brief:
+  - Every ad line is the brief's wording or a marked excerpt.
+  - "£3,600 a year" (`optimisation.md`) matches the 100-learner worked example and is used internally only.
+  - The internal planning sums were recalculated by hand: 670 to 1,000 clicks; £4,700 to £10,000; 75 to 300 clicks; 20,000 to 25,000 impressions; £300 and £450.
+- **Science (rule 2).** Only Roediger & Karpicke, 2006 appears in ad copy (L-D), word for word, with its source in the visible 150 characters. It is not framed as an Embed result. No Kerfoot, no Tatel & Ackerman in any truncated format, and no "proven" or percentages.
+- **Character counts (rule 5).** All lines were recounted after the changes, including:
+  - B-alt 87, R-A 87, C-B 141, L-D 150, K-1 headline 67, P-1 headline 33
+  - Google: "See who still knows what to do" 30, "Behaviours leaders want to see" 30, both 90-character descriptions, and the cyber description 79.
+  All are within the research limits. RSA counts are within 15 headlines and 4 descriptions, with the minimums met.
+- **Research facts.** The CPC medians ($9.16 UK, $8.99 US), £2.64, $9.89, the $10 daily minimum, Google's two-times daily spend and the 50,000 audience guide all match `ad-platforms.md`, with their `[VERIFY]` marks kept.
+- **Rule 3 and timing (rules 8 and 15).**
+  - Every build, tag, spend, pause and switch-on step is a human action.
+  - Nothing is switched on in the dead zone.
+  - Every header has an experiment ID or `BASE`, and a launch timing.
+  - The pre-launch ad uses only Book a demo. Post-launch ads put Get started free first, and Book a demo appears only as a secondary sitelink.
+- **Voice and guardrails (rules 3, 9, 10, 11, 12).** A search of all six files found:
+  - no banned words, exclamation marks, "learners" or vision headlines
+  - no integration or delivery route, VAT statement, monthly terms, patent, sector or size in copy, US-dollar price, competitor, Create promotion or customer
+  - "Teams" appears only as the brief's "Teams stay ready".
+  - All links come from the brief's tables.
+- **Personal data (rule 16).** None. Reporting is counts only, and Create exclusions are uploaded in the tool, never stored here.
+
+### Flag coverage (rule 17): additions needed in flags.md, not in the drafts
+
+Every gap in the six files is marked `[HUMAN: …]` or `[VERIFY: …]`, so the pre-live search finds them all. The following are not yet listed in `marketing/flags.md`. They are listed below for the main session to add (new flag F7). They don't hold the verdicts, because the fix belongs in flags.md, not in the drafts.
+
+| Placeholder | File | Owner |
+|---|---|---|
+| LinkedIn intro and headline maximums (`[VERIFY: maximums on LinkedIn Help a426534…]`). The first review said this was covered, but the research flag lists only button labels, so it is not covered. | ads-linkedin.md | market-researcher |
+| Round 2 IDs for R-A vs R-B, and for L-D (EXP-R1-27 round slot) | ads-linkedin.md | growth-lead |
+| Angle code for `CEO_CULT` | ads-google.md, tracking-needs.md | growth-lead |
+| Variant-neutral angle and variant codes for shared sitelinks | ads-google.md, tracking-needs.md | seo-conversion-specialist, growth-lead |
+| Maximum cost-per-click cap for Google Round 1 (`[HUMAN: confirm cap]`) | ads-google.md | Dave |
+| Google's guidance on the minimum conversions needed for automated bidding | ads-google.md | market-researcher |
+| Whether the "website visits" or "website conversions" objective is available before the tag has data | plan.md | market-researcher |
+| Zapier route from LinkedIn Lead Gen Forms (not used in Round 1) | plan.md | automation-architect |
+| Retargeting image LI-6: A0 or a new brief | plan.md | creative-director |
+| Round 2 window, Mon 25 Jan to Fri 5 Feb (`[HUMAN: confirm window]`) | testing.md | Dave, with the reserve flag |
+
+### Notes for the strategist (not draft issues)
+
+- **flags.md, "UK/US split: one decision"** still says "the paid plan proposes about 80/20". The plan now proposes 75/25 across the four LinkedIn hub campaigns (77.5/22.5 with L5) and about 77/23 across paid media in the standard scenario. 80/20 is the aggressive scenario. Please correct the wording when you tidy flags.md, so Dave decides on the right numbers.
+- **flags.md, paid-media-manager item 1** still says "drafts or paused, with start dates set". Add "paused, not active with a future start date" so it matches the plan.
+- **Creative and paid disagree on LI-4.** `creative/briefs/linkedin-ads-set-1.md` says the pre-launch demo ad "would need its own experiment ID", but the paid pack runs it as `BASE`. This is not a rule breach, because the taxonomy allows `BASE`. `growth-lead` should confirm, and `creative-director` should align the brief.
+
+### Status
+
+All six files are **Ready** and move to `ready for human`. They can go into the daily review for Dave together with `keywords.md`. Dave's approval is needed by Fri 18 Dec, along with gates F1, the science page and VAT.
+
+### Queue
+
+The resubmission came back on Sun 6 Dec, four days ahead of the Thu 10 Dec date. The paid pack is no longer on the review queue's critical path.
