@@ -67,6 +67,20 @@ Last tidied: Sat 5 Dec 2026 (launch-strategist). "Needed by" dates come from `ma
 - [ ] Customer launch kit: (a) its one link (https://learnt.ai/embed-science) is untagged because the taxonomy has no code for it. Growth-lead: should customer-kit links get a code (it could share the sales-collateral code requested for the one-pager)? (b) Dave: do you approve `[EDIT: ...]` as a customer-fill marker that ships in the published kit? It isn't one of CLAUDE.md's two placeholder types, so a pre-launch search for `[HUMAN` and `[VERIFY` won't catch it. (raised by: content-marketer, marketing/content/customer-launch-kit.md; brand-reviewer, marketing/reviews/content-customer-launch-kit.md)
 - [ ] The brief's short security wording says "Learner names…" and "learner data", but the house style bans "learners" outside pricing. The content drafts keep the security wording verbatim, as the brief requires. Confirm that's right, or add an employee-facing version to the brief. (raised by: content-marketer, marketing/content/customer-launch-kit.md)
 
+## Social (raised by social-media-manager, 6 Dec)
+
+- [ ] Over the break (19 Dec to 4 Jan): no posts from any account (recommended), or the one optional founder post OPT-01 on about Wed 30 Dec? It's drafted in marketing/social/founder-posts.md but not queued. (raised by: social-media-manager, marketing/social/calendar.md)
+- [ ] Approval deadlines for the Buffer campaign: CO-01 and CO-02 by Tue 8 Dec (otherwise dropped); EXP-R1-24 itself and the pre-Christmas posts by Mon 14 Dec (first slot Tue 15 Dec 08:30); all January posts by Fri 18 Dec. (raised by: social-media-manager, marketing/social/calendar.md)
+- [ ] David and Aidan to approve every post drafted in their voice, and to supply or delete the optional personal lines marked `[HUMAN: founder to supply or approve]` (DL-04, AB-01, AB-05, OPT-01). (raised by: social-media-manager, marketing/social/founder-posts.md)
+- [ ] Product Hunt listing URL, needed by Fri 8 Jan for the launch-day posts CO-10, DL-05 and AB-05. (raised by: social-media-manager, marketing/social/buffer-queue.csv)
+- [ ] Launch blog post slug (already flagged by content-marketer) is also needed by Fri 8 Jan for CO-11. If the post isn't live on 12 Jan, CO-11 is skipped. (raised by: social-media-manager, marketing/social/linkedin-posts.md)
+- [ ] Who runs the Learnt.ai company page and Buffer on launch day, and who does the 07:45 go / no-go check (announcement approved, sign-up open, Product Hunt URL in the posts, embargo unchanged) and pauses the queue if any answer is no? (raised by: social-media-manager, marketing/social/calendar.md)
+- [ ] Can Buffer schedule to David's and Aidan's personal LinkedIn profiles as well as the company page, and does it take a separate link or need the link inside the text? [VERIFY: Buffer help pages]. automation-architect: no Buffer zap spec exists yet; the queue uses a `{link}` token and adds `post_id`, `variant`, `voice`, `buffer_tag` columns after `approved`. (raised by: social-media-manager, marketing/social/buffer-queue.csv)
+- [ ] Growth-lead: the taxonomy has no message-angle code for security posts (CO-16 uses `proof` provisionally), and no post-ID slot, so posts with the same angle share one UTM and per-post clicks must come from Buffer or LinkedIn analytics. Add a `SEC` angle, and accept per-post reporting from the platforms? (raised by: social-media-manager, marketing/social/linkedin-posts.md)
+- [ ] CO-09 quotes the brief's Kerfoot wording, which says the trial's scenarios went "by email". Readers might take that as how Embed delivers practice, which is an open question in the brief. Keep the quotation as is, or swap CO-09 for the Martinengo claim? (raised by: social-media-manager, marketing/social/linkedin-posts.md)
+- [ ] Posting times (founders 08:30, company 12:00, US-morning slots 15:00 UK) are a proposal, not research. Should market-researcher look into LinkedIn organic timing? (raised by: social-media-manager, marketing/social/calendar.md)
+- [ ] Creative-director: five new text cards (REQ-1 to REQ-5 in marketing/social/linkedin-posts.md) aren't in the asset list. REQ-1 is needed by Fri 11 Dec, the rest by Fri 8 Jan. (raised by: social-media-manager, marketing/social/linkedin-posts.md)
+
 ## Assets
 
 - [ ] Where will the press kit be hosted (a page on learnt.ai or a shared folder), and who uploads it? (raised by: launch-strategist, launch-plan.md)
@@ -124,6 +138,27 @@ Priority order only: social handles (press kit, Product Hunt, social calendar); 
 - [x] Sign-off: Dave approves everything personally, through a daily review pack. (Dave; recorded in the brief)
 - [x] Founders' LinkedIn profiles: update before launch. Draft in marketing/social/founder-profiles.md. (Dave; recorded in the brief)
 - [x] "Before launch" calls-to-action note: confirmed. (Dave; recorded in the brief)
+
+## Raised by community-launch-manager (6 Dec)
+
+Product Hunt (needed by Fri 18 Dec unless stated):
+- [ ] Pick the Product Hunt tagline (EXP-R1-26): A "Your people, measurably better at what matters." (recommended), B "Competent, not just trained.", C both lines joined, or D the vision line. See marketing/community/product-hunt/listing.md. (raised by: community-launch-manager, product-hunt/listing.md)
+- [ ] Hunter: research says Product Hunt sees no advantage in a third-party hunter. Agree that David hunts it himself, with Aidan as a maker, and that David posts the maker comment? (raised by: community-launch-manager, product-hunt/prep-checklist.md)
+- [ ] David and Aidan to approve the maker comment as their words, and decide whether to add one personal line of their own. (raised by: community-launch-manager, product-hunt/maker-comment.md)
+- [ ] Is a scheduled Product Hunt launch publicly visible before its day? If yes, don't schedule until it can't break "no public announcement before L". [VERIFY on producthunt.com] (raised by: community-launch-manager, product-hunt/prep-checklist.md)
+- [ ] Product Hunt staff reportedly review launches at least the day before, when Embed is still demo-only. Tell them sign-up opens at 08:00 UK on 12 Jan, or offer a demo? And if sign-up isn't open at 07:45 UK on the day, postpone Product Hunt? (raised by: community-launch-manager, product-hunt/prep-checklist.md)
+- [ ] Launch-day reply rota for six blocks across UK and US hours, including whether anyone covers 00:00 to 06:30 UK. Needed by Fri 8 Jan. (raised by: community-launch-manager, product-hunt/prep-checklist.md)
+- [ ] The reply guide has items the brief doesn't answer, each marked [HUMAN: answer]: VAT; free 25 when paying monthly; whether the free 25 is ongoing; dollar prices; discounts; delivery route, integrations, SSO and mobile app; languages; accessibility; which AI models; subprocessor list and DPA; security questionnaires; customers or results; funding, team size and founding year; patent; follow-ups on the earlier tools. Answers go into the brief. Needed by Fri 8 Jan. (raised by: community-launch-manager, product-hunt/reply-guide.md)
+- [ ] After launch, may posts mention any Product Hunt badge or rank? Default: no. (raised by: community-launch-manager, product-hunt/launch-day-runbook.md)
+- [ ] seo-conversion-specialist: confirm two new Product Hunt links built to the taxonomy (maker-comment sign-up `..._story_signup_a_dl`; reply-guide Book a demo `..._story_demo_a_dl`). (raised by: community-launch-manager, product-hunt/listing.md)
+
+Launch sites and communities:
+- [ ] Approve listing Embed on G2, Capterra (with GetApp and Software Advice), TrustRadius and SaaSHub from Wed 13 Jan, free listings only; and who creates the vendor accounts. eLearning Industry only if a non-LMS category exists. Show HN, BetaList, AI directories, Indie Hackers and AlternativeTo are skipped (reasons in marketing/community/launch-sites/README.md). (raised by: community-launch-manager, launch-sites/README.md)
+- [ ] SaaSHub verification: by learnt.ai domain email (no website change) rather than a meta tag on the Bubble site? Which address, and who renews it quarterly? (raised by: community-launch-manager, launch-sites/saashub.md)
+- [ ] Review-site price fields stay empty until the brief answers VAT (and US prices, for dollar fields). (raised by: community-launch-manager, launch-sites/g2.md)
+- [ ] Before any community post, a human must read each group's current rules (L&D Shakers Code of Conduct; r/instructionaldesign and r/humanresources sidebars; Linked:HR and Learning, Education and Training Professionals group rules; CIPD Community terms; Hacking HR; SHRM Labs) and record them via market-researcher. Who posts in each, from their own account? (raised by: community-launch-manager, communities/README.md)
+- [ ] Full references for the six science claims used in community posts (no links allowed there): needed from the science page's confirmed source list. (raised by: community-launch-manager, communities/ld-shakers.md)
+- [ ] growth-lead: add community and launch-site slugs to the taxonomy (tracking plan section 9), plus one for the "Learning, Education and Training Professionals" group if a link is ever allowed. (raised by: community-launch-manager, communities/learning-education-training-professionals.md)
 
 ## Raised by brand review (5 Dec)
 

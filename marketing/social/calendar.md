@@ -172,6 +172,13 @@ Launch-day posts invite people to "take a look and share feedback" on Product Hu
 | DL-03, AB-03, DL-04, AB-04, CO-06 to CO-09 | Fri 18 Dec | Playbook: January approved before the break |
 | Launch day and after: CO-10 to CO-23, DL-05 to DL-08, AB-05 to AB-09 | Fri 18 Dec (or Fri 8 Jan at the latest, with Product Hunt URL and blog slug filled) | Queue before the break; fill the two URLs on return |
 
+## About `buffer-queue.csv`
+
+- One row per scheduled post (40 rows). OPT-01 isn't included.
+- Columns, in order: `date`, `time` (UK), `channel`, `account`, `text`, `link`, `image_ref`, `experiment_id`, `launch_timing`, `review_status`, `approved`, then four the growth taxonomy asks for: `post_id`, `variant`, `voice`, `buffer_tag` (taxonomy section 4: tag = `EXP_VAR_VOICE`, `BASE_X_CO` for always-on posts).
+- `approved` is blank in every row. Only a human sets it; the Zapier flow sends only rows marked `approved` to Buffer. `review_status` is `in review` until `brand-reviewer` returns Ready.
+- `text` holds `{link}` where the row's `link` goes. `[HUMAN: automation-architect to confirm whether the flow substitutes it, or Buffer takes the link separately]`
+
 ## Before anything goes into Buffer
 
 - [ ] Both founders' profiles confirmed live (founder posts only)
