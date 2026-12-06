@@ -5,7 +5,7 @@ Brief sections used: Vision (vision, mission, What we believe, How Embed deliver
 Research used: none
 Experiment: none (BASE)
 Launch timing: both (one page; the call-to-action block switches on launch day, set out in section 8)
-Status: draft
+Status: in review (second review; fixes from marketing/reviews/web-about.md, 5 Dec 2026)
 
 ---
 
@@ -14,15 +14,17 @@ Status: draft
 - **Story numbers are exact:** "a combined 35+ years in people development", "110 AI tools", "more than 34,000 people" (the brief's approved story line uses "people"). The 35+ years are never split between David and Aidan. Founder bios use only the founders table.
 - **The tool library.** The brief's "Why we changed course" line mentions closing the tool library. That closure is an open question, so this page says "we've put our focus on Embed" instead, as the brief instructs.
 - **No link to the founders' LinkedIn profiles** until Dave confirms they're live (CLAUDE.md).
-- **AI Community of Practice** is mentioned only to show we're part of the conversation. Its link is untagged and sits away from any call to action.
-- Links on this page are untagged (taxonomy rule 6). Title and meta: `[pending seo-conversion-specialist]`.
+- **AI Community of Practice** is mentioned only to show we're part of the conversation. It now sits straight after the founders (section 6), where Aidan's role is already mentioned, and well away from the call to action. Its link is untagged.
+- **Naming.** The first product mention is "Embed by Learnt.ai" (section 3), as the brief's "Naming" rule asks.
+- Links on this page are untagged (taxonomy rule 6). Title and meta come from `marketing/seo/on-page.md`, option A.
 
 ---
 
 ## SEO
 
-- Page title: `[pending seo-conversion-specialist]`
-- Meta description: `[pending seo-conversion-specialist]`
+- Page title: About Learnt.ai | Built for a world where people still matter
+- Meta description: Lots of people are talking about AI. We're focused on the people it affects. Meet David Law and Aidan Brooks, the founders of Learnt.ai.
+- Fallback title if option A is cut in results: About us | Embed by Learnt.ai
 
 ---
 
@@ -53,7 +55,7 @@ That's why we exist: not to make training more effective, but to make sure human
 - AI is likely to change every part of work and life.
 - People will continue to play an essential role.
 - Human capability has to keep pace, and organisations need to be able to see it.
-- AI should strengthen people, not replace them. Embed uses AI in exactly that way: it drafts, people decide.
+- AI should strengthen people, not replace them. Embed by Learnt.ai uses AI in exactly that way: it drafts, people decide.
 
 **How Embed delivers it:** it keeps what matters fresh in people's heads, and gives leaders a living picture of what their people can do, so capability keeps pace as work changes.
 
@@ -94,7 +96,19 @@ Nimbus Learning's long-standing aim, learning that makes people safer, better an
 
 ---
 
-## 6. AI and your people
+## 6. Part of the conversation
+
+Aidan facilitates the AI Community of Practice, where L&D professionals from around the world meet monthly to explore what AI means for their work.
+
+By L&D professionals. For L&D professionals.
+
+It's an industry community, separate from our commercial work.
+
+Text link: learnt.ai/join-the-community → https://learnt.ai/join-the-community (untagged)
+
+---
+
+## 7. AI and your people
 
 ## You know what your AI can do. Do you know what your people can do?
 
@@ -107,18 +121,6 @@ Embed keeps what matters fresh in your people's heads, and shows you who can do 
 Text link: How it works → https://learnt.ai/embed-how-it-works
 
 (Hopes and fears rule: the fear is named once, answered with the hope from the CEO row, and followed by an action. The section doesn't end on fear.)
-
----
-
-## 7. Part of the conversation
-
-Aidan facilitates the AI Community of Practice, where L&D professionals from around the world meet monthly to explore what AI means for their work.
-
-By L&D professionals. For L&D professionals.
-
-It's an industry community, separate from our commercial work.
-
-Text link: learnt.ai/join-the-community → https://learnt.ai/join-the-community (untagged)
 
 ---
 
