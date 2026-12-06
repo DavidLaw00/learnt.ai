@@ -238,3 +238,4 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] Founder-post test (EXP-R1-24): if both founders' profiles aren't live by Tue 15 Dec, the whole test moves to January. Agreed? (social/calendar.md)
 - [ ] CO-15 (launch pricing post): keep "Self-serve: sign up and start, no sales call needed." alongside "First 25 users free"? Currently dropped. (social/linkedin-posts.md)
 - [ ] For growth-lead: reword EXP-R1-24's hypothesis as a comparison of angle families. (growth/experiments.md)
+- [ ] Who swaps the pre-launch press fact sheet for the launch one at 08:00 GMT on 12 Jan? (pr-manager, press/press-kit.md)
