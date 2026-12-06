@@ -23,7 +23,7 @@ Its AI drafts questions and scenarios from an organisation's own content, and a 
 
 People get no more than 3 minutes a week of practice; leaders see who can actually do what.
 
-Why your readers: AI that strengthens people, with human review built in.
+Why your readers: enterprise AI with human review built in.
 
 If you accept embargoes, reply and I'll send the release with the date. [HUMAN: choose spokesperson] can brief you before 18 December or from 5 January.
 
@@ -34,7 +34,7 @@ https://learnt.ai/embed-science?utm_source=venturebeat&utm_medium=press&utm_camp
 ---
 
 Notes:
-- About 147 words, counting the personalisation line at 15 words and the spokesperson as two.
+- About 145 words (the "why your readers" line was shortened so it doesn't repeat "strengthen people"), counting the personalisation line at 15 words and the spokesperson as two.
 - "Uses AI to strengthen people, not replace them: it drafts, people decide" is the brief's What we believe line, applied to Embed (review 6 Dec, issue 1). No exclusivity claim about how Embed uses AI.
 - The security line is quoted exactly from the brief's short version (its "Learner" wording is a known flag in `marketing/flags.md`, Content). Don't add certifications; they belong to Bubble, AWS, OpenAI and OpenRouter, and hosting is in the US.
 - If asked which models or services are used, answer only from the brief's suppliers table (`follow-ups.md`).

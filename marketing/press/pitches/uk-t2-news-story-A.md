@@ -5,7 +5,7 @@ Brief sections used: Our story ("What we built first", "Why we changed course", 
 Research used: `marketing/research/publications.md` rows 22, 24 (checked 2026-12-05)
 Experiment: EXP-R1-25, variant A (`STORY`), message (pitch angle)
 Launch timing: pre-launch
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 Send: Wed 16 Dec 2026 (L-27). Replace `{publication}` and `{outlet-slug}` from `media-list.md`.
 
@@ -21,7 +21,7 @@ Learnt.ai built a library of 110 AI tools for instructional design, and role-bas
 
 Their focus now is Embed: no more than 3 minutes a week of questions and realistic scenarios on what matters, and a live view for leaders of who can actually do what. AI drafts; a person approves every question. It's self-serve, about 20 minutes to set up.
 
-Why {publication}'s readers: a UK team that knows AI from the inside, and chose people.
+Why {publication}'s readers: a UK company whose founders know AI from the inside, and chose people.
 
 If you accept embargoes, reply and I'll send the release with the date. [HUMAN: choose spokesperson] can brief you before 18 December or from 5 January.
 
@@ -32,7 +32,7 @@ https://learnt.ai/embed-science?utm_source={outlet-slug}&utm_medium=press&utm_ca
 ---
 
 Notes:
-- About 140 words, counting the personalisation line at 15 words and the spokesperson as two.
-- "Knows AI from the inside, and chose people" is from the brief's Our story. "UK team": Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wales.
+- About 142 words, counting the personalisation line at 15 words and the spokesperson as two.
+- "Know AI from the inside, and chose people" is from the brief's Our story. "UK company": Learnt.ai is a trading name of Nimbus Learning Ltd, registered in England and Wales. The brief doesn't say where the team is or how big it is, so the pitch says nothing about the team (review 6 Dec, issue 2).
 - "First 25 users free" and prices stay in the embargoed release, not the pre-launch pitch (taxonomy: `EASE` is post-launch).
 - Don't say anything about the tool library's future. "Changed course" and "their focus now is Embed" only.
