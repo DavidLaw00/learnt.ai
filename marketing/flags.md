@@ -222,3 +222,13 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] Compliance Week: no confirmed route for vendor news; drop or find a route. (press/media-list.md)
 - [ ] One rule on prices before launch: prices only in the embargoed release (strategy), or prices as plain facts anywhere but with no sign-up wording (reviewer's one-pager ruling)? (press/strategy.md)
 - [x] Ruling recorded: until the brief answers the monthly question, press copy uses "First 25 users free", annual prices and examples, and the custom-price line only. No monthly prices, monthly examples or "Pay annually and save 20%". (brand-reviewer)
+
+## Raised by brand-reviewer on the paid pack (6 Dec)
+
+- [ ] "First 25 users free" in ads: confirm by Fri 18 Dec there's no condition a reader would need to know, such as a time limit or monthly vs annual payment. If there is one, add it to the brief, or the line comes out of the ads (UK advertising rules on free offers). (paid/ads-*.md)
+- [ ] Pre-launch "Book a demo" ad (5–11 Jan): pr-manager to confirm it doesn't weaken the embargoed press story; Dave decides. (paid/plan.md)
+- [ ] Google "Pricing" sitelink: left out of US campaigns until the brief answers US prices; in UK campaigns only if VAT is answered in the brief by 12 Jan. (paid/ads-google.md)
+- [ ] UK/US split: one decision. Earlier flag says 70/30; the paid plan proposes about 80/20. (paid/plan.md)
+- [ ] Test rules: confirm the winner thresholds (20% gap, 20% guardrail, significance check?), click-through as the Round 1 decision measure, and the switch of EXP-R1-21 variant B to the shorter "B-alt". (paid/testing.md; growth-lead)
+- [ ] Who applies the weekly optimisation rules once ads are live? (paid/optimisation.md)
+- [ ] For market-researcher: LinkedIn frequency reporting and auction behaviour for same-audience campaigns; TidyCal redirect after booking; conversion counting and attribution windows on both platforms; LinkedIn and Google tag set-up; URL rules for retargeting audiences. (paid/tracking-needs.md)

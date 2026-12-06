@@ -2,10 +2,10 @@ Purpose: (A) The reply that sends the release, under embargo, to journalists who
 Audience: Risk, compliance or assurance lead; Head of L&D (through each title's readers)
 Channel / placement: Press: (A) replies in the same thread to wave 0 and 1 journalists; (B) Corporate Compliance Insights vendor news section, Dark Reading Products & Releases (release embedded, not attached), Infosecurity Magazine press-release address (`media-list.md`)
 Brief sections used: Embed at a glance, Use cases (Compliance, Cyber security angles), The founders, The product (Evidence trail, Human review), Calls to action
-Research used: `marketing/research/publications.md` rows 35, 39, 40 (checked 2026-12-05)
+Research used: `marketing/research/publications.md` rows 35, 39, 40; `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion behind the 08:00 GMT embargo lift; `[VERIFY]` there); both checked 2026-12-05
 Experiment: none (links use `BASE`)
 Launch timing: post-launch (part A is sent before launch, under embargo)
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 ---
 
@@ -35,13 +35,13 @@ Learnt.ai launched Embed today. {Compliance:} "Everyone passed the course. Embed
 
 People get no more than 3 minutes a week of practice built from their organisation's own policies. Leaders see who can actually do what, with dated evidence behind every capability. AI drafts; a person approves every question.
 
-The full release is below. Founder David Law spent eight years at a sector skills body, latterly as Head of Quality, assuring competence schemes, and is available for comment.
+The full release is below. Founder David Law spent eight years at a sector skills body, latterly as Head of Quality, assuring competence schemes. `[HUMAN: spokesperson]` is available for comment.
 
-{Corporate Compliance Insights only:} He could also write a vendor-neutral opinion piece on keeping competence evidence current.
+{Corporate Compliance Insights only:} `[HUMAN: spokesperson; byline author]` could also write a vendor-neutral opinion piece on keeping competence evidence current.
 
 Get started free: https://learnt.ai/signup?utm_source={outlet-slug}&utm_medium=press&utm_campaign=base_press_{mkt}&utm_content=risk_{uc}_compl_signup_x_co
 
-[Release pasted in full: US version for US titles]
+[Release pasted in full: UK version for UK titles (Infosecurity Magazine), US version for US titles (Corporate Compliance Insights, Dark Reading)]
 
 [HUMAN: sender name], Learnt.ai
 
@@ -49,7 +49,8 @@ Get started free: https://learnt.ai/signup?utm_source={outlet-slug}&utm_medium=p
 
 Notes:
 - Part B is about 115 words before the release (about 128 with the Corporate Compliance Insights line), counting the personalisation line at 15 words.
-- "Available for comment" assumes David is a spokesperson `[HUMAN: choose spokesperson]`.
+- The spokesperson is a placeholder in the copy itself until Dave chooses (open flag "Who is the press spokesperson"). David's background sentence stays: it's a fact from the founders table.
+- **Infosecurity Magazine:** this release on L is its only approach in launch week. It gets no follow-up to the release. Its B6 op-ed offer (`uk-t3-sector-compl.md`) goes from Thu 21 Jan, only if the release drew no interest, and replaces the wave 2 follow-up, so the title gets two approaches in total, never two in one week.
 - Part A is a reply, not a follow-up.
 - Corporate Compliance Insights asks vendor authors to avoid sales pitches; the cover note stays factual. Its opinion offer is B4 in `bylines.md`; there's no separate wave 3 pitch to this title.
 - On L at 08:00 GMT, journalists holding the embargo get the short "embargo lifted" note in `follow-ups.md`.

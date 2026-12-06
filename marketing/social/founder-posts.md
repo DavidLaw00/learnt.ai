@@ -38,7 +38,9 @@ From `marketing/growth/experiments.md`: at least four posts per variant, alterna
 
 Four A and four B; each pair swaps order so neither variant always gets the December slot. All eight are text only (no image) and between about 75 and 110 words, so format doesn't muddy the result. Week 1 (7 to 11 Dec) has no founder posts: approvals and the profile update come first, and the experiment needs Dave's approval before it runs.
 
-**Confounders named:** each post has a different topic; December's last week and early January may behave differently; Fri 18 Dec is the last working day before the break. All are why the result is directional only.
+**Confounders named:** each post has a different topic; B posts each address one audience row (AB-01 Head of L&D, DL-02 risk or compliance lead, DL-03 and AB-04 CEO); A posts address all; December's last week and early January may behave differently; Fri 18 Dec is the last working day before the break. Each variant uses four different openings, so the test compares families of angles (`STORY` vs `FEAR-AI`), not two single openings (`growth-lead` asked to reword the EXP-R1-24 hypothesis to match). All are why the result is directional only.
+
+**If the profiles aren't live by Tue 15 Dec:** the whole test moves to January, not half of it. The December slots are left empty and `growth-lead` and Dave set the new January slots for all eight posts; no half-run test. `[HUMAN: Dave to confirm profiles are live by Tue 15 Dec]`
 
 ---
 
@@ -77,7 +79,7 @@ If you lead L&D, you may have a worry: that your role gets sidelined as AI chang
 
 I'm Aidan Brooks, co-founder and commercial lead at Learnt.ai.
 
-I see it differently. AI is changing the work. Make sure your people change with it, and prove it.
+I see it differently. [HUMAN: founder to supply or approve this opinion line, or delete it] AI is changing the work. Make sure your people change with it, and prove it.
 
 That's a chance to lead the human side of AI, with evidence for the board: what stuck, what slipped and what it did for the business.
 
@@ -86,7 +88,7 @@ It's why we built Embed.
 If you'd like to see it, book a demo: {link}
 ```
 
-Note: "I see it differently" is an opinion drawn from the brief's hope for this row. `[HUMAN: founder to supply or approve]`
+Note: "I see it differently" is an opinion drawn from the brief's hope for this row. The marker sits in the text (and the CSV row) so the row can't be approved until Aidan approves or deletes the line.
 
 ### DL-02 · David Law · Thu 17 Dec 2026, 08:30 (L-26)
 
@@ -183,7 +185,7 @@ I spent years making sure people in energy and utilities were competent, not jus
 
 I'm David Law, founder of Learnt.ai. For eight years I was at Energy & Utility Skills, the sector skills body for energy, utilities and waste, latterly as Head of Quality: assuring learning, assessment and competence schemes against employer-defined standards.
 
-[HUMAN: founder to supply or approve: optional one line on what that work taught you]
+[HUMAN: founder to supply or approve: optional, one sentence at most, on what that work taught you; otherwise delete]
 
 Embed brings that same assurance to any organisation, with dated evidence behind every capability, so you can show people are competent, not just trained.
 
@@ -227,7 +229,7 @@ If Dave would rather keep a light presence, this one post is ready for review. I
 ```text
 As AI changes work, keep your people growing with it.
 
-I'm [David Law, founder | Aidan Brooks, co-founder and commercial lead] of Learnt.ai.
+I'm [HUMAN: Dave to choose the founder; use 'David Law, founder' or 'Aidan Brooks, co-founder and commercial lead'] of Learnt.ai.
 
 [HUMAN: founder to supply or approve: one personal line about the year]
 
@@ -259,7 +261,7 @@ Up and running in about 20 minutes. First 25 users free.
 
 Get started free: {link}
 
-We're also on Product Hunt today. Take a look and share feedback: [HUMAN: Product Hunt listing URL]
+We're also on Product Hunt today. Take a look and share feedback: [HUMAN: Dave to approve linking to the Product Hunt listing (not in the brief's link table) and supply the URL]
 ```
 
 ### AB-05 · Aidan Brooks · Tue 12 Jan 2027, 10:00 (L)
@@ -273,18 +275,18 @@ We're also on Product Hunt today. Take a look and share feedback: [HUMAN: Produc
 ```text
 As AI changes work, keep your people growing with it.
 
-From today, any organisation can start with Embed by Learnt.ai, self-serve.
+From today, you can sign up for Embed by Learnt.ai and start. No sales call needed.
 
-I'm Aidan Brooks, co-founder and commercial lead at Learnt.ai. For the last decade I've worked with FTSE-level organisations on how they attract, develop and retain talent. Embed is what I think that work needs now: people who keep getting better at what matters, and leaders who can see it.
+I'm Aidan Brooks, co-founder and commercial lead at Learnt.ai. For the last decade I've worked with FTSE-level organisations on how they attract, develop and retain talent. Embed is what I think that work needs now [HUMAN: founder to supply or approve this opinion line, or delete it]: people who keep getting better at what matters, and leaders who can see it.
 
 Built from content you already have, in about 20 minutes. First 25 users free.
 
 Get started free: {link}
 
-We're on Product Hunt today too. Take a look and share feedback: [HUMAN: Product Hunt listing URL]
+We're on Product Hunt today too. Take a look and share feedback: [HUMAN: Dave to approve linking to the Product Hunt listing (not in the brief's link table) and supply the URL]
 ```
 
-Note: "Embed is what I think that work needs now" is Aidan's opinion. `[HUMAN: founder to supply or approve]`
+Note: "Embed is what I think that work needs now" is Aidan's opinion. The marker sits in the text (and the CSV row) so the row can't be approved until Aidan approves or rewrites the line.
 
 ---
 
@@ -367,7 +369,7 @@ Get started free: {link}
 ```text
 What does "competent" look like as evidence?
 
-I'm David Law, founder of Learnt.ai. For eight years at Energy & Utility Skills, my work was assuring competence against employer-defined standards.
+I'm David Law, founder of Learnt.ai. For eight years at Energy & Utility Skills, latterly as Head of Quality, my work was assuring learning, assessment and competence schemes against employer-defined standards.
 
 In Embed, each person's capability state shows what they can do today, in four measures: confidence, evidence strength, freshness and risk.
 
@@ -378,22 +380,23 @@ Get started free: {link}
 
 ### AB-08 · Aidan Brooks · Thu 21 Jan 2027, 08:30 (L+9)
 
-- **Audience:** CEO, MD or senior leader; Head of L&D (writing about the Employees row of Hopes and fears)
-- **Angle:** `FEAR-AI` (Employees row) · **Experiment:** none (`BASE`)
+- **Audience:** Head of L&D
+- **Angle:** `FEAR-AI` (Head of L&D row) · **Experiment:** none (`BASE`)
 - **Call to action:** Get started free
-- **Link:** `https://learnt.ai/signup?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=all_gen_fear-ai_signup_x_ab`
+- **Link:** `https://learnt.ai/signup?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=lnd_gen_fear-ai_signup_x_ab`
 - **Visual:** none (text only)
+- **Note:** changed from the Employees row on brand review (6 Dec, issue 8): the brief limits that row to launch and internal comms. Uses the Head of L&D row's fear, hope and line in the brief's wording. The row is also used in AB-01; reuse after launch is fine because no test runs.
 
 ```text
-Will I be replaced, or left behind?
+AI is changing the work. Make sure your people change with it, and prove it.
 
-Some of your people may be asking that as AI changes their work.
+If you lead L&D, the worry may be that your role gets sidelined as AI changes how people learn and work.
 
 I'm Aidan Brooks, co-founder and commercial lead at Learnt.ai. I've spent more than 20 years across education, skills, workforce development and talent, and I believe people will continue to play an essential role.
 
-The hope is staying valued, confident and good at the parts of the job that need a person. AI is changing your work. Embed helps you stay great at the parts that need you.
+The hope is leading the human side of AI, with evidence for the board: see what stuck, what slipped and what it did for the business.
 
-If you lead people, you can start them on it today. Get started free: {link}
+Get started free: {link}
 ```
 
 ### AB-09 · Aidan Brooks · Mon 25 Jan 2027, 08:30 (L+13)
@@ -441,7 +444,8 @@ Get started free: {link}
 - Every number and claim is from the brief: 110 AI tools, more than 34,000 people, a combined 35+ years, about 20 minutes, no more than 3 minutes a week, First 25 users free. No science claims are used in founder posts; the company page carries those.
 - David's background lines quote the founders table; Aidan's quote it too. Only employers in the table are named. Nimbus Learning is left out of the posts to keep them short.
 - AB-08 uses "more than 20 years" (Aidan's own figure in the table) and doesn't mention the combined 35+ years, so the 35+ isn't split.
-- AB-08 uses the Employees row of Hopes and fears, which the brief labels "launch and internal comms". It's used here inside a launch-period post addressed to leaders. Please confirm that's acceptable; if not, swap in the Head of L&D row.
+- AB-08 now uses the Head of L&D row of Hopes and fears (brand review 6 Dec, issue 8). The Employees row isn't used in any founder post.
+- Resubmission (6 Dec): AB-05 opens with the brief's self-serve wording; DL-07 uses the founders-table wording for David's work; opinion markers for AB-01 and AB-05 now sit inside the post text and the CSV rows; OPT-01's founder choice is a `[HUMAN]` placeholder; DL-04's optional line is limited to one sentence; EXP-R1-24 names the audience confounder and the 15 Dec profiles rule.
 - Every `FEAR-AI` post names the fear, answers it with the brief's hope, and ends on an action. None gives an AI statistic or forecast, or says AI will replace people.
-- Opinions not in the brief are marked for the founder (AB-01, AB-05, DL-04, OPT-01).
+- Opinions not in the brief are marked for the founder inside the text (AB-01, AB-05, DL-04, OPT-01).
 - No post names email, Slack, Teams, an app or any LMS as a delivery route or integration.

@@ -2,7 +2,7 @@ Purpose: Company-page LinkedIn posts for Embed by Learnt.ai from 9 December 2026
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead; Operations leader (each post names its row)
 Channel / placement: Organic LinkedIn (`LI-ORG`), Learnt.ai company page `[HUMAN: official handle]`, scheduled through Buffer. LinkedIn is proposed as the main organic channel; the launch strategist confirms channels. No other networks: the launch plan names none, and the brief has no handles.
 Brief sections used: The problem Embed solves; Proof: the science (claims, sources and Rules for evidence); Embed at a glance; The product; Getting started, in about 20 minutes; Pricing (approved lines); Security and data (short version); Use cases; Audience; Hopes and fears; Messaging (approved lines, Message by job, Calls to action including "Before launch"); Voice and style; Guardrails; Names, links and company details
-Research used: `marketing/research/calendar.md` (dead zone; Mon 18 Jan US holiday); `marketing/research/launch-sites.md` (Product Hunt: no asking for upvotes, `[VERIFY]` in that file)
+Research used: `marketing/research/calendar.md` (dead zone; Mon 18 Jan US holiday, `[VERIFY on opm.gov]` there); `marketing/research/launch-sites.md` (Product Hunt: no asking for upvotes, `[VERIFY]` in that file)
 Experiment: none. Company posts are `BASE` (always-on). No company-page test is registered in `marketing/growth/experiments.md`.
 Launch timing: both (CO-01 to CO-09 pre-launch; CO-10 to CO-23 post-launch)
 Status: in review
@@ -33,6 +33,7 @@ Status: in review
 - **Visual:** SO-6 science card: the Tatel & Ackerman claim, word for word, with source
 - **Experiment:** none
 - **Note:** only goes out if Dave approves it by the Tue 8 Dec daily review. If not, drop it; don't move it into a founder test slot.
+- **Go / no-go:** posts only if https://learnt.ai/embed-science is live and shows the claim quoted, `[HUMAN: Dave to confirm by Tue 8 Dec]`; otherwise dropped. It also needs the company page handle (`[HUMAN: official handle]`) by Tue 8 Dec, and Dave's answer on whether the company page may post about Embed before 12 Jan `[HUMAN: Dave to confirm the company page may post about Embed before 12 Jan]`. If that answer is no, CO-01 to CO-09 move to after launch or are dropped.
 
 ```text
 Knowing fades.
@@ -52,17 +53,18 @@ Embed by Learnt.ai is built to keep what matters fresh. See the science: {link}
 - **Audience:** all · **Use case:** general · **Angle:** `PROOF`
 - **Call to action:** See the science
 - **Link:** `https://learnt.ai/embed-science?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=all_gen_proof_science_x_co`
-- **Visual:** SO-6 science card: the Murre & Dros claim, word for word, with source
+- **Visual:** SO-6 science card: the Murre & Dros claim, word for word, with source (no headline on the card other than "What people learn fades without use.")
 - **Experiment:** none
 - **Note:** as CO-01, needs approval by Tue 8 Dec or it's dropped.
+- **Go / no-go:** posts only if https://learnt.ai/embed-science is live and shows the claim quoted, `[HUMAN: Dave to confirm by Tue 8 Dec]`; otherwise dropped. Same handle and company-page conditions as CO-01.
 
 ```text
-Forgetting was first measured in 1885.
+What people learn fades without use.
 
 "The original forgetting curve, measured by Hermann Ebbinghaus in 1885, was replicated in 2015."
 Source: Murre & Dros, 2015.
 
-What people learn fades without use. The answer is keeping what matters alive, not adding more courses.
+The answer is keeping what matters alive, not adding more courses.
 
 Embed by Learnt.ai is built on spacing and recall research. See the science: {link}
 ```
@@ -187,22 +189,22 @@ Book a demo: {link}
 #Compliance
 ```
 
-### CO-09 · Mon 11 Jan 2027, 12:00 (L-1) · science: the headline trial
+### CO-09 · Mon 11 Jan 2027, 12:00 (L-1) · science: spacing in health professions
 
 - **Audience:** all · **Use case:** general · **Angle:** `PROOF`
 - **Call to action:** See the science
 - **Link:** `https://learnt.ai/embed-science?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=all_gen_proof_science_x_co`
-- **Visual:** SO-6 science card: "40% fewer inappropriate screening tests in the 72 weeks after the programme ended." with "Kerfoot and colleagues, 2010. Clinicians in a trial, not Embed customers."
+- **Visual:** SO-6 science card: the Martinengo claim, word for word, with "Martinengo and colleagues, 2024". No percentage on the card.
 - **Experiment:** none
-- **Note for reviewer:** the brief's approved wording says the trial's scenarios went "by email". It's kept word for word because it describes the 2010 trial, but a reader might take it as how Embed delivers practice, which is an open question in the brief. If the reviewer or Dave prefers, drop CO-09 and use the Martinengo claim instead; don't edit the quotation.
+- **Note:** changed from the Kerfoot trial on brand review (6 Dec, issue 5). The Kerfoot wording says the scenarios went "by email", which next to "the methods Embed uses" reads as how Embed delivers practice, an open question in the brief. Kerfoot stays off social until the brief answers how nudges are delivered. Dave can overrule through the existing flag.
 
 ```text
-What happens when practice is short, spaced and comes with feedback?
+What happens when learning is spaced over time?
 
-"40% fewer inappropriate screening tests in the 72 weeks after the programme ended. 95 clinicians were split into two groups. One got short clinical scenarios by email, each with immediate feedback, spaced over 36 weeks. The other got nothing. Afterwards, inappropriate screening was 7.8% in the group that practised and 13.1% in the group that didn't."
-Source: Kerfoot and colleagues, 2010, a randomised controlled trial.
+"A 2024 review of 23 studies with health professionals found that spacing online learning over time improved knowledge more than delivering it all at once, and improved clinical behaviour in the studies that measured it."
+Source: Martinengo and colleagues, 2024.
 
-These were clinicians in a trial, not Embed customers. The research is about the methods Embed uses, spacing and recall, not a study of Embed.
+The research is about the methods Embed uses, spacing and recall, not a study of Embed.
 
 See the science: {link}
 ```
@@ -233,7 +235,7 @@ Up and running in about 20 minutes. First 25 users free.
 
 Get started free: {link}
 
-We're on Product Hunt today. Take a look and share feedback: [HUMAN: Product Hunt listing URL]
+We're on Product Hunt today. Take a look and share feedback: [HUMAN: Dave to approve linking to the Product Hunt listing (not in the brief's link table) and supply the URL]
 ```
 
 ### CO-11 · Tue 12 Jan 2027, 12:30 (L) · the launch blog post
@@ -325,16 +327,12 @@ Get started free: {link}
 - **Audience:** CEO, MD or senior leader; Head of L&D · **Use case:** general · **Angle:** `EASE`
 - **Call to action:** Get started free
 - **Link:** `https://learnt.ai/signup?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=all_gen_ease_signup_x_co`
-- **Visual:** REQ-4 text card: "First 25 users free."
+- **Visual:** REQ-4 text card: "First 25 users free." (no prices)
 - **Experiment:** none
-- **Note:** says nothing about VAT, or about whether the free 25 apply when paying monthly (both open in the brief). Prices in pounds only; no US-dollar prices.
+- **Note:** no prices and no "Pay annually and save 20%" (brand review 6 Dec, issue 6). A public price with unclear VAT treatment is a CAP Code risk, and "save 20%" next to the free 25 walks into the open question on monthly payment. A version with prices may come back only once VAT is answered in the brief `[HUMAN: VAT answered in brief]`. Says nothing about VAT or monthly payment.
 
 ```text
 First 25 users free.
-
-After that, from £4 per learner a month, paid annually (£48 a year), cheaper with volume.
-
-Pay annually and save 20%.
 
 Over 1,000 learners? Talk to us about a custom price: hello@learnt.ai
 
@@ -373,7 +371,7 @@ Get started free: {link}
 - **Link:** `https://learnt.ai/signup?utm_source=linkedin&utm_medium=social&utm_campaign=base_li-org_all&utm_content=risk_comp_compl_signup_x_co`
 - **Visual:** SO-7 use-case card: Compliance
 - **Experiment:** none
-- **Note:** Mon 18 Jan is a US federal holiday (`calendar.md`); this slot is aimed at UK readers.
+- **Note:** Mon 18 Jan is a US federal holiday, MLK Day (`research/calendar.md`, `[VERIFY on opm.gov]`); this slot is aimed at UK readers.
 
 ```text
 Everyone passed the course.
@@ -519,7 +517,7 @@ See the science: {link}
 | Area | Posts |
 |---|---|
 | The problem | CO-01 (knowing fades), CO-03 (completion isn't capability), CO-06 (leaders flying blind) |
-| The science, one claim each | CO-01 Tatel & Ackerman; CO-02 Murre & Dros; CO-04 Dunlosky; CO-05 Roediger & Karpicke; CO-07 Cepeda; CO-09 Kerfoot; CO-23 Pan & Rickard. Not used: Rowland/Adesope (needs the recall claim beside it to make sense), Martinengo (spare, for Round 2 or to replace CO-09) |
+| The science, one claim each | CO-01 Tatel & Ackerman; CO-02 Murre & Dros; CO-04 Dunlosky; CO-05 Roediger & Karpicke; CO-07 Cepeda; CO-09 Martinengo; CO-23 Pan & Rickard. Not used: Rowland/Adesope (needs the recall claim beside it to make sense); Kerfoot (off social until the brief answers how nudges are delivered, brand review 6 Dec) |
 | Use cases, one each | CO-17 Compliance; CO-18 Health and safety; CO-19 Cyber security; CO-20 Sales and product; CO-21 Leadership; CO-22 Culture and values |
 | How it works | CO-12 (about 20 minutes, four steps); CO-13 (3 minutes a week) |
 | Pricing and the free 25 | CO-15 |
@@ -536,7 +534,7 @@ The asset list (section 5) has science cards (SO-6), use-case cards (SO-7) and l
 | REQ-1 | Text card: "Your LMS records that training happened. Embed shows whether it stuck." | CO-03 | Fri 11 Dec |
 | REQ-2 | Text card: "No more than 3 minutes a week." | CO-13 | Fri 8 Jan |
 | REQ-3 | Text card: "You're investing in AI. Are you investing in the people who have to use it well?" | CO-14 | Fri 8 Jan |
-| REQ-4 | Text card: "First 25 users free." with "From £4 per learner a month, paid annually." | CO-15 | Fri 8 Jan |
+| REQ-4 | Text card: "First 25 users free." only, no prices (brand review 6 Dec) | CO-15 | Fri 8 Jan |
 | REQ-5 | Text card: "Your data is encrypted in transit and at rest." | CO-16 | Fri 8 Jan |
 
 PR-3 (screenshots) and PR-5 (four-step diagram) are reused for CO-06, CO-08 and CO-12. Any screen showing capability data carries the "Illustrative data" label (creative-director's flag). If a visual isn't ready, the post goes out as text only rather than wait.

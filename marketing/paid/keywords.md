@@ -5,7 +5,7 @@ Brief sections used: Use cases, Audience, Guardrails (not an LMS or course libra
 Research used: `marketing/research/keywords.md` (checked 2026-12-05); `marketing/seo/keyword-map.md` (section 3, compliance starting list and negatives)
 Experiment: EXP-R1-23 (group G1's keywords are fixed for the test); `BASE` for the rest
 Launch timing: post-launch (from Tue 12 Jan 2027)
-Status: in review
+Status: ready for human (brand review: Ready, 6 Dec 2026, marketing/reviews/paid-pack.md)
 
 # Paid search keywords
 

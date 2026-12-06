@@ -2,10 +2,10 @@ Purpose: Follow-up templates, the follow-up schedule (one polite follow-up, then
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
 Channel / placement: Press: replies and follow-ups in the original email thread or form; Q&A is internal, for whoever answers journalists
 Brief sections used: Vision, What we believe, Our story, The founders, Hopes and fears, Embed at a glance, Pricing, The problem Embed solves, The product, Getting started, Proof, Rules for evidence, Audience, Use cases, Security and data, Healthcare customers, Calls to action, Guardrails, Names, links and company details, Open questions (to avoid)
-Research used: `marketing/research/publications.md` (titles that reply only if interested, or treat no reply as no), `marketing/research/calendar.md` (dead zone, CES, MLK Day), both checked 2026-12-05
+Research used: `marketing/research/publications.md` (titles that reply only if interested, or treat no reply as no), `marketing/research/calendar.md` (dead zone, CES, MLK Day), `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion behind the 08:00 GMT embargo lift; `[VERIFY]` there), all checked 2026-12-05
 Experiment: none (follow-ups keep the original pitch's version for EXP-R1-25 counts; no new links)
 Launch timing: both
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 # Follow-ups and journalist Q&A
 
@@ -21,8 +21,9 @@ A human sends everything here, after Dave approves it. One follow-up per pitch, 
 | 1N news, embargoed | Wed 16 Dec | **Tue 5 Jan (L-7)**, template 2a | Stop | Personnel Today |
 | 1C comment | Wed 16 Dec | **Tue 5 Jan (L-7)**, template 2b | Stop | Any title whose guidelines say it replies only if interested `[VERIFY each title's guidelines]` |
 | Embargo holders | Release sent on request | Reminder Mon 11 Jan (L-1), template 3; "embargo lifted" note Tue 12 Jan at 08:00 GMT, template 4 | | |
-| 2 release on L | Tue 12 Jan | **Wed 20 Jan (UK) or Thu 21 Jan (US)**, template 2c | Stop | |
-| 3 sector, 3B bylines | Wed 13 to Fri 15 Jan | **Wed 20 Jan (UK), Thu 21 Jan (US)**, template 2c | Stop | Selling Power (no reply in 14 business days means no; held for Round 2 anyway) |
+| 2 release on L | Tue 12 Jan | **Wed 20 Jan (UK) or Thu 21 Jan (US)**, template 2c | Stop | Infosecurity Magazine: its B6 op-ed offer from Thu 21 Jan replaces the follow-up (see 3B row) |
+| 3 sector, 3B bylines | Wed 13 to Fri 15 Jan | **Wed 20 Jan (UK), Thu 21 Jan (US)**, template 2c | Stop | Selling Power (no reply in 14 business days means no; held for Round 2 anyway). Compliance Week is held until its news route is confirmed `[VERIFY]`; EHS Today gets no team-drafted pitch |
+| 3B Infosecurity Magazine op-ed offer | From Thu 21 Jan, only if the wave 2 release drew no interest | None | Stop | This is its second and last approach |
 
 - Nothing goes out in the dead zone, Sat 19 Dec 2026 to Mon 4 Jan 2027 `[HUMAN: confirm dates]`. Replies to journalists who write in during it are Dave's call `[HUMAN: decide]`.
 - US: no sends on Mon 18 Jan (MLK Day). CES runs 6 to 9 Jan, so US tech follow-ups go on Tue 5 Jan, before it.
@@ -60,7 +61,7 @@ If it's of interest, I can send an outline this week. If not, no need to reply. 
 
 [HUMAN: personalise: up to 10 words, as above]
 
-A short follow-up on last week's note about Embed by Learnt.ai. David Law, our Founder, spent eight years at a sector skills body, latterly as Head of Quality, assuring competence schemes. He's happy to brief you or write for your readers.
+A short follow-up on last week's note about Embed by Learnt.ai. David Law, our Founder, spent eight years at a sector skills body, latterly as Head of Quality, assuring competence schemes. `[HUMAN: spokesperson]` can brief you or write for your readers.
 
 If it isn't for you, no need to reply. I won't chase again.
 
@@ -153,7 +154,7 @@ First 25 users free. Anything further: `[HUMAN: answer]` (US pricing is an open 
 `[HUMAN: answer]` (both are open questions in the brief).
 
 **Do I need to talk to sales?**
-No. It's self-serve: sign up and start, no sales call needed. Book a demo is there for people who want to see it first.
+From launch day, no. It's self-serve: sign up and start, no sales call needed. Book a demo is there for people who want to see it first. Before launch day, the only way to see Embed is a demo: [Book a demo link].
 
 **When is it available?**
 To journalists who have accepted the embargo: from 08:00 GMT on Tuesday 12 January 2027 `[HUMAN: confirm]`. To anyone else before then: `[HUMAN: answer]`; don't give the date.
@@ -164,7 +165,9 @@ To journalists who have accepted the embargo: from 08:00 GMT on Tuesday 12 Janua
 Embed is built on two of the best-evidenced findings in learning science: spacing practice over time, and recalling rather than re-reading. That research is about the methods Embed uses; it isn't a study of Embed. There are no Embed customer results or testimonials to share yet. Every source: [Science link]
 
 **What's the strongest piece of research?**
-A randomised controlled trial: "40% fewer inappropriate screening tests in the 72 weeks after the programme ended." 95 clinicians were split into two groups; inappropriate screening was 7.8% in the group that practised and 13.1% in the group that didn't (Kerfoot and colleagues, 2010). These were clinicians in a trial, not Embed customers.
+A randomised controlled trial, quoted in full: "40% fewer inappropriate screening tests in the 72 weeks after the programme ended. 95 clinicians were split into two groups. One got short clinical scenarios by email, each with immediate feedback, spaced over 36 weeks. The other got nothing. Afterwards, inappropriate screening was 7.8% in the group that practised and 13.1% in the group that didn't." Source: Kerfoot and colleagues, 2010. These were clinicians in a trial, not Embed customers.
+
+(Internal note, not for saying: the trial's method is quoted exactly as the brief gives it. Don't use it to describe how Embed reaches people; that is an open question in the brief.)
 
 **How fast do people forget?**
 "A 2025 review of 457 reports on practical skills estimated that, with no use, half of the accuracy people gained in training was lost after about six and a half months." (Tatel & Ackerman, 2025)
@@ -189,7 +192,14 @@ OpenAI for document retrieval and vector search, to generate content; OpenRouter
 Your data is encrypted in transit and at rest. Learner names, email addresses and answers are not sent to the AI that creates your content. Our AI providers don't use your data to train their models. We never sell customer or learner data. You stay in control: you're the Data Controller, we're the Data Processor.
 
 **Where is data hosted? Do you hold SOC 2 or ISO 27001?**
-Embed runs on Bubble's cloud platform on Amazon Web Services, and hosting is in the US. Certifications such as SOC 2 and ISO/IEC 27001 belong to our suppliers (Bubble, AWS, OpenAI, OpenRouter), not to Learnt.ai. AI processing may take place outside the UK or EEA unless regional processing has been set up. Transfers are covered by an approved safeguard, such as the UK International Data Transfer Agreement or the UK Addendum to the EU Standard Contractual Clauses.
+Embed runs on Bubble's cloud platform on Amazon Web Services, and hosting is in the US: standard hosting is in the AWS West region. Certifications belong to our suppliers, and each states its own:
+- Bubble, on AWS (hosts the Embed app and its data): complies with SOC 2 Type II. AWS holds ISO/IEC 27001 and SOC 2.
+- OpenAI (document retrieval and vector search, to generate content): API services covered by an independent SOC 2 Type 2 examination and ISO/IEC 27001 and 27701 certifications.
+- OpenRouter (routes content-generation requests to selected AI models): a SOC 2 Type II control framework.
+
+Learnt.ai doesn't hold these itself.
+
+AI processing may take place outside the UK or EEA unless regional processing has been set up. Transfers are covered by an approved safeguard, such as the UK International Data Transfer Agreement or the UK Addendum to the EU Standard Contractual Clauses.
 
 **Can healthcare organisations use it?**
 Embed isn't intended to store patient records, clinical notes or identifiable health information. Customers shouldn't put patient data or special-category personal data into learning source documents unless that has been explicitly agreed, assessed through a DPIA and covered by appropriate safeguards.

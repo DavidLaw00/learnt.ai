@@ -2,10 +2,10 @@ Purpose: Press strategy for the Embed launch: ranked angles, tiers, pitch matrix
 Audience: CEO, MD or senior leader; Head of L&D; Risk, compliance or assurance lead (reached through journalists)
 Channel / placement: Press (UK and US): internal plan
 Brief sections used: Vision, Our story (founders table, approved story lines), Hopes and fears, Embed at a glance, Pricing, The problem Embed solves, Proof, Audience, Use cases, Messaging, Calls to action, Guardrails, Names, links and company details, Open questions (to avoid)
-Research used: `marketing/research/publications.md` and `marketing/research/calendar.md` (both checked 2026-12-05; re-read by pr-manager on Sun 6 Dec 2026)
+Research used: `marketing/research/publications.md`, `marketing/research/calendar.md` and `marketing/research/launch-sites.md` (Product Hunt day boundary and the GMT/ET conversion; `[VERIFY]` there) (all checked 2026-12-05; re-read by pr-manager on Sun 6 Dec 2026)
 Experiment: EXP-R1-25 (press pitch angle: `STORY` A vs `FADE` B), for wave 1 news pitches only
 Launch timing: both
-Status: in review
+Status: in review (resubmitted 6 Dec after first review)
 
 # Press strategy
 
