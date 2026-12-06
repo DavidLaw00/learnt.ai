@@ -1,11 +1,11 @@
 Purpose: The order and single message of each Product Hunt gallery image and the video slot, for `creative-director` to hold the specs against. Confirms the order in the creative brief and records what the listing needs from it.
 Audience: CEO, MD or senior leader (primary); Head of L&D (primary). Taxonomy code ALL (Product Hunt).
 Channel / placement: Product Hunt launch page: thumbnail, gallery, video
-Brief sections used: Messaging (message by job, approved lines), Embed at a glance, The product, Getting started, Proof (Tatel & Ackerman, 2025), Vision and Our story (approved lines), Open questions (walkthrough film, social handles)
+Brief sections used: Messaging (message by job, approved lines), Embed at a glance, The product, Getting started, Proof (Tatel & Ackerman, 2025), Vision and Our story ("Using the vision in copy" and "How to tell it", for the image 8 ruling only; no vision or story line appears in the gallery), Open questions (walkthrough film, social handles)
 Research used: marketing/research/launch-sites.md (checked 2026-12-05): thumbnail, gallery and video specs, all `[VERIFY]`
 Experiment: none (sits beside EXP-R1-26; the gallery doesn't change with the tagline)
 Launch timing: post-launch
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: in review (resubmitted 6 Dec 2026 after the "Re-review, 6 Dec" in marketing/reviews/community-product-hunt.md)
 
 # Product Hunt gallery: order and message
 
@@ -25,12 +25,12 @@ The gallery follows the brief's "Message by job" order, so it tells the same sto
 | 5 | PH-6 | Built from what you have, led by people | AI drafts, a person approves every question. | See creative brief | Yes |
 | 6 | PH-7 | Remove friction | Up and running in about 20 minutes. | See creative brief | Can drop if late |
 | 7 | PH-8 | Prove it: science | Backed by science. | See creative brief | Can drop if late |
-| 8 | PH-9 | Close: the why and the start | Built for a world where people still matter. | Supporting line: "We built 110 AI tools used by more than 34,000 people. Then we chose a bigger mission: making sure human capability grows alongside AI." Small line at the bottom: "First 25 users free · learnt.ai" | Can drop if late |
+| 8 | PH-9 | Close | Get started free. | Small line at the bottom: "First 25 users free · learnt.ai" | Can drop if late |
 | Video | PH-10 | Show it working | Demo video, only on the official YouTube channel | Not described (walkthrough film is an open question) | Optional |
 
-Image 2 and image 8 text matches `marketing/creative/briefs/product-hunt-gallery.md` exactly, so Dave approves what will appear. For images 1 and 3 to 7, the creative brief holds the supporting lines.
+Image 2 text matches `marketing/creative/briefs/product-hunt-gallery.md` exactly, and image 8 shows its full on-image text above, so Dave approves what will appear. For images 1 and 3 to 7, the creative brief holds the supporting lines.
 
-**Request to `creative-director` and `brand-reviewer` (image 8):** under the corrected vision rule in CLAUDE.md, the vision is never the headline of a product page, ad or launch-site listing. Image 8 is the closing image, not the listing's headline (that's the tagline, A, B or C), so it is kept as briefed. If the reviewer reads the rule as covering every gallery image, swap the headline for the story line ("Lots of people are talking about AI. We're focused on the people it affects.") and keep the rest. `[HUMAN: confirm]`
+**Image 8: brand-reviewer's ruling (re-review, 6 Dec 2026).** The headline may not be "Built for a world where people still matter." The brief ("Using the vision in copy") allows the vision only for the About page, founder posts, press, talks and the opening of long-form pieces, and `CLAUDE.md` ("Vision and story") adds the founder's own maker comment but says never "the headline of a product page, ad or launch-site listing". The gallery is part of the Product Hunt listing, and each image has its own headline there, so the rule covers every gallery image, not only the tagline. The same limit applies to the story, so the story line ("Lots of people are talking about AI. We're focused on the people it affects.") can't be the headline either, and the supporting line ("We built 110 AI tools used by more than 34,000 people. Then we chose a bigger mission: ...") is deleted. Image 8 now does the brief's "Close" job (Messaging, message by job): headline "Get started free.", small line "First 25 users free · learnt.ai", nothing else. The vision and story stay where they're allowed: the maker comment. **For `creative-director`:** change PH-9 in `marketing/creative/briefs/product-hunt-gallery.md` to match before the gallery draft is due on Wed 16 Dec. If time is short, image 8 can be dropped instead.
 
 Research: at least two images or the gallery doesn't show; 1270 x 760 px recommended; video by YouTube link only (third-party guides, `[VERIFY]`). Maximum number of images isn't in research `[VERIFY]`: if fewer than eight are allowed, keep 1 to 5 first, then 8, then 6 and 7.
 

@@ -146,3 +146,66 @@ What was checked and passed, so it isn't rechecked on resubmission:
 - **Queue.** On time. CO-01 and CO-02 can go to the Tue 8 Dec review once issue 1 has a go/no-go line, issue 3 is fixed and Dave answers issue 2. The pre-Christmas set (DL-01, AB-01, DL-02, AB-02, CO-03 to CO-05) has no copy fixes. It needs only issue 4 (confounder note), issue 12 (opinion markers) and the profiles-live gate, so it can make Mon 14 Dec if resubmitted by Thu 10 Dec.
 - **Biggest risk to the pre-Christmas slots:** the founders' profiles aren't confirmed live. With no profiles by Tue 15 Dec, there are no founder posts and no December half of EXP-R1-24.
 - **Flags added to `marketing/flags.md`** under "Raised by brand review (6 Dec)": issues 1, 2, 6 and 8. Issue 9 widens the existing Product Hunt URL flag.
+
+---
+---
+
+# Re-review, 6 Dec
+
+Reviewer: brand-reviewer
+Date: Sun 6 Dec 2026
+Round: second review (resubmission), all four files re-read from the start against the brief, CLAUDE.md and every check; CSV compared with the drafts row for row (40 rows, text, link, IDs, times, experiment fields).
+Order: CO-01 and CO-02 (Tue 8 Dec), then the pre-Christmas set (Mon 14 Dec), then January rows (Fri 18 Dec).
+
+## Verdicts
+
+| File | Verdict | Status |
+|---|---|---|
+| `founder-posts.md` | **Ready** | may move to `ready for human` |
+| `linkedin-posts.md` | **Ready** | may move to `ready for human` |
+| `calendar.md` | **Ready with edits** (R2, R3) | stays `in review` |
+| `buffer-queue.csv` | **Ready with edits** (R1) | stays `in review` |
+
+## Per-post verdicts
+
+| Post | Verdict | Note |
+|---|---|---|
+| **CO-01** | **Ready** | Copy passes. Queueing still depends on the three Tue 8 Dec gates (science page live, company handle, Dave's yes to pre-launch company posts), all flagged. |
+| **CO-02** | **Ready** | Headline now "What people learn fades without use." (brief, The problem Embed solves). Murre & Dros quoted word for word. Same gates as CO-01. |
+| **DL-01, AB-01, DL-02, AB-02** | **Ready** | AB-01's opinion marker is in the text and the CSV row. Gate: both profiles live by Tue 15 Dec. |
+| **CO-03, CO-04, CO-05** | **Ready** | Gate: Dave's yes to pre-launch company posts. |
+| DL-03, AB-03, DL-04, AB-04 | Ready | DL-04 marker in text and row. |
+| CO-06, CO-07, CO-08, CO-09 | Ready | CO-09 Martinengo claim and source word for word; card carries no percentage. |
+| CO-10, DL-05, AB-05 | Ready | Product Hunt link placeholder now carries Dave's approval. AB-05 uses the self-serve wording. Gate R3 applies. |
+| CO-11 to CO-14, CO-16 to CO-23 | Ready | |
+| **CO-15** | **Ready** in `linkedin-posts.md`; **Ready with edits** in the CSV (R1) | Gate R3 applies. |
+| AB-06, DL-06, AB-07, DL-07, AB-08, AB-09, DL-08 | Ready | DL-07 now uses the founders-table wording. AB-08 now uses the Head of L&D row: fear named, answered with the hope and ended on the action. |
+| OPT-01 (not queued) | Ready | Founder choice and personal line are proper `[HUMAN]` placeholders. |
+
+All sixteen earlier issues are resolved or, where they needed a human, carried as flagged placeholders. Issues 1, 2 and 4 to 15 were fixed as asked. Issue 3 was fixed. Issue 16 needed no change.
+
+## Issues
+
+### R1. `buffer-queue.csv`, CO-15: the row doesn't match the draft (accuracy of the queue; check 15, CSV row for row)
+- Text: the draft (`linkedin-posts.md`, CO-15) has three lines before the call to action: "First 25 users free.", "Over 1,000 learners? Talk to us about a custom price: hello@learnt.ai" and "Self-serve: sign up and start, no sales call needed." The CSV row has only the first two.
+- Problem: Buffer posts the CSV, not the draft, so Dave would approve one text and a different one would go out. The draft is the right version: issue 6 said to keep the self-serve line, and it's brief wording (Embed at a glance, "How you buy"). The flag "CO-15: keep 'Self-serve…' alongside 'First 25 users free'? Currently dropped" (flags.md, social-media-manager after review fixes) is therefore wrong. It isn't a question for Dave.
+- Fix: in the CSV CO-15 `text`, add a blank line and "Self-serve: sign up and start, no sales call needed." after the custom-price line, exactly as in the draft. Withdraw the flag (the strategist tidies `flags.md`). Every other row matches the draft exactly: text, link, date, time, account, `experiment_id`, `variant`, `voice` and `buffer_tag`. The calendar's counts (40; 17 pre-launch, 23 post-launch) and L-offsets are still correct.
+
+### R2. `calendar.md`: a `[VERIFY]` placeholder isn't in `flags.md` (placeholders; check 17)
+- Text: "Post lengths (all under about 900 characters) also need a check `[VERIFY: market-researcher, LinkedIn organic post character limit and "see more" cut-off]`."
+- Problem: every gap has to be listed in `marketing/flags.md`. This one isn't. The nearest flag (creative-director's specs list) covers image sizes, not text limits. This isn't a blocker for the copy, because every post is short.
+- Fix: add it to `flags.md` under Social, and to the researcher's existing timing request: "For market-researcher: LinkedIn organic post character limit and 'see more' cut-off, for company page and personal profiles. Needed by Fri 18 Dec." (Listed as a new flag in the reviewer's reply.)
+
+### R3. `calendar.md`: "First 25 users free" in organic posts needs the same free-offer check as the ads (advertising rules; check 6)
+- Text: CO-10, DL-05, AB-05 and CO-15, "First 25 users free."
+- Problem: the line is the brief's approved wording, so the copy stands. But the CAP Code covers a company's own promotional posts on its own social pages and the founders' posts promoting Embed, not only paid ads. The paid review raised a gate: "confirm by Fri 18 Dec there's no condition a reader would need to know, such as a time limit or monthly vs annual payment" (flags.md, brand-reviewer on the paid pack). Organic posts carrying the same offer must follow the same answer, or ads and posts would differ on launch day.
+- Fix: in the launch-day go/no-go (calendar, "By 07:45"), add a fifth check: "(5) the 'First 25 users free' condition check (flags.md, paid pack) is answered; if the line has come out of the ads, take it out of CO-10, DL-05, AB-05 and CO-15 too." Widen the existing flag to name these four posts.
+
+## Notes for the strategist (no edit required in these files)
+
+- **EXP-R1-24 fallback.** "If the profiles aren't live by Tue 15 Dec, the whole test moves to January" can't keep the test's design. Between Tue 5 and Mon 11 Jan there's only one of each weekday (Mon 4 Jan is in the dead zone), so no pair can keep "same founder, same weekday". The fallback is a different, weaker test. Growth-lead and Dave should know this before they agree to the fallback flag.
+- **EXP-R1-24 registry.** `experiments.md` still names one opening per variant in the hypothesis, and the hypothesis measure ("demo bookings per 1,000 impressions") differs from the stated primary ("link clicks per 1,000 impressions"). This sits in growth-lead's file. The rewording is already flagged; add the measure mismatch to the same flag.
+- **Gates still open for Tue 8 Dec (CO-01, CO-02):** science page live and showing the quoted claims; the company page handle; Dave's yes to company-page posts before 12 Jan. All are in `flags.md`. If any answer is no, both posts are dropped, not moved.
+- **Gate for Mon 14 Dec:** both founders' profiles live by Tue 15 Dec, and approval of EXP-R1-24 itself.
+- **Queue.** On time. CO-01, CO-02 and the whole pre-Christmas set (DL-01, AB-01, DL-02, AB-02, CO-03, CO-04, CO-05) are Ready for the daily review now. R1 is a one-line fix and should be made before Dave approves the queue; it doesn't touch the pre-Christmas rows. R2 and R3 affect January rows only (deadline Fri 18 Dec).
+- **Status lines.** `founder-posts.md` and `linkedin-posts.md` pass as whole files and may move to `ready for human`. `calendar.md` and the CSV stay `in review`, and every CSV `review_status` stays `in review` until R1 is fixed.

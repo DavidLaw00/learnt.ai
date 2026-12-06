@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Pricing, The problem Embed solves, The p
 Research used: marketing/research/launch-sites.md (checked 2026-12-05): Product Hunt's rules on spam and self-promotion in comments
 Experiment: none
 Launch timing: post-launch
-Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
+Status: in review (resubmitted 6 Dec 2026 after the "Re-review, 6 Dec" in marketing/reviews/community-product-hunt.md)
 
 # Reply guide: Product Hunt
 
@@ -53,8 +53,10 @@ No. People are already short of time. Embed keeps what matters alive, no more th
 
 ## 3. Pricing
 
+**Gate: VAT.** Use the prices, bands and worked examples below only once the brief answers VAT. Until then, reply: "First 25 users free. Over 1,000 learners? Talk to us about a custom price.", and use the holding reply for anything more. Never state the VAT position either way.
+
 **How much does it cost?**
-First 25 users free. After that, from £4 per learner a month, paid annually (£48 a year), cheaper with volume. Pay annually and save 20%.
+First 25 users free. After that, from £4 per learner a month, paid annually (£48 a year), cheaper with volume.
 
 **What are the bands?** (annual payment only, from the brief's pricing table)
 First 25 users free. After that:
@@ -149,7 +151,7 @@ Embed is not intended to store patient records, clinical notes or identifiable h
 | Question | Answer |
 |---|---|
 | Can you send your subprocessor list and DPA? | `[HUMAN: answer]` Open question. Holding reply pointing to hello@learnt.ai. |
-| Is Bubble (no-code) secure enough? | Answer from the Bubble row above: TLS in transit, AES-256 at rest, SOC 2 Type II, annual penetration tests following OWASP, plus vulnerability testing and continuous monitoring. Don't add anything. |
+| Is Bubble (no-code) secure enough? | Answer from the Bubble row above: TLS in transit, AES-256 at rest, SOC 2 Type II, penetration tests at least once a year following OWASP, plus vulnerability testing and continuous monitoring. Don't add anything. |
 | Penetration test reports, security questionnaire? | `[HUMAN: answer]` Holding reply pointing to hello@learnt.ai. |
 
 ## 7. The science
@@ -165,10 +167,10 @@ Claims to quote word for word, with their source:
 - A review of 122 experiments with more than 10,000 participants found practice testing also improved answers to new and different questions. (Pan & Rickard, 2018)
 - The original forgetting curve, measured by Hermann Ebbinghaus in 1885, was replicated in 2015. (Murre & Dros, 2015)
 
-**Headline trial, if someone wants an outcome study:**
-Word for word from the brief, introduced as a randomised controlled trial of clinicians, not Embed customers:
-"40% fewer inappropriate screening tests in the 72 weeks after the programme ended. 95 clinicians were split into two groups. One got short clinical scenarios by email, each with immediate feedback, spaced over 36 weeks. The other got nothing. Afterwards, inappropriate screening was 7.8% in the group that practised and 13.1% in the group that didn't." Source: Kerfoot and colleagues, 2010.
-(The trial's "by email" describes the trial only. It says nothing about how Embed delivers questions, which is an open question.)
+**If someone wants an outcome study:**
+Word for word from the brief, introduced as research with health professionals, not a study of Embed:
+"A 2024 review of 23 studies with health professionals found that spacing online learning over time improved knowledge more than delivering it all at once, and improved clinical behaviour in the studies that measured it. (Martinengo and colleagues, 2024)"
+(Don't use the Kerfoot and colleagues, 2010 trial in replies until Dave decides the CO-09 flag in `marketing/flags.md`: its "by email" can read as how Embed delivers questions, which is an open question. If Dave overrules, the brief's Kerfoot text is used exactly as written, introduced as a trial of clinicians, not Embed customers.)
 
 **Is Embed proven? Do you have results?**
 The research is about the methods Embed uses. It isn't a study of Embed, and we won't claim results we can't show. Never say "proven", never give an Embed percentage.

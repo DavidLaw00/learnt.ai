@@ -27,7 +27,7 @@ Status: in review (on hold: sidebar rules `[VERIFY]`; then mods first)
 ```text
 Title: Compliance training: how do you show people still know what to do, not just that they passed?
 
-Disclosure: I work at Learnt.ai. No product, no links, just interested in how others handle this.
+Disclosure: I work at Learnt.ai, so I have an interest in this. Not selling anything here, no links.
 
 Everyone passed the course. But a completion record shows someone sat a course. It doesn't show they can apply it on a busy Tuesday.
 
