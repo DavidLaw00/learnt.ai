@@ -58,6 +58,6 @@ Notes: every claim is the brief's approved wording, word for word. No Embed resu
 | "Spacing is old news." | "Agreed, it's one of the best-evidenced findings there is. The hard part seems to be doing it at work, when people are short of time. How have you made it work?" |
 | "We use [named product] for this." | Engage with their practice, never with the product. Don't name or comment on any product. |
 | "Does this hold for soft skills or leadership?" | Don't extend the claims. "The reviews above cover what they cover; I wouldn't stretch them further. What have you seen?" |
-| "What about Bloom's 2 sigma?" | Don't claim it. "That was a question Bloom asked, and it's a different thing from what these reviews measured." |
+| "What about Bloom's 2 sigma?" | Don't claim it. "That's a different question from the ones these reviews looked at, and I wouldn't claim it." |
 | Someone asks for a demo or the product | "Happy to talk outside the group: hello@learnt.ai." Nothing more in the thread. |
 | Moderator asks to remove it | Remove it straight away, thank them, and tell Dave. |
