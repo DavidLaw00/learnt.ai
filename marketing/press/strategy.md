@@ -36,7 +36,9 @@ Codes are the growth taxonomy's `ANGLE` codes.
 
 Why angle 1 leads in both markets: the brief calls the story "what makes us different from the noise"; it needs no customer proof, no prices and no UK-specific hook; and it lets HR and business titles write about AI and people without us stoking fear. The launch plan's angles 1 (vision) and 2 (story) are combined because the approved story line itself ends on the vision.
 
-Why angle 4 has no stand-alone pitch: December pitches go out before launch, and the taxonomy treats `EASE` as post-launch. "Self-serve, about 20 minutes to set up" appears inside the T2 pitches as a supporting fact; prices and "First 25 users free" appear only in the embargoed release and on launch day.
+Why angle 4 has no stand-alone pitch: December pitches go out before launch, and the taxonomy treats `EASE` as post-launch. "Self-serve, about 20 minutes to set up" appears inside the T2 pitches as a supporting fact (allowed in embargoed pitches, brand review 6 Dec).
+
+**Prices before launch (one rule for the strategy and the kit), following the brand reviewer's one-pager ruling of 5 Dec:** before L, UK prices and "First 25 users free" may appear as price facts (the embargoed release, and the pre-launch fact sheet in `press-kit.md`), never as a headline or an action. Before L, nothing in press material carries a sign-up link, "Get started free", "sign up and start" or "Self-serve" as an action; Book a demo is the only action. December pitches carry no prices. From 08:00 GMT on L, the launch fact sheet applies, with Get started free first. Prices are annual payment only, with no monthly figures and no "Pay annually and save 20%", until the brief answers its open question on monthly payment and the free 25 (brand review ruling, 6 Dec).
 
 **Recommended leads**
 - **UK:** angle 1, with David's competence-assurance background as the supporting credential (Energy & Utility Skills and the National Skills Academy for Rail are UK bodies, and both are in the founders table).
@@ -50,14 +52,18 @@ From `publications.md`. Full detail, routes and sources in `media-list.md`.
 |---|---|---|---|
 | T1: HR, L&D and people (21 titles) | People Management, HR magazine, Personnel Today, Training Journal, TrainingZone, HRZone, Learning News, HR Grapevine, HRreview, theHRDIRECTOR, UNLEASH; SHRM HR Magazine, HR Executive, HR Dive, HR Brew, TD magazine, Chief Learning Officer, Training Industry, Training magazine, Learning Solutions, TLNT | News (where a news route exists), comment and bylines | 1, 2; 3 as comment |
 | T2: business, leadership, tech and start-up (12) | UKTN, Sifted, BusinessCloud, Startups.co.uk, TechRound, Raconteur, Computer Weekly, Management Today, Business Leader; TechCrunch, VentureBeat, Fast Company | News for start-up and tech desks; bylines for leadership titles | 1, 2 |
-| T3: sector (15) | Compliance Week, Corporate Compliance Insights, SHP, IOSH Magazine, EHS Today, Infosecurity Magazine, Dark Reading, Cybersecurity Dive, Selling Power, Sales Enablement PRO, CMI Insights, HSJ, Nursing Times, Becker's, HealthLeaders | Launch-day release routes, post-launch sector pitches, bylines | 3, 2 |
+| T3: sector (15) | Compliance Week (held: news route unconfirmed `[VERIFY]`), Corporate Compliance Insights, SHP, IOSH Magazine, EHS Today (no team-drafted copy: it requires contributions "not created by AI"), Infosecurity Magazine, Dark Reading, Cybersecurity Dive, Selling Power, Sales Enablement PRO, CMI Insights, HSJ, Nursing Times, Becker's, HealthLeaders | Launch-day release routes, post-launch sector pitches, bylines | 3, 2 |
 | Podcasts and newsletters (6) | None has a published guest route | Hold until research finds a route | 1 |
 
 Press tiering follows the launch plan's proposed target focus (regulated or safety-critical sectors) `[HUMAN: confirm]`. No pitch names a target sector or size as Embed's market; sector pitches go only to sector titles.
 
 Titles that say they don't run launches or vendor promotion (Raconteur, TD magazine, Learning Solutions, Selling Power, Sales Enablement PRO, theHRDIRECTOR's no-paid-editorial rule, Compliance Week bylines) get comment or byline ideas only, never the release.
 
-**One approach per title at a time.** A title that gets a December news pitch is not also offered a byline that week. Byline offers to those titles (HR Executive, HR Dive, Sifted op-ed) wait until after L, and only if the news pitch drew no interest.
+**One approach per title at a time.** A title that gets a December news pitch is not also offered a byline that week. Byline offers to those titles (HR Executive, HR Dive, Sifted op-ed) wait until after L, and only if the news pitch drew no interest. **Infosecurity Magazine** gets the release on L (wave 2) and nothing else that week; its B6 op-ed offer goes from Thu 21 Jan (wave 3B), only if the release drew no interest, and replaces the wave 2 follow-up.
+
+**Held or excluded in T3:**
+- **Compliance Week:** the only published route is for contributions from in-house practitioners; nothing confirms it takes vendor news. Held until `market-researcher` confirms a vendor-news route `[VERIFY: Compliance Week's route for vendor news, on complianceweek.com]`.
+- **EHS Today:** its contributor guidelines require copy "not created by AI". No team-drafted pitch, abstract or article goes to it. If David wants to write for it, he sends his own abstract through the guidelines `[HUMAN: decide]`.
 
 ## 4. Pitch matrix
 

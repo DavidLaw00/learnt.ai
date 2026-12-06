@@ -20,20 +20,21 @@ Posts: `marketing/social/founder-posts.md` (DL-, AB-) and `marketing/social/link
 | When (UK) | What | Owner | Effect on social |
 |---|---|---|---|
 | Now to Fri 11 Dec | Founders' profiles updated (`founder-profiles.md`) | Founders, Dave | **No founder post until both profiles are live.** |
-| Tue 8 Dec | Daily review | Dave | CO-01 and CO-02 only go out if approved here; otherwise dropped |
-| Mon 14 Dec | Pre-launch pages live; Wave 0 press first look | Dave; `pr-manager` | Company posts may link to the science page and Book a demo |
+| Tue 8 Dec | Daily review | Dave | CO-01 and CO-02 only go out if approved here; otherwise dropped. **Go / no-go:** CO-01 and CO-02 post only if https://learnt.ai/embed-science is live and shows the claim quoted, `[HUMAN: Dave to confirm by Tue 8 Dec]`; otherwise dropped. Also needed by Tue 8 Dec: the company page handle `[HUMAN: official handle]`, and `[HUMAN: Dave to confirm the company page may post about Embed before 12 Jan]` (if no, CO-01 to CO-09 move to after launch or are dropped) |
+| Mon 14 Dec | Pre-launch pages live (launch plan); Wave 0 press first look | Dave; `pr-manager` | If the science page only goes live today, CO-01 and CO-02 are dropped (see Tue 8 Dec) |
+| Tue 15 Dec | First EXP-R1-24 slot | Dave | **If both founders' profiles aren't live by today, the whole EXP-R1-24 test moves to January, not half of it.** December founder slots are left empty |
 | Mon 14 to Tue 15 Dec | Dave approves and queues the pre-Christmas Buffer posts (playbook) | Dave | Approve DL-01, AB-01, DL-02, AB-02, CO-03 to CO-05, and EXP-R1-24 itself, by Mon 14 Dec |
 | Wed 16 Dec | Embargoed pitches sent | `[HUMAN: sender]` | Nothing on social refers to the launch, press or embargo |
 | Thu 17 to Fri 18 Dec | Everything for January approved before the break (playbook) | Dave | Approve all January rows (DL-03 to AB-09, CO-06 to CO-23) by Fri 18 Dec |
 | Sat 19 Dec to Mon 4 Jan | Break and dead zone | | **No posts (recommended).** See "The break" |
 | Tue 5 Jan | Press follow-ups; optional pre-launch demo ads | `pr-manager`; Dave decides ads | Pre-launch posts resume |
-| Wed 6 to Sat 9 Jan | CES, Las Vegas | | No effect on L&D, HR and risk readers; no change |
+| Wed 6 to Sat 9 Jan | CES, Las Vegas | | Much less effect on HR and L&D titles (research); no change |
 | Fri 8 Jan | Last approvals; launch-day rota fixed | Dave | Product Hunt listing URL and blog slug needed for CO-10, CO-11, DL-05, AB-05 |
 | Mon 11 Jan | Embargo reminder; link checks | `[HUMAN]` | Last pre-launch post (CO-09). Check every launch-day row's link |
 | **Tue 12 Jan, 08:00** | **Embargo lifts** | press | Nothing posts before 08:00 |
 | **Tue 12 Jan, 08:01** | **Product Hunt goes live** (12:01 am PT) `[VERIFY: launch-sites.md]` | `[HUMAN: maker accounts]` | Launch posts from 08:15 |
 | Tue 12 Jan | Ads live `[HUMAN: time, from paid-media-manager's plan]`; launch email; founders' launch note (LinkedIn article) `[HUMAN: author and time]` | `paid-media-manager`; `content-marketer` | The article is not in this queue; see the launch-day sequence |
-| Mon 18 Jan | US federal holiday (MLK Day) | | Company post that day is aimed at UK readers |
+| Mon 18 Jan | US federal holiday (MLK Day) `[VERIFY on opm.gov]` | | Company post that day is aimed at UK readers |
 | Fri 22 Jan | Round 1 closes; export aggregates by experiment ID | `[HUMAN]` | Buffer and LinkedIn post numbers for EXP-R1-24 and BASE |
 | Mon 25 Jan | Round 2 starts | `growth-lead` | New social variants come from the Round 1 review, not this file |
 
@@ -93,7 +94,7 @@ No posts (recommended). OPT-01 optional, not queued.
 
 | Date | Time | ID | Account | Audience | Use case | Post | Ask | Experiment |
 |---|---|---|---|---|---|---|---|---|
-| Mon 11 Jan (L-1) | 12:00 | CO-09 | Company | ALL | General | Science: headline trial (Kerfoot, 2010) | See the science | none |
+| Mon 11 Jan (L-1) | 12:00 | CO-09 | Company | ALL | General | Science: spacing in health professions (Martinengo, 2024) | See the science | none |
 | **Tue 12 Jan (L)** | **08:15** | **CO-10** | Company | ALL | General | **Launch post** + Product Hunt (feedback) | Get started free | none |
 | **Tue 12 Jan (L)** | **08:30** | **DL-05** | David Law | ALL | General | **Launch post**, story + Product Hunt (feedback) | Get started free | none |
 | **Tue 12 Jan (L)** | **10:00** | **AB-05** | Aidan Brooks | ALL | General | **Launch post**, talent angle + Product Hunt (feedback) | Get started free | none |

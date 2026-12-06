@@ -2,7 +2,7 @@ Purpose: LinkedIn posts for the personal profiles of David Law (Founder, Learnt.
 Audience: CEO, MD or senior leader (primary); Head of L&D (primary); Risk, compliance or assurance lead (some posts)
 Channel / placement: Organic LinkedIn (`LI-ORG`), founders' personal profiles, scheduled through Buffer
 Brief sections used: Vision (vision, mission, What we believe, approved vision lines); Our story (story, approved story lines, founders table, the thread that runs through it, How to tell it); Hopes and fears (all rows and Rules); The problem Embed solves; The product; Embed at a glance; Messaging (approved lines, Calls to action including "Before launch"); Use cases (Leadership); Voice and style; Guardrails
-Research used: `marketing/research/calendar.md` (dead zone, 18 Jan US holiday); `marketing/research/launch-sites.md` (Product Hunt day starts 12:01 am PT; no asking for upvotes; both `[VERIFY]` in that file)
+Research used: `marketing/research/calendar.md` (dead zone, 18 Jan US holiday `[VERIFY on opm.gov]`); `marketing/research/launch-sites.md` (Product Hunt day starts 12:01 am PT; no asking for upvotes; both `[VERIFY]` in that file)
 Experiment: EXP-R1-24 (founder post angle, pre-launch): variable is the message (opening and angle), A = `STORY`, B = `FEAR-AI`. Eight posts, DL-01 to DL-04 and AB-01 to AB-04. All other posts: none (`BASE`)
 Launch timing: both (DL-01 to DL-04 and AB-01 to AB-04 pre-launch; the rest post-launch)
 Status: in review
