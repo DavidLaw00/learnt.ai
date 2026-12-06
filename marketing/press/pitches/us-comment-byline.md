@@ -5,7 +5,7 @@ Brief sections used: The founders (founders table), Our story, Embed at a glance
 Research used: `marketing/research/publications.md` rows 11, 13, 14, 17, 18 (checked 2026-12-05)
 Experiment: none (comment pitches are outside EXP-R1-25; no link)
 Launch timing: pre-launch (wave 3B: post-launch)
-Status: in review
+Status: ready for human
 
 Send: Wed 16 Dec 2026 (L-27) for wave 1C; Wed 13 to Fri 15 Jan 2027 for wave 3B. Most routes are forms: paste the sections below into the form's fields. Pick one proposal per title from `bylines.md`.
 

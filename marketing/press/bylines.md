@@ -5,7 +5,7 @@ Brief sections used: Vision, What we believe, Our story, The founders, Hopes and
 Research used: `marketing/research/publications.md` (checked 2026-12-05) for targets, lengths and contributor rules
 Experiment: none
 Launch timing: both (proposals pitched pre-launch from 16 Dec; articles publish post-launch)
-Status: in review
+Status: ready for human
 
 # Byline proposals
 

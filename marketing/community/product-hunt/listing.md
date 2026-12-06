@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Messaging (approved lines, message by jo
 Research used: marketing/research/launch-sites.md (checked 2026-12-05); marketing/seo/tracking-plan.md (Product Hunt links); marketing/growth/taxonomy.md
 Experiment: EXP-R1-26, variable: tagline (creative). A one-off decision measured on the day, not a split test; variant `a` throughout.
 Launch timing: post-launch (live from Tuesday 12 January 2027, 08:01 UK / 00:01 PST `[VERIFY: launch-sites.md]`)
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
 
 # Product Hunt listing
 
@@ -30,9 +30,10 @@ Limit: up to 60 characters (research: "sources agree"). Dave picks one. Each is 
 | **A (recommended, control)** | Your people, measurably better at what matters. | 47 | Messaging: approved lines; "Grab attention" |
 | B (challenger in EXP-R1-26) | Competent, not just trained. | 28 | Messaging: approved lines |
 | C | Competent, not just trained. No more than 3 minutes a week. | 59 | Two approved lines, joined unchanged |
-| D | As AI changes work, keep your people growing with it. | 53 | Vision: approved lines |
 
-**Recommendation: A.** On Product Hunt the tagline sits next to the name in lists, often with no other context. A says what changes for the reader; B states the difference well but doesn't say what the product does. C is 1 character inside the limit, so if Product Hunt counts differently from this file it may be cut: check it in the form before choosing it. D leads with the vision, which the message house allows on launch sites, but it says least about the product.
+**Recommendation: A.** On Product Hunt the tagline sits next to the name in lists, often with no other context. A says what changes for the reader; B states the difference well but doesn't say what the product does. C is 1 character inside the limit, so if Product Hunt counts differently from this file it may be cut: check it in the form before choosing it.
+
+No vision line is offered as a tagline. The brief ("Using the vision in copy") keeps the vision for the why, and a listing's tagline is the headline of a product listing, which leads with outcomes. The vision appears only in the maker comment's closing line.
 
 Gallery alignment (from `marketing/creative/briefs/product-hunt-gallery.md`): image 1's headline is A, and image 4's headline is B. Whichever is chosen, one gallery image repeats the tagline. The creative brief keeps the gallery the same whichever tagline wins; no change requested.
 
@@ -106,7 +107,7 @@ Both profiles name Learnt.ai, so every comment they make on launch day is disclo
 
 ## 9. Checks before it goes in the form
 
-- [ ] Tagline chosen by Dave (A, B, C or D)
+- [ ] Tagline chosen by Dave (A, B or C)
 - [ ] Description version matches the limit shown in the form
 - [ ] Topics checked against the live list
 - [ ] Each link clicked once; tags survive to the page (taxonomy checklist)

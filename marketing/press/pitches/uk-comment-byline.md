@@ -5,7 +5,7 @@ Brief sections used: The founders (founders table), Our story, Embed at a glance
 Research used: `marketing/research/publications.md` rows 2, 4, 5, 6, 23, 44 (checked 2026-12-05)
 Experiment: none (comment pitches are outside EXP-R1-25; no link)
 Launch timing: pre-launch (Sifted: post-launch)
-Status: in review
+Status: ready for human
 
 Send: Wed 16 Dec 2026 (L-27). Pick one proposal per title from `bylines.md` (its "Targets" line) and fill the slots. One title per proposal at a time.
 

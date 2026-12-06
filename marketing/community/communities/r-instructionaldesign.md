@@ -1,11 +1,11 @@
 Purpose: A value-first question for r/instructionaldesign about how practitioners show what people learnt is still there, with disclosure and no promotion.
-Audience: Head of L&D (primary); instructional designers who advise them
+Audience: Head of L&D (primary)
 Channel / placement: Reddit, r/instructionaldesign (`COMM`, proposed slug `r-instructionaldesign`)
 Brief sections used: The problem Embed solves, Proof (claims word for word), Voice and style
 Research used: marketing/research/communities.md (checked 2026-12-05), r/instructionaldesign row; marketing/seo/tracking-plan.md ("Communities")
 Experiment: none (`BASE`)
 Launch timing: post-launch (Tue 19 Jan 2027 proposed)
-Status: in review (not to be posted until the sidebar rules are read: `[VERIFY]`)
+Status: in review (not to be posted until the sidebar rules are read `[VERIFY]` and the mods have agreed to the draft)
 
 # r/instructionaldesign
 
@@ -14,14 +14,15 @@ Status: in review (not to be posted until the sidebar rules are read: `[VERIFY]`
 - **Who's there:** instructional designers and L&D practitioners. Size not found.
 - **Rules (third party, dated 9 July 2025):** "Business Promotion/Solicitation Requires Mod Approval". Fully AI-generated posts are reportedly removed. `[VERIFY: read the sidebar at https://www.reddit.com/r/instructionaldesign/]`
 - **Reddit-wide:** spam is "repeated, unwanted, or unsolicited actions"; each subreddit can be stricter `[VERIFY: Reddit Content Policy]`.
-- **Launch post allowed?** Not without mod approval. **We don't ask for one.**
+- **Launch post allowed?** No launch post. Business promotion or solicitation needs mod approval, and a disclosed question from someone at a vendor could be read as solicitation.
+- **Mods first:** before posting, a human sends the draft to the moderators first: `[HUMAN: poster]` messages the mods with the draft and the disclosure, and asks whether a discussion post from someone at a vendor is allowed. Post only with a yes. We don't ask to promote Embed.
 - **Plan:** a genuine question, written by the poster in their own words, with disclosure. No Embed name and no link in the post. Reddit's audience is also instructional designers rather than the brief's buyers, so treat this as listening and credibility, not leads.
 - Don't mention Create or the earlier tool library: Create customers aren't targeted (brief), and the closure isn't public.
 
 ## Who posts and when
 
 - **Who:** `[HUMAN: who]`, from their own established Reddit account with a history in the subreddit. Never a new or borrowed account.
-- **When:** Tue 19 Jan 2027, a week after launch. Not on launch day; not in the same week as the L&D Shakers post's busiest day.
+- **When:** Tue 19 Jan 2027, a week after launch, and only once the mods have agreed. Message them by Fri 15 Jan so there's time for a reply. Not on launch day; not in the same week as the L&D Shakers post's busiest day.
 - **Write it yourself.** Use the notes below as the substance only. Posting AI-drafted text may break the subreddit's rule on AI-generated posts.
 
 ## The post (notes for the poster to rewrite)

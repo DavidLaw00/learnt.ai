@@ -5,7 +5,7 @@ Brief sections used: The problem ("Knowing fades"), Proof (Tatel & Ackerman, 202
 Research used: `marketing/research/publications.md` rows 7, 8 (checked 2026-12-05)
 Experiment: EXP-R1-25, variant B (`FADE`), message (pitch angle)
 Launch timing: pre-launch
-Status: in review
+Status: ready for human
 
 Send: Wed 16 Dec 2026 (L-27). Replace `{publication}` and `{outlet-slug}` from `media-list.md`.
 

@@ -1,11 +1,11 @@
 Purpose: The SaaSHub listing for Embed by Learnt.ai: listing text, timing and SaaSHub's rules as recorded in research.
-Audience: Mixed (search and comparison visitors); written for a Head of L&D or a CEO, MD or senior leader
+Audience: Head of L&D (primary); CEO, MD or senior leader (primary)
 Channel / placement: SaaSHub free submission (`LS`, slug `saashub`)
 Brief sections used: Embed at a glance, Messaging, Guardrails, Open questions
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), SaaSHub row; marketing/seo/tracking-plan.md
 Experiment: none (`BASE`)
 Launch timing: post-launch
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-launch-sites.md)
 
 # SaaSHub
 
@@ -42,4 +42,4 @@ Limits not in research `[VERIFY]`.
 | Website | `https://learnt.ai/signup?utm_source=saashub&utm_medium=launch-site&utm_campaign=base_ls_all&utm_content=all_gen_ease_signup_x_co` | (slug pending taxonomy) |
 | Category `[VERIFY: SaaSHub categories]` | Skills or competency management; HR. Never LMS or e-learning | |
 
-SaaSHub builds "alternatives" pages automatically. We don't write comparisons and don't name other products anywhere in the listing.
+We don't write comparisons and don't name other products anywhere in the listing. How SaaSHub presents a listing next to other products is not in research `[VERIFY: saashub.com, how alternatives pages are built]`.

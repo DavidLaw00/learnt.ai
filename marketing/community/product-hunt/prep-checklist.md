@@ -5,7 +5,7 @@ Brief sections used: Our story (founders), Calls to action (including "Before la
 Research used: marketing/research/launch-sites.md, marketing/research/calendar.md (both checked 2026-12-05); marketing/seo/tracking-plan.md; marketing/growth/taxonomy.md; marketing/social/founder-profiles.md; marketing/creative/briefs/product-hunt-gallery.md
 Experiment: EXP-R1-26 (tagline decision)
 Launch timing: pre-launch (preparation for launch day)
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
 
 # Product Hunt: preparation checklist
 
@@ -16,7 +16,7 @@ The team drafts; humans do every action in this list (CLAUDE.md, Rule 3). Nothin
 | # | Decision | Options and research | Needed by |
 |---|---|---|---|
 | D1 | Launch day | Tue 12 Jan with press and everything else (launch plan's recommendation), or Wed 13 Jan. Research: Tuesday is among the busiest days (a 2026 community analysis gives 30.4 launches on an average Tuesday) and Product Hunt names no best weekday. Judge on sign-ups, not rank. `[HUMAN: decide]` | Fri 18 Dec |
-| D2 | Tagline | A, B, C or D in `listing.md` (EXP-R1-26). Recommended: A. `[HUMAN: decide]` | Fri 18 Dec |
+| D2 | Tagline | A, B or C in `listing.md` (EXP-R1-26). Recommended: A. `[HUMAN: decide]` | Fri 18 Dec |
 | D3 | Hunter | Research: Product Hunt's FAQ says "We encourage makers to hunt their own products, and there's no discernable advantage to using a third-party hunter" `[VERIFY: exact wording]`. **Recommendation: no outside hunter; David posts it himself.** `[HUMAN: decide]` | Fri 18 Dec |
 | D4 | Who posts the maker comment | Proposed: David, with Aidan listed as a maker. `[HUMAN: confirm]` | Fri 18 Dec |
 | D5 | Reply rota, including US hours and overnight | Section 6. `[HUMAN: rota]` | Fri 8 Jan |
@@ -64,7 +64,7 @@ Research: Product Hunt's changelog says the old "Coming soon" teaser pages were 
 | Asset | Owner | Ready by | Status |
 |---|---|---|---|
 | Listing text, tagline chosen | community-launch-manager; Dave approves | Fri 18 Dec | in review |
-| Maker comment, approved by David and Aidan | community-launch-manager; founders | Fri 18 Dec | in review |
+| Maker comment and the second founder's one-line hello, approved by David and Aidan | community-launch-manager; founders | Fri 18 Dec | in review |
 | Thumbnail PH-1 | creative-director, designer | Thu 7 Jan | waiting on logo files `[HUMAN]` |
 | Gallery PH-2 to PH-9 (1 to 5 essential) | creative-director, designer | Thu 7 Jan | waiting on screenshots `[HUMAN]` |
 | Video PH-10, official YouTube channel only | `[HUMAN: video editor; official handle]` | Thu 7 Jan | optional; leave empty if not ready |

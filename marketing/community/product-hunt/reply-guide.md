@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Pricing, The problem Embed solves, The p
 Research used: marketing/research/launch-sites.md (checked 2026-12-05): Product Hunt's rules on spam and self-promotion in comments
 Experiment: none
 Launch timing: post-launch
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
 
 # Reply guide: Product Hunt
 
@@ -56,16 +56,18 @@ No. People are already short of time. Embed keeps what matters alive, no more th
 **How much does it cost?**
 First 25 users free. After that, from £4 per learner a month, paid annually (£48 a year), cheaper with volume. Pay annually and save 20%.
 
-**What are the bands?** (all from the brief's pricing table)
-- Places 1 to 25: free.
-- Places 26 to 250: £48 per place a year paid annually (£4.00 a month equivalent), or £5.00 a month paid monthly.
-- Places 251 to 500: £42 a year (£3.50 a month equivalent), or £4.375 a month paid monthly.
-- Places 501 to 1,000: £36 a year (£3.00 a month equivalent), or £3.75 a month paid monthly.
+**What are the bands?** (annual payment only, from the brief's pricing table)
+First 25 users free. After that:
+- Places 26 to 250: £48 per place a year, paid annually (£4.00 a month equivalent).
+- Places 251 to 500: £42 per place a year, paid annually (£3.50 a month equivalent).
+- Places 501 to 1,000: £36 per place a year, paid annually (£3.00 a month equivalent).
 - Over 1,000: a custom price, agreed with us. Email hello@learnt.ai.
-Each rate applies only to the places in its band, so a bigger organisation still pays £48 for places 26 to 250. Monthly payment costs 25% more than the annual monthly equivalent, so paying annually saves 20%.
+Each rate applies only to the places in its band, so a bigger organisation still pays £48 for places 26 to 250.
 
-**Worked example?** (quote exactly; don't calculate new ones)
-100 learners paid annually: 75 paid places × £48 = £3,600 a year. 300 learners: (225 × £48) + (50 × £42) = £12,900 a year. 1,000 learners: £39,300 a year. Paid monthly, the same three are £375.00, £1,343.75 and £4,093.75 a month.
+Never quote the monthly-payment rates or the monthly worked examples until Dave settles in the brief whether the first 25 places are free when paying monthly (open question; flagged by pr-manager). Use "First 25 users free" as the only wording about the free places.
+
+**Worked example?** (annual only; quote exactly; don't calculate new ones)
+100 learners: 75 paid places × £48 = £3,600 a year. 300 learners: (225 × £48) + (50 × £42) = £12,900 a year. 1,000 learners: £39,300 a year.
 
 **Do I need to talk to sales?**
 No. It's self-serve: sign up and start, no sales call needed. If you'd rather see it first, you can book a demo: `https://app.learnt.ai/book-a-demo?utm_source=producthunt&utm_medium=launch-site&utm_campaign=exp-r1-26_ph_all&utm_content=all_gen_story_demo_a_dl` (link `[VERIFY: seo-conversion-specialist]`)
@@ -74,6 +76,7 @@ No. It's self-serve: sign up and start, no sales call needed. If you'd rather se
 |---|---|
 | Do prices include VAT? | `[HUMAN: answer]` Open question in the brief. Holding reply. Never say either way. |
 | Are the first 25 free if I pay monthly? | `[HUMAN: answer]` Open question. Holding reply. |
+| How much is it paid monthly? | `[HUMAN: answer]` Don't quote monthly rates or totals until the open question on monthly payment and the free 25 is settled in the brief. Holding reply. |
 | Is the free 25 forever, or a trial? | `[HUMAN: answer]` Not in the brief. Use only "First 25 users free". Holding reply. |
 | Prices in US dollars? | `[HUMAN: answer]` Open question. Never give a dollar figure or a conversion. Holding reply. |
 | Discounts for charities, education, start-ups? | `[HUMAN: answer]` Not in the brief. Holding reply. |
@@ -141,7 +144,7 @@ Names, business email addresses, role and team, learning assignments, answers, c
 Learnt.ai supports data-subject requests, security incidents, data export and deletion. Data is returned or deleted after the contract ends, subject to legal, security and backup-retention needs.
 
 **We're in healthcare. Can we use it?**
-Embed is not intended to store patient records, clinical notes or identifiable health information. Don't put patient data or special-category personal data into learning source documents unless that's been explicitly agreed, assessed through a DPIA and covered by appropriate safeguards.
+Embed is not intended to store patient records, clinical notes or identifiable health information. Don't put patient data or special-category personal data into learning source documents unless that's been explicitly agreed, assessed through a DPIA and covered by appropriate contractual and technical safeguards.
 
 | Question | Answer |
 |---|---|

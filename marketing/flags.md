@@ -202,3 +202,23 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] Launch day: confirm the 30-minute reply target, and which channel questions are passed to whom. (product-hunt/prep-checklist.md)
 - [ ] Reply guide: an answer for "Why should I trust a small company?", from facts you're happy to share. (product-hunt/reply-guide.md)
 - [ ] Reddit: a human sends the r/instructionaldesign draft to the moderators for approval before posting, because the subreddit requires mod approval for business posts. (communities/r-instructionaldesign.md)
+
+## Raised by brand-reviewer on the Buffer social campaign (6 Dec)
+
+- [ ] **Needed Tue 8 Dec.** CO-01 (Wed 9 Dec) and CO-02 (Fri 11 Dec) link to https://learnt.ai/embed-science, but the launch plan and an earlier flag say the science page goes live on Mon 14 Dec. Is the science page live, showing the quoted claims, by Wed 9 Dec? If not, both posts are dropped. (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+- [ ] **Needed Tue 8 Dec.** May the Learnt.ai company page post about Embed (science, problem and Book a demo posts CO-01 to CO-09) before 12 Jan? The launch plan says that before L "only founder posts, the site and press briefings feed demos", and CLAUDE.md says no public announcement before L. The posts announce nothing (no date, launch, price or Product Hunt), but CO-01 and CO-02 would be the first public posts naming Embed, before the profiles, the first look and the pitches. (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+- [ ] CO-09 ruling from brand review: swap the Kerfoot claim for the Martinengo claim, because "by email" next to "the methods Embed uses" implies a delivery route (an open question). Dave may overrule through the CO-09 flag under Social. (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+- [ ] CO-15 (Thu 14 Jan) shows £ prices and "Pay annually and save 20%". It is held to "First 25 users free" and the custom-price line until VAT and the monthly free-25 conflict are answered in the brief, as for ads and press. Agreed? (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+- [ ] AB-08 uses the Employees row of Hopes and fears ("launch and internal comms") in a founder post to leaders. May that row be used in public posts to leaders, or should AB-08 use a leader row? Default: a leader row. (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+- [ ] The Product Hunt listing link in CO-10, DL-05 and AB-05 isn't in the brief's link table. Do you approve linking to it from social on launch day? (Adds to the Product Hunt URL flag under Social.) (raised by: brand-reviewer, marketing/reviews/social-campaign.md)
+
+## Raised by brand-reviewer on the press pack (6 Dec)
+
+- [ ] Bylines: which founder writes them? Needed by Tue 15 Dec. (press/bylines.md)
+- [ ] Press release dateline "Solihull, UK": OK? (press/press-release.md)
+- [ ] Approve the first-person rewording of story line 4 in the optional quote. (press/press-release.md)
+- [ ] Founders approve their press-kit bios. (press/press-kit.md)
+- [ ] Can journalists get access to a demo account? (press/press-kit.md)
+- [ ] Compliance Week: no confirmed route for vendor news; drop or find a route. (press/media-list.md)
+- [ ] One rule on prices before launch: prices only in the embargoed release (strategy), or prices as plain facts anywhere but with no sign-up wording (reviewer's one-pager ruling)? (press/strategy.md)
+- [x] Ruling recorded: until the brief answers the monthly question, press copy uses "First 25 users free", annual prices and examples, and the custom-price line only. No monthly prices, monthly examples or "Pay annually and save 20%". (brand-reviewer)

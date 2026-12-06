@@ -5,7 +5,7 @@ Brief sections used: Calls to action (from launch day: Get started free first), 
 Research used: marketing/research/launch-sites.md, marketing/research/calendar.md (both checked 2026-12-05); marketing/launch-plan.md (timeline for L); marketing/social/founder-profiles.md (switch-over); marketing/seo/tracking-plan.md (section 8 tests)
 Experiment: EXP-R1-26 (tagline; measured on the day)
 Launch timing: post-launch (Mon 11 to Wed 13 January 2027)
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-product-hunt.md)
 
 # Launch-day runbook: Product Hunt
 
@@ -33,7 +33,7 @@ Items owned by other teammates (press, ads, social, email) are shown only where 
 | 08:00 | 03:00 | 00:00 | Press embargo lifts (proposal in the launch plan, `[HUMAN: confirm]`) | `[HUMAN]`, pr-manager's plan |
 | **08:01** | 03:01 | 00:01 | **Listing goes live.** Maker checks it loads, the gallery shows, and the main link goes to /signup with tags | Maker `[HUMAN]` |
 | **08:05** | 03:05 | 00:05 | **Maker posts the first comment** (`maker-comment.md`, approved text only) | `[HUMAN: proposed David]` |
-| 08:10 | 03:10 | 00:10 | Second founder replies under it with a one-line hello, saying who he is (from the founders table) `[HUMAN: approve wording]` | `[HUMAN: proposed Aidan]` |
+| 08:10 | 03:10 | 00:10 | Second founder replies under the first comment with the approved one-line hello (text below and in `maker-comment.md`; approved text only) | `[HUMAN: proposed Aidan]` |
 | 08:15 to 08:45 | | | Founder LinkedIn switch-over (founder-profiles.md checklist). Only if the profiles are approved and live | David, Aidan |
 | 09:00 | 04:00 | 01:00 | Founder and company launch posts go out (social-media-manager's calendar). Where they mention Product Hunt, they use the announcement lines below | `[HUMAN]` |
 | 09:00 to 12:00 | | | Replies, Block 1. Answer every comment; reply guide only; anything new goes to Dave | `[HUMAN: rota]` |
@@ -58,6 +58,22 @@ Items owned by other teammates (press, ads, social, email) are shown only where 
 | 10:00 | | | Wrap-up for growth-lead, **aggregate counts only**: tagged visits, sign-ups and demo bookings from `producthunt`; comments; replies; sentiment counts (positive, neutral, negative); questions we couldn't answer. Records EXP-R1-26 as directional | `[HUMAN]`; growth-lead |
 | All week | | | Keep answering comments within a working day. Questions that need Dave go into the reply guide once he answers | `[HUMAN: rota]` |
 | From L+1 | | | Launch-site listings and community contributions start (see `../launch-sites/README.md` and `../communities/README.md`). Nothing in communities on launch day itself | `[HUMAN]` |
+
+## Second founder's hello (08:10, reply under the first comment)
+
+Drafted from the brief's founders table; also in `maker-comment.md` so both are approved together. `[HUMAN: approve]`
+
+If David posts the first comment, Aidan replies:
+
+```text
+I'm Aidan Brooks, Co-Founder and Commercial Lead at Learnt.ai. I'm here all day for questions.
+```
+
+If Aidan posts the first comment, David replies:
+
+```text
+I'm David Law, Founder of Learnt.ai. I'm here all day for questions.
+```
 
 ## Announcement lines (for other channels, pointing to the listing)
 

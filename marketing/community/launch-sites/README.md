@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, Guardrails (no invented reviews, ratings
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), section 2 and Notes
 Experiment: none (`BASE` links)
 Launch timing: post-launch
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-launch-sites.md)
 
 # Other launch sites: what's in and what's out
 
@@ -31,7 +31,7 @@ Status: in review
 | **BetaList** | "Low: early adopters and founders. And it is for pre-launch products, which conflicts with 'no public announcement before L'." Reportedly paid only ($39 to $129 USD, `[VERIFY]`) | **Skip.** A pre-launch listing breaks the no-announcement rule; after launch it no longer fits the site; and it's paid, against a £10,000 budget. |
 | **There's An AI For That, Futurepedia** (AI tool directories) | "Low: AI enthusiasts, not HR buyers. Also risks framing Embed as an 'AI tool', against the brief's 'lead with human capability'." Paid listings | **Skip.** Wrong audience and the wrong frame for the brief. |
 | **Indie Hackers** | "Low: indie founders, not buyers." No official self-promotion rules page found `[VERIFY]` | **Skip.** Low fit, and rules unclear, so no post is planned. |
-| **AlternativeTo** | "Low." Self-promotion rules not found | **Skip.** Low fit; the site is built around alternatives to named products, which sits badly with the no-competitor rule. |
+| **AlternativeTo** | "Low." Self-promotion rules not found | **Skip.** Low fit (research). A comparison directory also sits badly with the no-competitor rule `[VERIFY: how listings are presented]`. |
 | Uneed, Peerlist, Microlaunch, Fazier | Not researched; "low B2B fit expected" | **Skip** unless Dave asks for research. |
 
 ## Rules for every listing

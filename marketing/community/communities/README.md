@@ -5,7 +5,7 @@ Brief sections used: Our story (AI Community of Practice), Proof (science claims
 Research used: marketing/research/communities.md (checked 2026-12-05); marketing/seo/tracking-plan.md (community links)
 Experiment: none (`BASE`)
 Launch timing: post-launch (listening from Mon 4 Jan; contributions from Wed 13 Jan)
-Status: in review
+Status: in review (resubmitted 6 Dec 2026 after marketing/reviews/community-communities.md)
 
 # Communities: in, on hold, and out
 
@@ -22,11 +22,11 @@ Research could not read most communities' rules directly (linkedin.com and reddi
 | Community | File | Decision | Why (research, checked 2026-12-05) |
 |---|---|---|---|
 | L&D Shakers | `ld-shakers.md` | **In: contribution only**, after the Code of Conduct is read | Values page describes a strict "no selling" policy. A useful, non-promotional post fits; a launch post doesn't |
-| r/instructionaldesign | `r-instructionaldesign.md` | **In: contribution only**, after the sidebar is read | Rule reported as "Business Promotion/Solicitation Requires Mod Approval"; fully AI-generated posts reportedly removed `[VERIFY]` |
+| r/instructionaldesign | `r-instructionaldesign.md` | **In: contribution only**, after the sidebar is read and a human has sent the draft to the moderators first and had a yes | Rule reported as "Business Promotion/Solicitation Requires Mod Approval"; fully AI-generated posts reportedly removed `[VERIFY]` |
 | Linked:HR (LinkedIn group) | `linked-hr.md` | **On hold** | Group rules not found. LinkedIn asks members to "refrain from making posts and comments that are promotional without adding insights or value" `[VERIFY]` |
 | Learning, Education and Training Professionals (LinkedIn group) | `learning-education-training-professionals.md` | **On hold** | Group rules not found `[VERIFY]` |
 | CIPD Community and L&D Network | `cipd-community.md` | **On hold** | Online community rules not found `[VERIFY]` |
-| r/humanresources | `r-humanresources.md` | **On hold** | Aggregators disagree: promotion needs "moderator permission (or inside designated threads)" vs "welcoming promotion" `[VERIFY]` |
+| r/humanresources | `r-humanresources.md` | **On hold**; if allowed, a human sends the draft to the moderators first (or uses a designated vendor thread) | Aggregators disagree: promotion needs "moderator permission (or inside designated threads)" vs "welcoming promotion" `[VERIFY]` |
 | Hacking HR | `hacking-hr.md` | **On hold** | Rules not found `[VERIFY]` |
 | SHRM community (SHRM Labs) | `shrm-community.md` | **On hold, low priority** | Admins may "temporarily or permanently suspend, or ban any users or Content at their discretion"; promotion rules not found `[VERIFY]` |
 | **AI Community of Practice** | none | **Out of bounds, always** | Aidan facilitates it. The brief: never use it to sell Embed. No posts, announcements or asks, before or after launch |
@@ -42,7 +42,7 @@ Research could not read most communities' rules directly (linkedin.com and reddi
 
 ## Rules for anyone posting
 
-1. **A human reads the community's current rules first**, every time, and records them (with link and date) in `marketing/research/communities.md` via market-researcher. If the rules forbid it, or are unclear, don't post.
+1. **A human reads the community's current rules first**, every time, and records them (with link and date) in `marketing/research/communities.md` via market-researcher. If the rules forbid it, or are unclear, don't post. **Where the rules require moderator or admin approval for business posts, a human sends the draft to the moderators first** (with the disclosure, asking whether a discussion post from someone at a vendor is allowed) **and posts only with their agreement.** If the rules name a designated thread for vendors, use that instead. We never ask to promote Embed.
 2. **Always disclose:** the first lines say who you are and that you work at Learnt.ai.
 3. **Value first.** The post must be useful if Embed didn't exist. No launch news, no "we've just launched", no sign-up link.
 4. **Embed is named only where the rules allow it**, and only when someone asks directly.
