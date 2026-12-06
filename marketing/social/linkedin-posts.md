@@ -5,7 +5,7 @@ Brief sections used: The problem Embed solves; Proof: the science (claims, sourc
 Research used: `marketing/research/calendar.md` (dead zone; Mon 18 Jan US holiday, `[VERIFY on opm.gov]` there); `marketing/research/launch-sites.md` (Product Hunt: no asking for upvotes, `[VERIFY]` in that file)
 Experiment: none. Company posts are `BASE` (always-on). No company-page test is registered in `marketing/growth/experiments.md`.
 Launch timing: both (CO-01 to CO-09 pre-launch; CO-10 to CO-23 post-launch)
-Status: in review
+Status: ready for human
 
 ---
 

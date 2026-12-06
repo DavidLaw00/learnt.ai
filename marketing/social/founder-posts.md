@@ -5,7 +5,7 @@ Brief sections used: Vision (vision, mission, What we believe, approved vision l
 Research used: `marketing/research/calendar.md` (dead zone, 18 Jan US holiday `[VERIFY on opm.gov]`); `marketing/research/launch-sites.md` (Product Hunt day starts 12:01 am PT; no asking for upvotes; both `[VERIFY]` in that file)
 Experiment: EXP-R1-24 (founder post angle, pre-launch): variable is the message (opening and angle), A = `STORY`, B = `FEAR-AI`. Eight posts, DL-01 to DL-04 and AB-01 to AB-04. All other posts: none (`BASE`)
 Launch timing: both (DL-01 to DL-04 and AB-01 to AB-04 pre-launch; the rest post-launch)
-Status: in review
+Status: ready for human
 
 ---
 

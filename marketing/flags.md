@@ -236,7 +236,7 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 ## Raised by social-media-manager after review fixes (6 Dec)
 
 - [ ] Founder-post test (EXP-R1-24): if both founders' profiles aren't live by Tue 15 Dec, the whole test moves to January. Agreed? (social/calendar.md)
-- [ ] CO-15 (launch pricing post): keep "Self-serve: sign up and start, no sales call needed." alongside "First 25 users free"? Currently dropped. (social/linkedin-posts.md)
+- [x] ~~CO-15: keep "Self-serve…"?~~ Withdrawn: the line stays (brief wording); CSV fixed (main session, 6 Dec).
 - [ ] For growth-lead: reword EXP-R1-24's hypothesis as a comparison of angle families. (growth/experiments.md)
 - [ ] Who swaps the pre-launch press fact sheet for the launch one at 08:00 GMT on 12 Jan? (pr-manager, press/press-kit.md)
 
@@ -246,4 +246,11 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 - [ ] Reply guide: an answer for "How much is it paid monthly?" (linked to the monthly free-25 question in the brief). (community/product-hunt/reply-guide.md)
 - [ ] Approve linking to the Product Hunt listing from social posts (CO-10, DL-05, AB-05) and from the launch-day runbook's announcement lines, and supply the URL. (social/, community/product-hunt/launch-day-runbook.md)
 - [x] Ruling: the gallery's closing image may not use the vision or story line as its headline (it's part of the listing). It becomes "Get started free." or is dropped. (brand-reviewer)
+
+## Raised by brand-reviewer on the social re-review (6 Dec)
+
+- [ ] The "First 25 users free" condition check (paid-pack flag, by Fri 18 Dec) also covers social posts CO-10, DL-05, AB-05 and CO-15; UK advertising rules apply to our own posts too. (social/calendar.md)
+- [ ] For market-researcher: LinkedIn organic post character limit and "see more" cut-off for company pages and personal profiles, by Fri 18 Dec. (social/calendar.md)
+- [ ] For growth-lead: EXP-R1-24's hypothesis measures demo bookings per 1,000 impressions but its primary measure is link clicks per 1,000 impressions; align them. (growth/experiments.md)
+- [ ] Note before agreeing the 15 Dec fallback: if the founder-post test moves to January, it can't keep same-founder, same-weekday pairs (5–11 Jan has one of each weekday), so it becomes a weaker test. (social/founder-posts.md)
 
