@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance, The product, The problem Embed solves, M
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), TrustRadius row; marketing/seo/tracking-plan.md
 Experiment: none (`BASE`)
 Launch timing: post-launch
-Status: in review
+Status: ready for human
 
 # TrustRadius
 

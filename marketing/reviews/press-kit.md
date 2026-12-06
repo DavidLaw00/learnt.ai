@@ -34,5 +34,5 @@ The fact sheet's facts, prices, annual worked examples, science table, Kerfoot w
 
 ## Conditions
 
-- I've added "approve founder bios" (contents item 3) to `marketing/flags.md`. The other placeholders are already there (hosting, assets, media contact, founding year).
+- **Strategist: add to `marketing/flags.md`:** "Founder bios for the press kit: David and Aidan to approve by Tue 15 Dec" (contents item 3). I haven't written to flags.md, because teammates are editing it at the same time. The other placeholders are already there (hosting, assets, media contact, founding year).
 - "Full sources" depends on the science page listing every source (flag of 5 Dec). Add `[VERIFY]` as in the release review.

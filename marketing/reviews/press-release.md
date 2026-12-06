@@ -16,7 +16,7 @@ The pr-manager has found a real conflict. The Pricing table shows "Free" for pla
 - Annual prices: "From £4 per learner a month, paid annually (£48 a year), cheaper with volume", plus the annual band table and the annual worked examples.
 - "Over 1,000 learners? Talk to us about a custom price."
 
-It may **not** use the monthly column (£5.00, £4.375, £3.75), the monthly worked examples (£375.00, £1,343.75, £4,093.75) or "Pay annually and save 20%". The release already follows this. The flag in `marketing/flags.md` stands for Dave to settle in the brief.
+It may **not** use the monthly column (£5.00, £4.375, £3.75), the monthly worked examples (£375.00, £1,343.75, £4,093.75) or "Pay annually and save 20%". The release already follows this. The pr-manager's flag in `marketing/flags.md` stands for Dave to settle in the brief.
 
 ## Issues
 
@@ -33,8 +33,7 @@ It may **not** use the monthly column (£5.00, £4.375, £3.75), the monthly wor
 ## Conditions (no change to the draft needed)
 
 - The embargo line, the dateline and the "12 January 2027" date go only to journalists who have accepted the embargo, and only once Dave has answered the flag on naming the date under embargo. Nothing in this file goes on a public page before 08:00 GMT on L.
-- The optional first-person version of story line 4 ("I spent years...") is a change to an approved line. Dave must approve the wording itself, not just the quote; I've added this to `marketing/flags.md`.
-- The dateline `[HUMAN: confirm dateline]` wasn't in `marketing/flags.md`; I've added it.
+- **Strategist: please add these two placeholders to `marketing/flags.md`.** I haven't written to it, because teammates are editing it at the same time. (a) `[HUMAN: confirm dateline]` ("Solihull, UK"). (b) The optional first-person version of story line 4 ("I spent years...") changes an approved line, so Dave must approve the wording itself, not just the quote.
 - Remove "Notes for reviewers" and every `[HUMAN` / `[VERIFY` marker before sending.
 
 No other issues.

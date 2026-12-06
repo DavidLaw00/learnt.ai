@@ -77,4 +77,4 @@ I've set the **Ready** files to `ready for human`. The 1N set is still complete 
 - The route in each row is checked by a person before 16 Dec (`strategy.md` section 11). Until then, every route stays `[VERIFY]`.
 - Part A of the release note and the embargo reminder carry the date. They go only to journalists who have accepted the embargo, and only after Dave answers the flag on naming the date.
 - Wave 3 "this week" / "launched" lines depend on the flag "When can the launch date be mentioned in public?".
-- I've added the choice of byline author to `marketing/flags.md`. With that flag added, both comment pitches are Ready.
+- **Strategist: add to `marketing/flags.md`:** the byline author choice (both comment pitches), and Compliance Week's news route (for market-researcher). I haven't written to flags.md, because teammates are editing it at the same time.

@@ -192,3 +192,13 @@ Detail in `marketing/paid/plan.md` section 10. Existing flags on scenario, UK/US
 
 - [x] Website copy flags: the website is built in Bubble and approved by Dave. The raised items are kept in `marketing/archive/flags-website-and-outbound.md`. Any that still matter for press or ads (for example the science references, or the press page address) should be raised again here by the teammate who needs them.
 - [x] Outbound flags: Waalaxy outreach is set up and running, owned by Dave. Archived in the same file.
+
+## Raised by brand-reviewer on the Product Hunt and community pack (6 Dec)
+
+- [x] Conflict between CLAUDE.md and the brief over where the vision may lead. CLAUDE.md said "launch sites"; the brief doesn't. Fixed in CLAUDE.md to match the brief (main session, 6 Dec).
+- [ ] Product Hunt tagline: choose A, B or C. The vision-line option D is withdrawn. (community-launch-manager, product-hunt/listing.md)
+- [ ] Product Hunt: approve the listing name, and decide whether to use the "Artificial Intelligence" topic. (product-hunt/listing.md)
+- [ ] Launch day: what time the launch email goes, and who can see sign-up counts on the day. (product-hunt/launch-day-runbook.md)
+- [ ] Launch day: confirm the 30-minute reply target, and which channel questions are passed to whom. (product-hunt/prep-checklist.md)
+- [ ] Reply guide: an answer for "Why should I trust a small company?", from facts you're happy to share. (product-hunt/reply-guide.md)
+- [ ] Reddit: a human sends the r/instructionaldesign draft to the moderators for approval before posting, because the subreddit requires mod approval for business posts. (communities/r-instructionaldesign.md)

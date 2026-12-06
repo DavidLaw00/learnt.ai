@@ -5,7 +5,7 @@ Brief sections used: Embed at a glance (Category: "Not a course library, not a l
 Research used: marketing/research/launch-sites.md (checked 2026-12-05), eLearning Industry row
 Experiment: none (`BASE`)
 Launch timing: post-launch
-Status: in review (on hold: category `[VERIFY]`)
+Status: ready for human (on hold: category `[VERIFY]`)
 
 # eLearning Industry directory
 
