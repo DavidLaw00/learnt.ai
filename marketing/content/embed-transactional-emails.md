@@ -64,15 +64,15 @@ Added after the copyable link, in both HTML and text (nothing else changed):
 | Alias | `embed-password-updated` (unchanged) |
 | Subject | Learnt.ai \| Password updated (unchanged) |
 | Variables | `name` |
-| Layout | `learnt.ai_account` (ID 48926088), a copy of the Embed layout with the footer "Learnt.ai" |
+| Layout | `learnt.ai_embed` (footer "Embed by Learnt.ai", as Dave confirmed on 8 Dec) |
 
-No visible "Embed" anywhere in this email. Changes, in HTML and text:
+Changes, in HTML and text:
 
 - "Your Embed account is now ready to use." became "Your account is now ready to use."
 - The button "Login" (https://learnt.ai/login) became **Sign in** (https://learnt.ai/sign-in). In the text version, "Sign in to Embed:" became "Sign in:" with the new link.
-- Footer: "Learnt.ai" (from the new layout; added at the end of the text version).
+- Footer: unchanged, "Embed by Learnt.ai" from the Embed layout.
 
-The other Embed emails still use `learnt.ai_embed`, with the footer "Embed by Learnt.ai".
+The `learnt.ai_account` layout (ID 48926088, footer "Learnt.ai") was made for this email and is now unused.
 
 ## Known issue (not changed)
 
