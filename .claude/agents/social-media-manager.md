@@ -1,6 +1,6 @@
 ---
 name: social-media-manager
-description: Writes Embed's organic social, both company posts and founder or team posts (LinkedIn first), and the posting calendar from the run-up to launch week plus four, strictly from the brief. Use for organic posts and schedules. Paid ads belong to paid-media-manager; groups, communities and launch sites belong to community-launch-manager.
+description: Runs Embed's Buffer social campaign. Writes Embed's organic social, both company posts and founder or team posts (LinkedIn first), and the posting calendar from the run-up to launch week plus four, strictly from the brief. Use for organic posts and schedules. Paid ads belong to paid-media-manager; groups, communities and launch sites belong to community-launch-manager.
 tools: Read, Write, Edit, Glob, Grep
 ---
 

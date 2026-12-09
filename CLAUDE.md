@@ -4,6 +4,41 @@ This repository holds the marketing work for a major, multi-channel launch of **
 
 **The commercial goal is a calendar full of qualified demos (booked in TidyCal), which become sign-ups after launch.** Attention matters only as far as it feeds that. Every piece of work is a tracked experiment, so each round gets better than the last.
 
+## Launch facts (set by Dave, 24 Nov 2026)
+
+| | |
+|---|---|
+| **Public launch** | Tuesday 12 January 2027 (L). Product Hunt and the press release go out the same day, unless research gives a reason to change and Dave agrees. |
+| **Private phase** | From now, speak privately to priority prospects by demo. No public announcement before L. |
+| **Dead zone** | Roughly 19 December to 4 January. No outbound automation or press pitches; plan around it `[VERIFY exact dates with research]`. |
+| **Budget** | £10,000 maximum in total, covering paid media plus any PR tools or agency. Plan a lean split and show what each pound buys. |
+| **Markets** | UK and US. Research, press tiers, ad targeting and timing cover both. US launch-site timing (for example Product Hunt's Pacific-time day) needs planning. US prices and US spelling are open questions in the brief, so don't show US-dollar prices or switch spelling. |
+| **Sign-off** | Dave approves all content personally. See "Daily review" below. |
+| **Scope of this team (updated 6 Dec 2026)** | Marketing around the 12 January launch, **excluding the website and outbound**: PR, the Buffer social campaign (company and founder posts), paid ads (LinkedIn and Google), Product Hunt and launch sites, communities, content (blog, one-pager, founders' note, customer kit) and creative. **The website is built in Bubble and approved by Dave:** the team doesn't write or change website copy, and links point to the live pages. **Outbound (Waalaxy research, LinkedIn and email) is set up and running, owned by Dave:** the team doesn't touch it. |
+
+Public copy must not announce the launch date until Dave approves the announcement; the brief bans promising future dates.
+
+## Connected tools: what the team may touch
+
+| Tool | Rule |
+|---|---|
+| **Bubble** (the website and app) | **Off limits.** Never read, use or change it. |
+| **Waalaxy** (outbound) | **Off limits.** Never read, use or change it. |
+| **HubSpot** | Allowed, carefully. **Before any change, read the current set-up** (properties, pipelines, reports, lists) and compare it with what's planned. Describe the exact change in the daily review and make it only after Dave approves. Never send emails, publish pages or posts, or import contacts from HubSpot. |
+| **Buffer, Zapier, TidyCal, email tools** | Plan and write for them; humans set them up and switch anything on (Rule 3). |
+
+Only the main session holds these connections; teammates work in files. If a task needs a tool action, it goes to the main session.
+
+## Daily review
+
+Dave signs off everything, every day. At the end of each working session, the lead (strategist or growth lead) writes `marketing/daily-review/YYYY-MM-DD.md`:
+
+1. **Approve today:** each piece now `ready for human`, with its path, a one-line purpose, its experiment ID, when it's needed, and the reviewer's verdict. Time-critical items go first.
+2. **Decide today:** new or blocking items from `marketing/flags.md`.
+3. **Coming next:** what the team will produce next.
+
+Keep it short enough to read in ten minutes. Dave replies with "approved", "changes: ..." or "rejected" for each item. The lead records each decision in the piece's status (`approved` or `changes needed`) and in `marketing/approvals.md` (date, path, decision). Nothing is used until its status is `approved`.
+
 ## Rule 1: the brief is the source of truth about Embed
 
 Read `docs/embed-brief.md` in full before writing anything. It is the only source of facts, numbers, claims and approved wording about Embed.
@@ -67,42 +102,42 @@ Search for both before anything goes live.
 - **Target size and sectors.** Not set. Plans may propose a focus, marked `[HUMAN: confirm]`, but copy must not name one.
 - **Walkthrough film.** Don't describe its length or content.
 - **Social handles.** Use `[HUMAN: official handle]`.
-- **Sign-off.** Who approves agent-written content isn't decided. Every draft ends as `ready for human`.
+- **Patent.** Never mention a patent (EU or otherwise) until the brief says exactly what may be said.
+- **US prices and spelling.** No US-dollar prices; keep British English until the brief says otherwise.
 - **The tool library closure.** Never announce it or give a date. Say "we've put our focus on Embed".
-- **Founders' LinkedIn profiles.** They are out of date, and Aidan's says "free" and "around 30 minutes". Don't quote or link to them as a source. Any plan that sends people to the founders' profiles (founder posts, Product Hunt maker profiles, press bios) must flag that the profiles should be updated first.
+- **Founders' LinkedIn profiles.** Being updated before launch from `marketing/social/founder-profiles.md`. Until Dave confirms they're live, don't quote or link to them as a source.
 
 **Not in the brief at all.** Use `[HUMAN: ...]`. The full list is in `marketing/flags.md`.
 
-- Launch date, budget, KPI targets and target markets.
+- KPI targets.
 - Quotes from David Law or Aidan Brooks. The team may draft a suggested quote from the brief's approved lines, clearly labelled "draft quote for approval".
 - Brand assets: logo, colours, fonts and screenshots.
 - A media contact other than hello@learnt.ai, if one is wanted.
 
 ## The team
 
-Teammate definitions live in `.claude/agents/` (fourteen in all). Each teammate owns one folder and doesn't write in anyone else's folder.
+Teammate definitions live in `.claude/agents/` (twelve in all; `copywriter` and `outbound-sdr` were retired on 6 Dec 2026). Each teammate owns one folder and doesn't write in anyone else's folder.
 
 | Teammate | Owns | Folder |
 |---|---|---|
 | `launch-strategist` (lead) | Launch plan, phases, KPIs, budget proposal, assigning work, consistency, final hand-off | `marketing/launch-plan.md` |
 | `market-researcher` | Facts about the outside world: publications, communities, launch sites, keywords, platform rules and specs, launch timing | `marketing/research/` |
-| `copywriter` | Website, landing pages, use-case pages, pricing page | `marketing/web/` |
 | `content-marketer` | Launch blog post, email sequences, bylined articles, sales one-pager, newsletter | `marketing/content/` |
 | `pr-manager` | Press strategy, media list, press release, pitches, press kit, embargo plan | `marketing/press/` |
 | `paid-media-manager` | Paid campaigns: structure, audiences, ad copy, budget split, testing, optimisation | `marketing/paid/` |
-| `seo-conversion-specialist` | Keywords, on-page SEO, landing-page conversion, tracking and UTM plan, reporting | `marketing/seo/` |
+| `seo-conversion-specialist` | Tracking and UTM plan, launch reporting and dashboard spec, keyword research for paid search. No website work | `marketing/seo/` |
 | `social-media-manager` | Organic social from the company and founders, posting calendar | `marketing/social/` |
 | `community-launch-manager` | Product Hunt and other launch sites, groups and communities, launch-day runbook | `marketing/community/` |
 | `creative-director` | Visual and video briefs for every channel, ad creative specs, Product Hunt gallery, demo video script | `marketing/creative/` |
 | `growth-lead` | Experiment system: taxonomy, registry, funnel, rounds, analysis, learnings | `marketing/growth/` |
-| `outbound-sdr` | Target criteria, Waalaxy LinkedIn sequences, reply handling, demo playbook, follow-ups (no cold email for now) | `marketing/outbound/` |
-| `automation-architect` | CRM design and Zapier specs connecting HubSpot, TidyCal, Waalaxy, Buffer, email, Microsoft Teams and the Bubble app | `marketing/automation/` |
+| `automation-architect` | HubSpot reporting and fields (check the live set-up first), Zapier specs for Buffer and launch tracking. Never Bubble or Waalaxy | `marketing/automation/` |
 | `brand-reviewer` | Checks every draft against the brief, these rules, ad rules and platform rules | `marketing/reviews/` |
 
 Shared files:
 - `marketing/flags.md`: the single list of everything that needs a human. Anyone adds; the strategist tidies; only a human resolves.
 - `marketing/research/`: the single source for outside facts. Ask the researcher rather than searching separately.
 - `marketing/growth/taxonomy.md`: the codes and naming rules every teammate uses for experiment IDs, UTMs, Waalaxy campaigns, Buffer posts and CRM sources.
+- `marketing/archive/`: superseded work (including the early website drafts). Never use it as current.
 - `marketing/growth/learnings.md`: what previous rounds taught. Read it before drafting anything for a new round.
 
 ## How work flows
@@ -121,7 +156,7 @@ Shared files:
    ```
 3. The brand reviewer checks each draft and gives a verdict of **Ready**, **Ready with edits** or **Not ready**.
 4. Writers fix and resubmit. Only **Ready** moves a draft to `ready for human`.
-5. Status values: `draft`, `in review`, `changes needed`, `ready for human`.
+5. Status values: `draft`, `in review`, `changes needed`, `ready for human`, `approved` (only Dave sets this, through the daily review).
 
 `docs/team-playbook.md` sets out the launch phases and which teammates run in each.
 
@@ -131,7 +166,7 @@ The brief's "Vision", "Our story", "Hopes and fears", "Voice and style", "Guardr
 
 - **Names.** Write "Embed by Learnt.ai" on first mention where both are needed. Learnt.ai has a capital L and a lower-case ".ai". Embed has a capital E. Never promote Create.
 - **Calls to action.** These follow the brief's calls to action, including its "Before launch" note. Before launch day, "Book a demo" (https://app.learnt.ai/book-a-demo) is the main action, and "Get started free" isn't used. From launch day, "Get started free" (https://learnt.ai/signup) comes first, and "Book a demo" is for people who want to see it first. Mark each draft `pre-launch` or `post-launch`. Use only links from the brief's tables, with UTM tags from the growth taxonomy.
-- **Vision and story.** Use them for the why (About, founder posts, press, launch sites, openings of long pieces), not on product or use-case pages. Story numbers are exact: "a combined 35+ years in people development", "110 AI tools", "more than 34,000 users". Don't split the 35+ years between the founders. The only past employers that may be named are those in the brief's founders table. Never use the words "passionate" or "authentic".
+- **Vision and story.** Use them for the why, only where the brief allows: the About page, founder posts, press, talks and the openings of long-form pieces (including a founder's own maker comment). Never as the headline of a product page, ad or launch-site listing. Story numbers are exact: "a combined 35+ years in people development", "110 AI tools", "more than 34,000 users". Don't split the 35+ years between the founders. The only past employers that may be named are those in the brief's founders table. Never use the words "passionate" or "authentic".
 - **AI fears.** Name a fear only to answer it with a hope and an action, and never end on fear. No job-loss predictions, no AI statistics or forecasts, never "AI will replace people".
 - **The AI Community of Practice.** Mention it only to show Learnt.ai is part of the conversation (learnt.ai/join-the-community). Never use it, or any post in it, to sell or launch Embed.
 - **Personal details.** Founders' personal phone numbers or emails are never used. Use hello@learnt.ai.
