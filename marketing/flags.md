@@ -29,6 +29,9 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] Have you recorded a legitimate-interests assessment for B2B outreach under UK GDPR? (raised by: set-up)
 - [ ] What can be offered at a pre-launch demo: early access, help at launch, anything else? (raised by: set-up)
 - [ ] How long should each round run? The proposal is two weeks. (raised by: set-up)
+- [ ] David's existing-connection openers lead with "free for the first 25 people" and the free-access page before launch, against the brief's "Before launch" note. Intended, or swap to the demo link? (raised by: outbound, marketing/outbound/david-existing-connections-ceo-hse.md)
+- [ ] Add the 12 January 2027 launch date, https://learnt.ai/introducing_embed and https://tidycal.com/aidanbrooks/embed-30 to the brief? They're in the signed-off comms pack but not the brief. (raised by: outbound, marketing/outbound/david-existing-connections-ceo-hse.md)
+- [ ] The comms pack's HSE and Compliance tailored lines use "passionate", which the brief bans. David has swapped them for "we'd value speaking to people who lead on…". Aidan to confirm and update the pack. (raised by: outbound, marketing/outbound/david-existing-connections-ceo-hse.md)
 
 ## People and quotes
 
