@@ -143,3 +143,13 @@ The brief's "Vision", "Our story", "Hopes and fears", "Voice and style", "Guardr
 - Certifications belong to Bubble, AWS, OpenAI and OpenRouter, not Learnt.ai. Hosting is in the US.
 - No competitor names in any copy. Contrast with "courses", "completion records" or "your LMS". Bidding on or targeting competitor brand names is a human decision: don't propose it as part of the plan without flagging it.
 - Words to avoid: revolutionary, game-changing, cutting-edge, seamless, leverage, empower, unlock, synergy, journey, best-in-class, AI-powered (as a headline), learners (outside pricing).
+
+## Changes to the Bubble app: plan first
+
+Bubble tools run without permission prompts in this repository, so the plan is the checkpoint. Before every set of changes to the Bubble app:
+
+1. Read what you need first (outline, nodes, data types). Reading needs no plan.
+2. Post a plan in chat before the first write. List the branch, each page, element, workflow, data type, field, style or privacy rule you will create, change or delete, and what will change. Mark any deletion, savepoint restore or branch change clearly.
+3. Wait for the user to approve the plan. Make no changes until they do.
+4. Make only the changes in the approved plan. If something else turns out to be needed, stop and post an updated plan.
+5. Afterwards, report what was done against the plan, including anything skipped or different.
