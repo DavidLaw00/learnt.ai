@@ -52,3 +52,15 @@ Format: `- [ ] Question or gap. (raised by: teammate, file)`
 - [ ] Should one publication get an exclusive or embargoed early look? (raised by: set-up)
 - [ ] Who covers replies on Product Hunt, in communities and on social on launch day? (raised by: set-up)
 - [ ] What are the KPI targets for sign-ups, teams going live and cost per sign-up? (raised by: set-up)
+
+## Press campaign (raised by: press campaign, marketing/press/strategy.md, 18 Dec 2026)
+
+- [ ] Add the launch date, Tue 12 January 2027, to the brief. The press releases use it from the comms pack. (raised by: press campaign, marketing/press/strategy.md)
+- [ ] Approve the draft quotes from David Law and Aidan Brooks in the three releases. (raised by: press campaign, marketing/press/release-*.md)
+- [ ] Offer one tier-1 title an embargoed exclusive from Mon 4 Jan? Which title? Confirm the embargo time (proposed 08:00 UK, Tue 12 Jan). (raised by: press campaign, marketing/press/strategy.md)
+- [ ] Press demo link: the brief's app.learnt.ai/book-a-demo, or the comms pack's TidyCal link? (raised by: press campaign, marketing/press/strategy.md)
+- [ ] Should press link to the waitlist page learnt.ai/introducing_embed? It isn't in the brief's link table. (raised by: press campaign, marketing/press/strategy.md)
+- [ ] The 18 Dec customer email announces the tool library closure, which the brief still says not to announce. Update the brief, then decide whether the releases mention it. (raised by: press campaign, marketing/press/strategy.md)
+- [ ] Are journalists welcome at the 14:30 launch-day group demo, and with what link? (raised by: press campaign, marketing/press/release-2-launch-day.md)
+- [ ] Verify the media list (market-researcher) before Tue 5 Jan, and decide whether to pay for a newswire. (raised by: press campaign, marketing/press/media-list.md)
+- [ ] Press kit: headshots, confirmed logos and screenshots, public film links, and where the kit is hosted. (raised by: press campaign, marketing/press/press-kit.md)
